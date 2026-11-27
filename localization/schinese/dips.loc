@@ -1,0 +1,6559 @@
+// pfbneo DIP switch translation table (dips.loc)
+// arcade-only: extracted from FBNeo arcade drivers (home-console drivers are
+// excluded: channelf, coleco, fds, gamegear, megadrive, msx, nes, ngp, pce,
+// sg1000, sgx, sms, spectrum, tg16, snes, gba, atari2600, astrohome).
+// group names + option texts.
+// key<TAB>value, UTF-8. missing keys fall back to the original English text.
+# of Coin Switches	币开关
+# of Questions	问题选项
+# of Wrong Answer	错误答案
+'1 minute' Lasts:	「1分钟」时长：
+(1) Easy	(1) 简单
+(2)	(2)
+(3)	(3)
+(4) Hard	(4) 困难
+(C) / License	(C) / 版权授权
+(C) 1985 Taito Corporation	(C) 1985 太东株式会社
+(C) Taito Corp. MCMLXXXV	(C) 太东株式会社 MCMLXXXV
+(C) Taito Corporation	(C) 太东株式会社
+*1	*1
+*1.5	*1.5
+*2	*2
+*2 +30	*2+30
+*2 +50	*2+50
+*3	*3
+*4	*4
+*5	*5
+*6	*6
+*7	*7
+*8	*8
++	+
++0	+0
++1	+1
++1 Faster	+1 更快
++10	+10
++10 Seconds	+10秒
++10 Yards	+10码
++2	+2
++2 Credits 3 Innings	+2次，3局
++2 Faster	+2 更快
++20	+20
++20 Seconds	+20秒
++20 Yards	+20码
++2000	+2000
++25	+25
++25%	+25%
++2:30	+2:30
++3	+3
++3 Faster	+3 更快
++30	+30
++30 Seconds	+30秒
++30 Yards	+30码
++4 Faster	+4 更快
++40	+40
++40 Yards	+40码
++4000	+4000
++5 Faster	+5 更快
++50 Yards	+50码
++50%	+50%
++6 Faster	+6 更快
++60 Yards	+60码
++6000	+6000
++7	+7
++7 Faster	+7 更快
+-1 Slower	-1 更慢
+-2 Slower	-2 更慢
+-2000	-2000
+-2:30	-2:30
+-3 Slower	-3 更慢
+-30 Yards	-30码
+-4 Slower	-4 更慢
+-4000	-4000
+-5 Slower	-5 更慢
+-500	-500
+-5:00	-5:00
+-6 Slower	-6 更慢
+-6000	-6000
+-8000	-8000
+-dip offset-	-DIP偏移-
+.0	.0
+.1	.1
+.2	.2
+.3	.3
+.4	.4
+.5	.5
+.6	.6
+.7	.7
+.8	.8
+.9	.9
+0	0
+0 (off)	0（关闭）
+0 (Easiest)	0（最容易）
+0 (Extra Easy)	0（极易）
+0 (Forest 1)	0（Forest1）
+0 (Red Car)	0（红车）
+0 (Red-White Car)	0（红白车）
+0 (invalid)	0（无效）
+0 - Standard	0 - 标准
+0 1x	0 1倍
+0 1x 2x	0 1倍 2倍
+0 1x 2x 3x	0 1倍 2倍 3倍
+0 Coin 1 Credits	0币1次
+0 sec	0 sec
+0%	0%
+0'	0'
+0-0	0-0
+0-8	0-8
+0.80 sec	0.80秒
+0/0	0/0
+00	00
+0000	0000
+0001	0001
+0010	0010
+0011	0011
+00:30	00:30
+00:50	00:50
+0100	0100
+0101	0101
+0110	0110
+0111	0111
+01:00	01:00
+01:10	01:10
+01:20	01:20
+02	02
+02:00	02:00
+03:00	03:00
+04:00	04:00
+05:00	05:00
+06 Min	06分钟
+08	08
+08 Min	08分钟
+08:30	08:30
+09:00	09:00
+09:30	09:30
+0:10	0:10
+0:20	0:20
+0:25	0:25
+0:30	0:30
+0:35	0:35
+0:40	0:40
+0:45	0:45
+0:50	0:50
+0:55	0:55
+0x00	0x00
+0x01	0x01
+0x02	0x02
+0x03	0x03
+1	1
+1 (Beginner)	1（新手）
+1 (Blue Car)	1（蓝车）
+1 (Blue-White Car)	1（蓝白车）
+1 (Earth)	1（地球）
+1 (Easiest)	1（最容易）
+1 (Easy)	1（简单）
+1 (McLaren)	1（McLaren）
+1 (Normal)	1（普通）
+1 (Novice)	1（新手）
+1 (Red Car)	1（红车）
+1 (Very Easy)	1（极易）
+1 (Weak)	1（弱）
+1 (easy)	1（简单）
+1 - Easiest	1 - 最容易
+1 /1	1/1
+1 /2	1/2
+1 /3	1/3
+1 /4	1/4
+1 Button	1按键
+1 Cabinet	1台机
+1 Car,  Hard	1车，困难
+1 Car,  Medium	1车，中等
+1 Coin	1币
+1 Coin 1 Credit	1币1次
+1 Coin 1 Credit / 1 Coin 1  Credit	1币1次 / 1币1次
+1 Coin 1 Credit / 1 Coin 2  Credits	1币1次 / 1币2次
+1 Coin 1 Credit / 1 Coin 3  Credits	1币1次 / 1币3次
+1 Coin 1 Credit / 1 Coin 4  Credits	1币1次 / 1币4次
+1 Coin 1 Credit / 1 Coin 5  Credits	1币1次 / 1币5次
+1 Coin 1 Credit / 1 Coin 6  Credits	1币1次 / 1币6次
+1 Coin 1 Credit 2/3	1币1次 2/3
+1 Coin 1 Credit 4/5	1币1次 4/5
+1 Coin 1 Credit 5/6	1币1次 5/6
+1 Coin 1 Credits	1币1次
+1 Coin 1 Credits (Mode 1)	1币1次（模式1）
+1 Coin 1 Credits (Mode 2)	1币1次（模式2）
+1 Coin 1 Play	1币1次
+1 Coin 2 Credits	1币2次
+1 Coin 2 Credits (Mode 1)	1币2次（模式1）
+1 Coin 2 Credits / 1 Coin 10 Credits	1币2次 / 1币10次
+1 Coin 2 Credits / 1 Coin 11 Credits	1币2次 / 1币11次
+1 Coin 2 Credits / 1 Coin 12 Credits	1币2次 / 1币12次
+1 Coin 2 Credits / 1 Coin 2  Credits	1币2次 / 1币2次
+1 Coin 2 Credits / 1 Coin 4  Credits	1币2次 / 1币4次
+1 Coin 2 Credits / 1 Coin 5  Credits	1币2次 / 1币5次
+1 Coin 2 Credits / 1 Coin 6  Credits	1币2次 / 1币6次
+1 Coin 2 Plays	1币2次
+1 Coin 3 Credits	1币3次
+1 Coin 3 Plays	1币3次
+1 Coin 3/6 Credits	1币3/6次
+1 Coin 4 Credits	1币4次
+1 Coin 4 Credits (Mode 2	1币4次（模式2
+1 Coin 4 Credits (Mode 2)	1币4次（模式2）
+1 Coin 4 Plays	1币4次
+1 Coin 5 Credits	1币5次
+1 Coin 5 Plays	1币5次
+1 Coin 6 Credits	1币6次
+1 Coin 6 Plays	1币6次
+1 Coin 7 Credits	1币7次
+1 Coin 7 Plays	1币7次
+1 Coin 8 Credits	1币8次
+1 Coin 8 Plays	1币8次
+1 Coin 9 Credits	1币9次
+1 Coin / 1 Credit	1币1次
+1 Coin / 1 Credit (duplicate 1)	1币1次（重复项1）
+1 Coin / 1 Credit (duplicate 2)	1币1次（重复项2）
+1 Coin / 1 Credit + Bonus each 2	1币1次 + 每2次奖励
+1 Coin / 1 Credit + Bonus each 4	1币1次 + 每4次奖励
+1 Coin / 1 Credit + Bonus each 5	1币1次 + 每5次奖励
+1 Coin / 100 Credits	1币100次
+1 Coin / 125 Credits	1币125次
+1 Coin / 150 Credits	1币150次
+1 Coin / 2 Credits	1币2次
+1 Coin / 2 Credits + Bonus each 4	1币2次 + 每4次奖励
+1 Coin / 2 Credits + Bonus each 5	1币2次 + 每5次奖励
+1 Coin / 3 Credits	1币3次
+1 Coin / 4 Credits	1币4次
+1 Coin / 5 Credits	1币5次
+1 Coin / 50 Credits	1币50次
+1 Coin / 6 Credits	1币6次
+1 Coin 1 Credit	1币1次
+1 Coin 1 Credits	1币1次
+1 Coin 1 Play	1币1次
+1 Coin 1 Play (2 to start)	1币1次（2币开局）
+1 Coin 10 Credits	1币10次
+1 Coin 100 Credits	1币100次
+1 Coin 1000 Credits	1币1000次
+1 Coin 2 Credits	1币2次
+1 Coin 2 Credits, 1 Credit Start & Continue	1币2次，1次开局/续关
+1 Coin 2 Play	1币2次
+1 Coin 2 Plays	1币2次
+1 Coin 20 Credits	1币20次
+1 Coin 3 Credits	1币3次
+1 Coin 3 Credits, 1 Credit Start & Continue	1币3次，1次开局/续关
+1 Coin 3 Play	1币3次
+1 Coin 3 Plays	1币3次
+1 Coin 4 Credits	1币4次
+1 Coin 4 Credits, 1 Credit Start & Continue	1币4次，1次开局/续关
+1 Coin 4 Play	1币4次
+1 Coin 4 Plays	1币4次
+1 Coin 5 Credits	1币5次
+1 Coin 5 Credits, 1 Credit Start & Continue	1币5次，1次开局/续关
+1 Coin 5 Play	1币5次
+1 Coin 5 Plays	1币5次
+1 Coin 50 Credits	1币50次
+1 Coin 500 Credits	1币500次
+1 Coin 6 Credits	1币6次
+1 Coin 6 Credits, 1 Credit Start & Continue	1币6次，1次开局/续关
+1 Coin 6 Play	1币6次
+1 Coin 6 Plays	1币6次
+1 Coin 7 Credits	1币7次
+1 Coin 99 Credits	1币99次
+1 Coin 99 Plays	1币99次
+1 Coin Credit	1币次数
+1 Coin Each 2 Coins	1币兑换2币
+1 Coin Each 4 Coins	1币兑换4币
+1 Coin Each 5 Coins	1币兑换5币
+1 Coin Start, 1 Coin Continue	开局1币，续关1币
+1 Coin Unit for 1 Credit	1币单位=1次
+1 Coin for 1 Coin Unit	1币=1币单位
+1 Coin for 2 Coin Units	1币=2币单位
+1 Coin for 4 Coin Units	1币=4币单位
+1 Coin for 5 Coin Units	1币=5币单位
+1 Coin for 6 Coin Units	1币=6币单位
+1 Coin to Continue	续关消耗1币
+1 Coin-1 Play	1币-1次
+1 Coin-2 Play	1币-2次
+1 Coin-3 Play	1币-3次
+1 Coin-4 Play	1币-4次
+1 Coin-5 Play	1币-5次
+1 Coin-6 Play	1币-6次
+1 Coin/1 Credit	1币1次
+1 Coin/1 Credit - 2 Coins/3 Credits	1币1次 - 2币3次
+1 Coin/1 Credit - 3 Coins/4 Credits	1币1次 - 3币4次
+1 Coin/1 Credit - 4 Coins/5 Credits	1币1次 - 4币5次
+1 Coin/1 Credit - 5 Coins/6 Credits	1币1次 - 5币6次
+1 Coin/1 Credit 2/3	1币1次 2/3
+1 Coin/1 Credit 4/5	1币1次 4/5
+1 Coin/1 Credit 5/6	1币1次 5/6
+1 Coin/1 Credit without coin counter	1币1次（无币计数器）
+1 Coin/1 Credit, 1 Coin/Cont.	1币1次，1币续关
+1 Coin/1 Credit, 2/3	1币1次，2/3
+1 Coin/1 Credit, 3/4	1币1次，3/4
+1 Coin/1 Credit, 4/5	1币1次，4/5
+1 Coin/1 Credit, 5/6	1币1次，5/6
+1 Coin/1 Player	1币供1人游玩
+1 Coin/10 Credits	1币10次
+1 Coin/14 Credits	1币14次
+1 Coin/2 Credits	1币2次
+1 Coin/2 Credits (2 Credits/1 Play)	1币2次（2次玩一局）
+1 Coin/2 Credits (3 Credits/1 Play)	1币2次（3次玩一局）
+1 Coin/2 Credits - 2 Coins/5 Credits	1币2次 - 2币5次
+1 Coin/2 Credits 4/9	1币2次 4/9
+1 Coin/2 Credits 5/11	1币2次 5/11
+1 Coin/2 Credits first, then 1 Coin/1 Credit	优先1币2次，之后1币1次
+1 Coin/2 Credits, 2/6, 3/10	1币2次，2/6，3/10
+1 Coin/2 Players	1币供2人游玩
+1 Coin/20 Credits	1币20次
+1 Coin/25 Credits	1币25次
+1 Coin/3 Credits	1币3次
+1 Coin/3 Credits (2 Credits/1 Play)	1币3次（2次玩一局）
+1 Coin/3 Credits 2C/7C	1币3次 2C/7C
+1 Coin/3 Credits, 3/12	1币3次，3/12
+1 Coin/4 Credits	1币4次
+1 Coin/5 Credits	1币5次
+1 Coin/50 Credits	1币50次
+1 Coin/6 Credits	1币6次
+1 Coin/7 Credits	1币7次
+1 Coin/8 Credits	1币8次
+1 Coin/99 Credits	1币99次
+1 Coin/Game	1币一局
+1 Coins 1 Credit	1币1次
+1 Coins 1 Credits	1币1次
+1 Coins 2 Credits	1币2次
+1 Coins 3 Credits	1币3次
+1 Coins 3 Plays	1币3次
+1 Coins 4 Credits	1币4次
+1 Coins 5 Credits	1币5次
+1 Coins 6 Credits	1币6次
+1 Coins 6 Plays	1币6次
+1 Coins/7 Credits	1币7次
+1 Counter, 1 count/coin	1个计数器，每币计数1
+1 Counter, Totalizing	1计数器，累计计数
+1 Credit	1次
+1 Credit  6 Outcounts 7 Min	1次，6出局数，7分钟
+1 Credit  12 Outcounts 12 Min	1次，12出局数，12分钟
+1 Credit / 2 Innings	1次 / 2局
+1 Credit / 2 Players	1次 / 2人
+1 Credit / 3 Games	1次 / 3局
+1 Credit / 3 Innings	1次 / 3局
+1 Credit 1 Health Pack	1次1个回血包
+1 Credit 1 Inning Only	1次仅1局
+1 Credit 2 Health Packs	1次2个回血包
+1 Credit 2 Play	1次2局
+1 Credit 3 Health Packs	1次3个回血包
+1 Credit 4 Health Packs	1次4个回血包
+1 Credit 5 Health Packs	1次5个回血包
+1 Credit 6 Health Packs	1次6个回血包
+1 Credit Award	1次奖励
+1 Credit Start/1 Credit Continue	1次开局 / 1次续关
+1 Credit for 1 Player	1次供1人
+1 Credit for 2 Players	1次供2人
+1 Credit/1 Game	1次/1局
+1 Credit/2 Games	1次/2局
+1 Credit/No Continue	1次，不可续关
+1 Credit/Point = 100	1次=100分
+1 Credit/Point = 500	1次=500分
+1 Each 1	每1
+1 Each 2	每2
+1 Each 3	每3
+1 Each 4	每4
+1 Each 5	每5
+1 Each 6	每6
+1 Each ?	每?
+1 Easy	1简单
+1 Game	1局
+1 Game  Match	1局比赛
+1 Game Match	1局比赛
+1 Hole 1 Credit	1洞1次
+1 Inning	1回合
+1 Joystick	1摇杆
+1 Life If Continue	续关保留1命
+1 Medal 1 Credit	1奖牌换1次
+1 Medal/1 Credit	1奖牌/1次
+1 Medal/10 Credits	1奖牌/10次
+1 Medal/20 Credits	1奖牌/20次
+1 Medal/5 Credits	1奖牌/5次
+1 Megabit	1兆比特
+1 Min.	1分钟.
+1 Minute	1分钟
+1 Player	单人
+1 Player Game Time	单人游戏时长
+1 Player Lives	单人生命数
+1 Player Only	仅单人模式
+1 Player Side	1P侧
+1 Player Starting Score	1P起始分数
+1 Point - 1 Ticket	1分 - 1彩票
+1 Premio ogni 10 Vincite	每10次获胜发放奖励
+1 Premio ogni 5 Vincite	每5次获胜发放奖励
+1 Start, 2 Can Join	1人开局，2人可加入
+1 Start/1 Continue	1次开局/1次续关
+1 Start/3 Continue	1次开局/3次续关
+1 Start/4 Continue	1次开局/4次续关
+1 To Start, 1 To Continue	开局消耗1次，续关消耗1次
+1 Under	低于1
+1 Up	加1
+1 Way	1路线
+1 Win, End	1局获胜，结束
+1 car	1车
+1 chute	1投币通道
+1 coin	1币
+1 coin  1 credit	1币1次
+1 coin 1 credit	1币1次
+1 coin 1 play	1币1次
+1 coin 2 credits	1币2次
+1 coin 2 plays	1币2次
+1 coin 3 credits	1币3次
+1 coin 3 plays	1币3次
+1 coin 4 credits	1币4次
+1 coin 4 play	1币4次
+1 coin 5 credits	1币5次
+1 coin 6 credits	1币6次
+1 coin 6 plays	1币6次
+1 coin 7 credits	1币7次
+1 coin = 1 credit	1币=1次
+1 coin = 2 credits	1币=2次
+1 coin = 3 credits	1币=3次
+1 coin = 4 credits	1币=4次
+1 coin = 5 credits	1币=5次
+1 coin = 6 credits	1币=6次
+1 credit	1次
+1 each 2	每2
+1 each 3	每3
+1 each 4	每4
+1 each 4 (+Demo)	每4（+演示）
+1 each 5	每5
+1 for every 2	每2
+1 for every 4	每4
+1 for every 5	每5
+1 minute 30 seconds	1分30秒
+1 of 4 Scenes	4场景之1
+1 of 8 Scenes	8场景之1
+1 per Game	每局
+1 per Life	每命
+1 player	单人
+1 sec = 45/60	1秒=45/60
+1 sec = 56/60	1秒=56/60
+1 sec = 58/60	1秒=58/60
+1 sec = 62/60	1秒=62/60
+1 to 8 Lines	1~8行
+1 to start, 1 to continue	开局1次，续关1次
+1 to start/1 to continue	开局1币/续关1币
+1%	1%
+1&1/200%	1&1/200%
+1&2/100%	1&2/100%
+1'00	1'00
+1'10	1'10
+1'20	1'20
+1'30	1'30
+1'40	1'40
+1'50	1'50
+1, 3, 5, 7, 9	1,3,5,7,9
+1, Common	1，共用
+1,000,000pts only	仅1000000分
+1,500,000pts only	仅1500000分
+1-0	1-0
+1-01	1-01
+1-02	1-02
+1-03	1-03
+1-04	1-04
+1-1, 2-2, 3-3, 4-4, 5-6	1-1,2-2,3-3,4-4,5-6
+1-1, 2-2, 3-3, 4-5	1-1,2-2,3-3,4-5
+1-1, 2-3	1-1,2-3
+1-1-1-1-1C 1-1-1-1-2 HPs	1-1-1-1-1C 1-1-1-1-2血量
+1-1-1-1C 1-1-1-2 HPs	1-1-1-1C 1-1-1-2血量
+1-1C 1-2 HPs	1-1C 1-2血量
+1-2	1-2
+1-3	1-3
+1-4	1-4
+1-5	1-5
+1-6	1-6
+1-Way	单路线
+1-player game only	仅单人游戏
+1.0 sec	1.0秒
+1.00 sec	1.00秒
+1.2 sec	1.2秒
+1.2M 1.8M	1.2M 1.8M
+1.2M 1.8M 2.5M	1.2M 1.8M 2.5M
+1.5 mins	1.5分钟
+1.5M	1.5M
+1.5M 2M	1.5M 2M
+1.8M	1.8M
+1.8M 2.5M	1.8M 2.5M
+1/1	1/1
+1/1/2/3/4	1/1/2/3/4
+1/2 Coins To Continue	1/2币续关
+1/2 for Stage Winner	1/2 关卡胜者奖励
+1/2/3/3/4	1/2/3/3/4
+1/2/3/4/4	1/2/3/4/4
+1/20	1/20
+1/4 for Cycle Winner	1/4 循环胜者奖励
+1/4 for Stage Winner	1/4 关卡胜者奖励
+1/40	1/40
+10	10
+10 (Big)	10（大）
+10 (Sun)	10（太阳）
+10 Beats For Max Speed	10节拍达到最高速
+10 Coins / 1 Credit	10币1次
+10 Coins 1 Credit	10币1次
+10 Letters	10字母
+10 Min	10分钟
+10 Points	10分
+10 Points - 1 Ticket	10分 - 1彩票
+10 Sec	10秒
+10 Up or 10 Down	+10 或 -10
+10 Yen	10日元
+10 Yen Setup	10日元设定
+10 bars	10档位
+10 seconds	10秒
+10 secs	10秒
+10 shots/seconds	每秒射击10次
+10%	10%
+10,000	10000
+10,000 Points	10000分
+10,20,30,40,50,60,70,80,90	10,20,30,40,50,60,70,80,90
+10,30,50	10,30,50
+10,30,50,70,90	10,30,50,70,90
+10-10	10-10
+10-11	10-11
+10-12	10-12
+10/20/300K Points	10/20/300K分
+10/200/100/500	10/200/100/500
+10/30/500K Points	10/30/500K分
+100	100
+100 (Cheat)	100（作弊）
+100 Credits	100次
+100 K	100K
+100 Sec	100秒
+100 Seconds	100秒
+100 Yen	100日元
+100 and 80k	100和80K
+100 sec	100秒
+100%	100%
+100-115	100-115
+1000	1000
+1000 Lines	1000行
+1000 Points	1000分
+1000-2500	1000-2500
+1000/500/30	1000/500/30
+10000	10000
+10000 & Every 40000	10000，之后每40000
+10000 & Every 60000	10000，之后每60000
+10000 + Difficulty * 10000	10000 + 难度 * 10000
+10000 - 20000	10000-20000
+10000 20000	10000 20000
+10000 30000	10000 30000
+10000 30000 50000	10000 30000 50000
+10000 40000	10000 40000
+10000 50000	10000 50000
+10000 60000	10000 60000
+10000 70000	10000 70000
+10000 Only	仅10000
+10000 and every 50000	10000，之后每50000
+10000 only	仅10000
+10000 points	10000分
+10000, 30000 & 50000 Points	10000,30000&50000分
+10000/20000 Points	10000/20000分
+100000	100000
+100000 - 170000 points	100000-170000分
+100000 - 500000	100000-500000
+100000 / 500000	100000/500000
+100000 100000	100000 100000
+100000 200000	100000 200000
+100000 300000	100000 300000
+100000 300000 1M	100000 300000 1M
+100000 300000 600000	100000 300000 600000
+100000 300000 800000	100000 300000 800000
+100000 400000	100000 400000
+100000 500000	100000 500000
+100000 Only	仅100000
+100000 and every 100000	100000，之后每100000
+100000 only	仅100000
+100000 pts.	100000分.
+100000, 250000	100000,250000
+100000, 300000, 500000, 1000000 pts.	100000,300000,500000,1000000分.
+100000, 400000	100000,400000
+100000/200000	100000/200000
+1000000	1000000
+1000000 2000000	1000000 2000000
+1000000 3000000	1000000 3000000
+1000000 5000000	1000000 5000000
+1000000 each	每1000000
+10000?	10000?
+1000K Only	仅1000K
+1000K, 3000K	1000K,3000K
+1000k	1000k
+1000k 2000k	1000k 2000k
+1000k Only	仅1000K
+1001	1001
+100K	100K
+100K 100K+	100K 100K+
+100K 200K	100K 200K
+100K 200K 1M 2M 10M 20M 50M	100K 200K 1M 2M 10M 20M 50M
+100K 200K 350K 500K 700K	100K 200K 350K 500K 700K
+100K 250K 400K	100K 250K 400K
+100K 400K	100K 400K
+100K 400K 800K...	100K 400K 800K...
+100K 500K	100K 500K
+100K Only	仅100K
+100K only	仅100K
+100K, 300K	100K,300K
+100K, Every 100K	100K，之后每100K
+100K, Every 200K	100K，之后每200K
+100K, Every 50K	100K，之后每50K
+100K, every 400K	100K，之后每400K
+100K/200K/400K/800K	100K/200K/400K/800K
+100P Level	100P等级
+100k	100k
+100k & Every 200K	100K，之后每200K
+100k 200k	100k 200k
+100k 200k 200k+	100K 200K 200K+
+100k 200k 300k	100K 200K 300K
+100k 200k 300k 440k	100K 200K 300K 440K
+100k 200k 400k 800k	100K 200K 400K 800K
+100k 250k 250k+	100K 250K 250K+
+100k 300k	100k 300k
+100k 300k 1000k	100K 300K 1000K
+100k 300k 200k+	100K 300K 200K+
+100k 300k 300k+	100K 300K 300K+
+100k 300k 440k	100K 300K 440K
+100k 300k 500k	100K 300K 500K
+100k 300k 800k	100K 300K 800K
+100k 300k and every 300k	100k 300k，之后每300k
+100k 300k and every 600k	100k 300k，之后每600k
+100k 350k 250k+	100K 350K 250K+
+100k 400k	100k 400k
+100k 400k 300k+	100K 400K 300K+
+100k 500k	100k 500k
+100k 600k 500k+	100K 600K 500K+
+100k And Every 200k	100k，之后每200k
+100k Only	仅100K
+100k and 100k	100K和100K
+100k and 200k	100K和200K
+100k and 300k	100K和300K
+100k and 300k Only	仅100K和300K
+100k and 400k	100K和400K
+100k and 500k	100K和500K
+100k and every 150k	100k，之后每150k
+100k and every 200k	100k，之后每200k
+100k and every 300k	100k，之后每300k
+100k and every 600k	100k，之后每600k
+100k only	仅100K
+100k then every 100k	100K然后每100K
+100k then every 80k	100K然后每80K
+100k, 1000k	100K,1000K
+100k, 200k	100K,200K
+100k, 200k and 500k	100K,200K和500K
+100k, 200k,  400k,  600k,  800k	100K,200K,400K,600K,800K
+100k, 300k	100K,300K
+100k, 300k and 800k	100K,300K和800K
+100k, 300k, 500k, 1000k	100K,300K,500K,1000K
+100k, 300k, 700k, 1000k	100K,300K,700K,1000K
+100k/200k/400k	100K/200K/400K
+100k/200k/400k/800k	100K/200K/400K/800K
+100p Enabled	开启100P
+100s	100
+1010	1010
+1011	1011
+10:00	10:00
+10:30	10:30
+10K	10K
+10K & 40K Only  / 30K & 70K Only	仅10K&40K / 仅30K&70K
+10K & Every 40K / 20K & Every 60K	10K&每40K / 20K&每60K
+10K & Every 50K / 30K & Every 80K	10K&每50K / 30K&每80K
+10K / 20K	10K/20K
+10K 10K	10k 10k
+10K 30K+	10K 30K+
+10K 50K+	10K 50K+
+10K 60K+	10K 60K+
+10K Only        / 30K Only	仅10K / 仅30K
+10K, 50K, Every 50K / 15K & 70K Only	10K,50K,每50K / 仅15K&70K
+10P Level	10P等级
+10P/1P, 50P Coin/6P	10P/1P，50P币/6P
+10k	10k
+10k  40k  40k	10K 40K 40K
+10k  50k  50k	10K 50K 50K
+10k & 30k Only	仅10K&30K
+10k 100k 100k+	10K 100K 100K+
+10k 150k 150k+	10K 150K 150K+
+10k 200k 200k+	10K 200K 200K+
+10k 20k and every 10k	10k 20k，之后每10k
+10k 25k 50k	10K 25K 50K
+10k 300k 300k+	10K 300K 300K+
+10k 30k 60k 100k 150k	10K 30K 60K 100K 150K
+10k 30k and every 20k	10k 30k，之后每20k
+10k 30k and every 50k	10k 30k，之后每50k
+10k 40k 40k+	10K 40K 40K+
+10k 50k 50k+	10K 50K 50K+
+10k 60k 50k+	10K 60K 50K+
+10k 60k 60k+	10K 60K 60K+
+10k And Every 20k	10k，之后每20k
+10k Only	仅10K
+10k Points	10K分数
+10k and 100k	10K和100K
+10k and 150k	10K和150K
+10k and 250k	10K和250K
+10k and 350k	10K和350K
+10k and every 20k	10k，之后每20k
+10k and every 80k	10k，之后每80k
+10k then every 100k	10K然后每100K
+10k, 30k and every 30k	10k、30k，之后每30k
+10k, 30k then every 30k	10K,30K然后每30K
+10k, 30k, 50k and 70k	10K,30K,50K和70K
+10k, 50k & Every 50k	10K,50K&每50K
+10k, 70k, 150k	10K,70K,150K
+10k, 80k then every 100k	10K,80K然后每100K
+10p	10P
+10p /25c per play	10P/25C每局
+10p Enabled	开启10P
+11	11
+11 Points and 1 Adv.	11分+1奖励
+11 Points and 2 Adv.	11分+2奖励
+11%	11%
+11-11	11-11
+11-12	11-12
+110	110
+1100	1100
+11000	11000
+1101	1101
+110s	110
+1110	1110
+1111	1111
+112:81	112:81
+1150	1150
+11:00	11:00
+11:30	11:30
+12	12
+12 (Biggest)	12（最大）
+12 /5	12/5
+12 Counts (Japan)	12计数（日版）
+12 Letters	12字母
+12 Min	12分钟
+12 bars	12档位
+12%	12%
+12-12	12-12
+12/300/100/600	12/300/100/600
+120	120
+120 Sec	120秒
+120 Units	120单位
+120 seconds	120秒
+120 secs	120秒
+1200	1200
+12000	12000
+12000 points	12000分
+12000, Medium	12000，中等
+120000	120000
+1200k, 3500k	1200K,3500K
+120K 100K+	120K 100K+
+120K 120K+	120K 120K+
+120K, 200K Every	120K,200K每档
+120s	120
+121 (Cheat)	121（作弊）
+125	125
+125 sec	125秒
+125%	125%
+125000	125000
+126	126
+127	127
+12:00	12:00
+13	13
+13 (Pluto)	13（冥王星）
+13%	13%
+130	130
+1300	1300
+13000	13000
+130s	130
+133%	133%
+1350	1350
+13k	13k
+14	14
+14 Beats For Max Speed	14节拍达到最高速
+14 bars	14档位
+14%	14%
+140	140
+14000	14000
+14000 points	14000分
+15	15
+15 Sec	15秒
+15 s	15
+15 sec. /10 sec.	15秒 /10秒
+15 seconds	15秒
+15 secs	15秒
+15%	15%
+150	150
+150 Credits	150次
+150 Only	仅150
+150 and every 200	150，之后每200
+150 and every 250	150，之后每250
+150 sec	150秒
+150 seconds	150秒
+150 secs	150秒
+150%	150%
+150,000/300,000	150000/300000
+150,000/350,000	150000/350000
+150,000/400,000	150000/400000
+1500	1500
+1500 Points	1500分
+15000	15000
+15000 35000 60000	15000 35000 60000
+15000 35000 75000 120000	15000 35000 75000 120000
+150000	150000
+150000 - 600000	150000-600000
+150000 150000	150000 150000
+150000 300000	150000 300000
+150000 400000	150000 400000
+150000 500000	150000 500000
+150000 Only	仅150000
+150000 only	仅150000
+150000, 500000pts	150000,500000分
+150000/300000	150000/300000
+1500000	1500000
+1500000 each	每1500000
+1500k	1500k
+1500k 3000k	1500k 3000k
+150K & Every 100K	150K，之后每100K
+150K & Every 70K	150K，之后每70K
+150K & every 200K	150K，之后每200K
+150K, Every 300K	150K，之后每300K
+150k	150k
+150k 250k	150k 250k
+150k 300k	150k 300k
+150k 300k 300k+	150K 300K 300K+
+150k 300k 450k	150K 300K 450K
+150k 350k 200k+	150K 350K 200K+
+150k 400k	150k 400k
+150k 400k and every 900k	150k 400k，之后每900k
+150k 650k 500k+	150K 650K 500K+
+150k And Every 200k	150k，之后每200k
+150k and every 200k	150k，之后每200k
+150k only	仅150K
+150k, 300k and 600k	150K,300K和600K
+150k, 300k,  600k,  900k, 1200k	150K,300K,600K,900K,1200K
+150k, 350k	150K,350K
+1550	1550
+15K & 50K Only / 30K, 100K, Every 100K	仅15K&50K / 30K,100K，之后每100K
+15K, 50K, Every 50K / 20K & 70K Only	15K,50K，之后每50K / 仅20K&70K
+15K, 70K, Every 70K / 20K & 100K Only	15K,70K，之后每70K / 仅20K&100K
+15k 30k 60k	15K 30K 60K
+15k 35k and every 20k	15k 35k，之后每20k
+15k 45k and every 30k	15k 45k，之后每30k
+15k 60k 60k+	15K 60K 60K+
+15k Points	15K分数
+15k and 100k	15K和100K
+15s (Stage 1: 20s)	15秒（关卡1：20秒）
+16	16
+16 (Difficult)	16（困难）
+16 (Neptune)	16（海王星）
+16%	16%
+160	160
+160000	160000
+1600k	1600k
+160k and every 450k	160k，之后每450k
+160k only	仅160K
+166%	166%
+16:9	16:9
+17	17
+17%	17%
+170	170
+17000	17000
+175 sec	175秒
+17500	17500
+17s (Stage 1: 22s)	17秒（关卡1：22秒）
+18	18
+18%	18%
+18/400/200/700	18/400/200/700
+180	180
+180'	180'
+1800	1800
+18000	18000
+1800000	1800000
+19 (Uranus)	19（天王星）
+19%	19%
+190	190
+1985	1985
+199	199
+1:00	1:00
+1:00/0:30 Extra	1:00/0:30 额外奖励
+1:00/0:35 Extra	1:00/0:35 额外奖励
+1:00/0:45 Extra	1:00/0:45 额外奖励
+1:00/1:00 Extra	1:00/1:00 额外奖励
+1:04/:48	1:04/:48
+1:05	1:05
+1:10	1:10
+1:12/1:04	1:12/1:04
+1:15	1:15
+1:20	1:20
+1:25	1:25
+1:30	1:30
+1:30/0:45 Extra	1:30/0:45 额外奖励
+1:30/0:50 Extra	1:30/0:50 额外奖励
+1:30/1:00 Extra	1:30/1:00 额外奖励
+1:30/1:15 Extra	1:30/1:15 额外奖励
+1:35	1:35
+1:40	1:40
+1:45	1:45
+1:50	1:50
+1:55	1:55
+1:Left  2:Right	1:左 2:右
+1:Right  2:Left	1:右 2:左
+1C	1C
+1C 1C	1币1次
+1C 1C / 1C 1C	1币1次 / 1币1次
+1C 1C / 1C 2C	1币1次 / 1币2次
+1C 1C / 1C 3C	1币1次 / 1币3次
+1C 1C / 1C 4C	1币1次 / 1币4次
+1C 1C / 1C 5C	1币1次 / 1币5次
+1C 1C / 1C 6C	1币1次 / 1币6次
+1C 1C, 1C 2C	1C1C,1C2C
+1C 1C, 1C 3C	1C1C,1C3C
+1C 1P, 1C 2P	1C1P,1C2P
+1C 1P, 1C 3P	1C1P,1C3P
+1C 1P, 1C 4P	1C1P,1C4P
+1C 2C	1币2次
+1C 2C / 1C 10C	1币2次 / 1币10次
+1C 2C / 1C 11C	1币2次 / 1币11次
+1C 2C / 1C 12C	1币2次 / 1币12次
+1C 2C / 1C 2C	1币2次 / 1币2次
+1C 2C / 1C 4C	1币2次 / 1币4次
+1C 2C / 1C 5C	1币2次 / 1币5次
+1C 2C / 1C 6C	1币2次 / 1币6次
+1C 2C, 1C 3C	1C2C,1C3C
+1C 2C, 1C 4C	1C2C,1C4C
+1C 3C	1币3次
+1C 4C	1币4次
+1C 5C	1币5次
+1C 6C	1币6次
+1C 6OC 8M / 2C 18OC 14M	1C6OC8M / 2C18OC14M
+1C 7C	1币7次
+1C 8C	1币8次
+1C/1C (1C for 2 players)	1C/1C（1C供2人）
+1C/1C (1C per player)	1C/1C（每人消耗1C）
+1C/1C (2C per player)	1C/1C（每人消耗2C）
+1C/1C (3C per player)	1C/1C（每人消耗3C）
+1C/1C (duplicate)	1C/1C（重复项）
+1C/1C (no display)	1C/1C（不显示）
+1C/1C 1C/2C	1C/1C 1C/2C
+1C/1C 1C/2C 1C/6C 1C/14C	1C/1C 1C/2C 1C/6C 1C/14C
+1C/1C or Free Play (if Coin A too)	1C/1C 或免费游玩（币A同时生效）
+1C/1C or Free Play (if Coin B too)	1C/1C 或免费游玩（币B同时生效）
+1C/1P, 50P Coin/6P	1C/1P，50P币/6P
+1C/2C (duplicate)	1币2次（重复项）
+1C/2C, 1C/1C	1C/2C,1C/1C
+1C/2P, 50P Coin/12P	1C/2P，50P币/12P
+1C/2S 2C/4S	1C/2S 2C/4S
+1C/2S 2C/5S	1C/2S 2C/5S
+1C/3C (1C per player)	1C/3C（每人消耗1C）
+1C/3C, 2C/7C	1C/3C,2C/7C
+1C/3P, 50P Coin/18P	1C/3P，50P币/18P
+1C/3S 2C/6S	1C/3S 2C/6S
+1C/3S 2C/7S	1C/3S 2C/7S
+1C/4C, 1C/2C	1C/4C,1C/2C
+1C_1C	1C1C
+1C_2C	1C2C
+1C_3C	1C3C
+1C_4C	1C4C
+1C_5C	1C5C
+1C_6C	1C6C
+1C_7C	1C7C
+1DM/1 Credit	1DM/1次
+1DM/1 Credit 6/5	1DM/1次 6/5
+1DM/1 Credit 7/5	1DM/1次 7/5
+1DM/1 Credit 8/5	1DM/1次 8/5
+1F/1P, 5F Coin/6P	1F/1P，5F币/6P
+1F/2P, 5F Coin/12P	1F/2P，5F币/12P
+1F/3P, 5F Coin/18P	1F/3P，5F币/18P
+1M & 2M	1M&2M
+1M 2M 2.5M	1M 2M 2.5M
+1P & 2P Tag only	仅1P&2P标签模式
+1P & 2P vs only	仅1P对2P对战
+1P 40s/2P 45s	1P40秒/2P45秒
+1P 50s/2P 60s	1P50秒/2P60秒
+1P 60s/2P 75s	1P60秒/2P75秒
+1P 70s/2P 90s	1P70秒/2P90秒
+1P Continue	1P续关
+1P Difficulty	1P难度
+1P Game Time	1P游戏时长
+1P Mode Difficulty	1P模式难度
+1P Starting Score	1P起始分数
+1P Vs 2P	1P对2P
+1P Vs 2P Rounds	1P对战2P回合数
+1P Vs 2P Rounds (Bubble Gum)	1P对战2P回合（泡泡糖）
+1P Vs 2P Rounds (Join-in)	1P对战2P回合（中途加入）
+1P Vs 2P Rounds (Start)	1P对战2P回合（开局）
+1c_2C	1C2C
+1min	1min
+1min 45sec	1分45秒
+1p = 1, 2p = 2	1P=1,2P=2
+1p/2p = 1 credit	1P/2P共用1次
+1p/2p = 2 credits	1P/2P共用2次
+1st & 2nd only	仅第1、2名
+1st & every 2nd	第1名，之后每2名
+1st Bonus	首次
+1st Bonus Atom at	第1次奖励原子于
+1st Bonus Hand at	第1次奖励牌型于
+1st Bonus Life	第1次奖励生命
+1st Bonus Life at	第1次奖励生命于
+1st Chance	第1次机会
+1st Coin/1 Coin  2nd Coin/2 Plays	1币/1次 2币/2次
+1st Coin/2 Coins  2nd Coin/3 plays	1币/2次 2币/3次
+1st Down Bonus Time	首次下落奖励时长
+1st Extended Time	首次追加时长
+1st Stage Maximum	第1关上限
+1st and 2nd only	仅第1、2项
+1st bonus_2	奖励_2
+1st bonus_3	奖励_3
+1st bonus_4	奖励_4
+1st inning	第1局
+1st, 2nd, then every 2nd	第1、2次，之后每2次
+1v4	1对4
+2	2
+2 (Blue-White Car)	2（蓝白赛车）
+2 (Desert 1)	2（沙漠1）
+2 (Easy)	2（简单）
+2 (Green-White Car)	2（绿白赛车）
+2 (Standard)	2（标准）
+2 (Williams)	2（威廉姆斯）
+2 (Yellow Car)	2（黄色赛车）
+2 / 4	2/4
+2 : 1	2：1
+2 : 2	2：2
+2 : 3	2：3
+2 : 4	2：4
+2 Areas	2个区域
+2 Attackers At Wave	每波2名进攻敌人
+2 Buttons	2个按键
+2 Cabinets	2台机台
+2 Cabinets (Non-Versus)	2台机台（非对战）
+2 Cabinets (Versus)	2台机台（对战）
+2 Cars, Easy	2车，简单
+2 Cars, Hard	2车，困难
+2 Cars, Medium	2车，中等
+2 Coin  1 Credit	2币1次
+2 Coin  1 Credits	2币1次
+2 Coin  3 Credits	2币3次
+2 Coin  4 Credits	2币4次
+2 Coin 1 Credit	2币1次
+2 Coin 1 Credits	2币1次
+2 Coin 1 Play	2币1次
+2 Coin 3 Play	2币3次
+2 Coin Units for 1 Credit	2币单位兑换1次游玩
+2 Coin-1 Play	2币-1次
+2 Coin-3 Play	2币-3次
+2 Coins	2币
+2 Coins / 1 Credit	2币1次
+2 Coins / 1 Credit + Bonus each 2	2币/1次，每2次额外奖励
+2 Coins / 1 Credit + Bonus each 5	2币/1次，每5次额外奖励
+2 Coins / 3 Credits	2币3次
+2 Coins 1 Credit	2币1次
+2 Coins 1 Credit  / 1 Coin  3  Credits	2币1次 / 1币3次
+2 Coins 1 Credit  / 2 Coins 1  Credit	2币1次 / 2币1次
+2 Coins 1 Credit (1 to cont)	2币1次（续关1币）
+2 Coins 1 Credit 4/2 5/3 6/4	2币1次 4/2 5/3 6/4
+2 Coins 1 Credit 4/3	2币1次 4/3
+2 Coins 1 Credit 5/3 6/4	2币1次 5/3 6/4
+2 Coins 1 Credits	2币1次
+2 Coins 1 Credits (Mode 1)	2币1次（模式1）
+2 Coins 1 Play	2币1次
+2 Coins 2 Credits	2币2次
+2 Coins 2 Plays	2币2次
+2 Coins 3 Credit	2币3次
+2 Coins 3 Credits	2币3次
+2 Coins 3 Credits (Mode 1)	2币3次（模式1）
+2 Coins 3 Plays	2币3次
+2 Coins 4 Credits	2币4次
+2 Coins 4 Plays	2币4次
+2 Coins 5 Credits	2币5次
+2 Coins 5 Plays	2币5次
+2 Coins 6 Credits	2币6次
+2 Coins 6 Plays	2币6次
+2 Coins 7 Credits	2币7次
+2 Coins 7 Plays	2币7次
+2 Coins 8 Credits	2币8次
+2 Coins 8 Plays	2币8次
+2 Coins Each 4 Coins	每4币内含2币档位
+2 Coins Start / 1 Credit Continue	开局2币 / 续关1币
+2 Coins Start 1 Coin Continue	开局2币，续关1币
+2 Coins Start, 1 Coin Continue	开局2币，续关1币
+2 Coins Start, 2 Coins Continue	开局2币，续关2币
+2 Coins to Start, 1 to Continue	开局需2币，续关1币
+2 Coins to Start/1 to Cont.	开局2币/续关1币
+2 Coins to Start/1 to Continue	开局2币/续关1币
+2 Coins/1 Credit	2币1次
+2 Coins/1 Credit 3/2	2币/1次 3/2
+2 Coins/1 Credit 4/3	2币/1次 4/3
+2 Coins/1 Credit 4/4	2币/1次 4/4
+2 Coins/1 Credit 5/3	2币/1次 5/3
+2 Coins/1 Credit 5/3 6/4	2币/1次 5/3 6/4
+2 Coins/1 Credit first, then 1 Coin/1 Credit	先2币1次，之后1币1次
+2 Coins/1 Credit, 4/3	2币1次，4/3
+2 Coins/1 Credit, 5/3, 6/4	2币1次，5/3，6/4
+2 Coins/1 Credit, 6/4	2币/1次，6/4
+2 Coins/1 Player	2币/每位玩家
+2 Coins/3 Credits	2币3次
+2 Coins/5 Credits	2币5次
+2 Counters, 1 count/coin	2个计数器，每币计1次
+2 Cr. Start, 1 Continue	开局2次，续关1次
+2 Credit	2次
+2 Credits	2次
+2 Credits  6 Outcounts 8 Min	2次，6次出局，8分钟
+2 Credits / 2 Players	2次 / 2玩家
+2 Credits / 5 Games	2次 / 5局
+2 Credits 1 Health Pack	2次兑换1生命包
+2 Credits 12 Outcounts 14 Min	2次，12次出局，14分钟
+2 Credits 18 Outcounts 14 Min	2次，18次出局，14分钟
+2 Credits 2 Health Packs	2次兑换2生命包
+2 Credits Game	消耗2次游玩
+2 Credits Start, 1 Continue	开局2次，续关1次
+2 Credits Start, 1 to continue	开局2次，续关1次
+2 Credits Start/1 Credit Continue	开局2次/续关1次
+2 Credits on Reset	复位后赠送2次
+2 Credits to Start	开局需要2次
+2 Credits to start	开局需要2次
+2 Credits/1 Game	2次/一局
+2 Credits/Winner Continue	胜者续关消耗2次
+2 Dots	2个点位
+2 Each 4	每4个里面2个
+2 Games	2局
+2 Inning	第2回合
+2 Joysticks	2个摇杆
+2 Mil/6 Mil	2百万/6百万
+2 Min.	2分钟
+2 Minutes	2分钟
+2 Player	双人
+2 Player Continue	双人续关
+2 Player Game	双人游戏
+2 Player Innings per Credit	每游玩次数对应的双人回合数
+2 Player Mode	双人模式
+2 Player Upright	双人立式机台
+2 Players	双人
+2 Players & 1 Coin Slot	双人，1个投币口
+2 Players 1 Shooter	双人共用1个射击扳机
+2 Players 1 Shooters	双人共用1个射击扳机
+2 Players Game	双人游戏
+2 Players Game Time	双人游戏时长
+2 Players Lives	双人生命数
+2 Players Mode	双人模式
+2 Players Side	双人侧位
+2 Players Starting Score	双人初始分数
+2 Players Time Per Credit	双人每次游玩时长
+2 Players x2	双人×2
+2 Players, Freeplay	双人，免费模式
+2 Points - 1 Ticket	2分兑换1彩票
+2 Seconds	2秒
+2 Sides	2侧
+2 Start, 1 Can Join	开局2人，1人可中途加入
+2 Start, 2 Can Join	开局2人，2人可中途加入
+2 Start/1 Continue	开局2次/续关1次
+2 Start/2 Continue	开局2次/续关2次
+2 To Start, 1 To Continue	开局需2次，续关1次
+2 Way	双向
+2 Win, End	赢2局即结束
+2 cars	2辆赛车
+2 chutes	2个滑道
+2 coins	2币
+2 coins 1 credit	2币1次
+2 coins 1 credit 1 continue	2币1次，续关1币
+2 coins 1 play	2币1次
+2 coins 3 credits	2币3次
+2 coins 3 plays	2币3次
+2 coins 5 credits	2币5次
+2 coins = 1 credit	2币=1次
+2 coins to start, 1 to continue	开局2币，续关1币
+2 credits	2次
+2 each 4	每4个里面2个
+2 each 4 (+Demo)	每4个里面2个（含演示）
+2 for 1 Credit / 5 for 2 Credits	2币兑换1次 / 5币兑换2次
+2 for every 4	每4个奖励2个
+2 gives 1	2个兑换1个
+2 gives 1 more	2个额外再加1个
+2 min	2分钟
+2 min 20 sec	2分20秒
+2 min 40 sec	2分40秒
+2 min/1 min	2分钟/1分钟
+2 mins	2分钟
+2 minutes	2分钟
+2 minutes 30 seconds	2分30秒
+2 players	双人
+2 s	2秒
+2 to start, 1 to continue	开局2次，续关1次
+2 to start, 2 to continue	开局2次，续关2次
+2 to start/1 to continue	开局2币/续关1币
+2 to start/2 to continue	开局2币/续关2币
+2%	2%
+2&1/200% (duplicate)	2&1/200%（重复项）
+2&2/100%	2&2/100%
+2&3/67%	2&3/67%
+2'00	2分00秒
+2'10	2分10秒
+2+2	2+2
+2, Common	2，共用
+2, Individual	2，独立
+2-0	2-0
+2-1	2-1
+2-1, 4-2, 5-3, 6-4	2-1,4-2,5-3,6-4
+2-1, 4-3	2-1,4-3
+2-1-1C  1-1-1 HPs	2-1-1C 1-1-1生命值
+2-2	2-2
+2-2C 1-2 HPs	2-2C 1-2生命值
+2-3	2-3
+2-3-4-5-60000 Points	2-3-4-5-60000分
+2-4	2-4
+2-5	2-5
+2-6	2-6
+2-7	2-7
+2-8	2-8
+2-Way	双向
+2-credit minimum	最低消耗2次
+2-player	双人
+2.5	2.5
+2.5%	2.5%
+2/100/50/200	2/100/50/200
+2/2	2/2
+2/3	2/3
+2/3/3/4/4	2/3/3/4/4
+2/4	2/4
+20	20
+20 Hitpoints	20生命值
+20 Up or 20 Down	+20或-20
+20 s	20秒
+20 sec	20秒
+20 sec. / 15 sec.	20秒./15秒.
+20 seconds	20秒
+20 secs	20秒
+20%	20%
+20,000	20000
+20,000 & 100,000	20000 & 100000
+20,000 Every 50,000	每50000分奖励20000
+20,000 Every 70,000	每70000分奖励20000
+20,000 Only	仅20000
+20,000 Points	20000分
+20,000 and 60,000	20000和60000
+20,50	20,50
+20,50,80	20,50,80
+20/30/400K Points	20/30/400K分
+20/500/200/800	20/500/200/800
+200	200
+200 Credits	200次
+200 Only	仅200
+200 Seconds	200秒
+200 sec	200秒
+200,000 every max 3	最多每3次奖励200000
+200,000, 1,000,000	200000,1000000
+200,000/500,000	200000/500000
+200,000pts only	仅200000分
+2000	2000
+2000 Lines	2000行
+2000-4000	2000-4000
+2000/1000/50	2000/1000/50
+20000	20000
+20000 & 60000 Points	20000 & 60000分
+20000 & 60000, Every 60000 Points	20000 & 60000，每60000分
+20000 & Every 100000	20000，之后每100000
+20000 - 40000	20000-40000
+20000 - 90000 points	20000-90000分
+20000 / 50000	20000/50000
+20000 100000	20000 100000
+20000 120000	20000 120000
+20000 200000	20000 200000
+20000 30000	20000 30000
+20000 40000	20000 40000
+20000 40000 60000	20000 40000 60000
+20000 40000 90000 150000	20000 40000 90000 150000
+20000 50000	20000 50000
+20000 50000 90000	20000 50000 90000
+20000 60000	20000 60000
+20000 70000	20000 70000
+20000 70000 70000	20000 70000 70000
+20000 80000	20000 80000
+20000 80000 100000	20000 80000 100000
+20000 80000 80000	20000 80000 80000
+20000 90000	20000 90000
+20000 Every 80000	每80000分奖励20000
+20000 Only	仅20000
+20000 Points Only	仅20000分
+20000 and every 50000	20000，之后每50000
+20000 and every 60000	20000，之后每60000
+20000 and every 70000	20000，之后每70000
+20000 only	仅20000
+20000 then every 40000	20000，之后每40000
+20000, 50000, Every 50000	20000,50000，每50000
+20000, 60000 and every 60000 Points	20000,60000和每60000分
+20000, 60000, 80000	20000,60000,80000
+20000, Every 50000	20000，每50000
+20000, Every 80000	20000，每80000
+20000, Fast	20000，快速
+20000, every 30000 after	20000，之后每30000
+20000, every 40000 after	20000，之后每40000
+20000/30000 Points	20000/30000分
+20000/40000 Points	20000/40000分
+200000	200000
+200000 & 500000 pts	200000 & 500000分
+200000 (duplicate)	200000（重复项）
+200000 - 700000	200000-700000
+200000 100000	200000 100000
+200000 1M	200000 1百万
+200000 200000	200000 200000
+200000 300000	200000 300000
+200000 500000	200000 500000
+200000 only	仅200000
+200000, 700000pts	200000,700000分
+2000000	2000000
+2000000 Points	2000000分
+2000000 each	每次2000000
+20000?	20000？
+2000k	2000K
+2000k only	仅2000K
+2007	2007
+200K	200K
+200K & Every 100K	200K，之后每100K
+200K & Every 70K	200K，之后每70K
+200K & every 200K	200K，之后每200K
+200K 1M 2M 10M 20M 50M	200K 1百万 2百万 10百万 20百万 50百万
+200K 400K	200K 400K
+200K 800K	200K 800K
+200K Only	仅200K
+200K only	仅200K
+200K, 200K Every	200K，每200K
+200K, 500K	200K,500K
+200K, Every 100K	200K，每100K
+200K, Every 200K	200K，每200K
+200K, Every 400K	200K，每400K
+200K, every 400K	200K，每400K
+200k	200K
+200k 1000k	200K 1000K
+200k 1000k 800k+	200K 1000K 800K起
+200k 1200k 1000k+	200K 1200K 1000K起
+200k 300k 300k+	200K 300K 300K起
+200k 400k	200K 400K
+200k 500k 300k+	200K 500K 300K起
+200k 600k	200K 600K
+200k 700k 500k+	200K 700K 500K起
+200k 800k 600k+	200K 800K 600K起
+200k Only	仅200K
+200k and 1 Mil	200K和1百万
+200k and 300k	200K和300K
+200k and 500k	200K和500K
+200k and 600k	200K和600K
+200k and 800k	200K和800K
+200k and every 1000k	200K，之后每1000K
+200k and every 200k	200K，之后每200K
+200k and every 300k	200K，之后每300K
+200k and every 450k	200K，之后每450K
+200k and every 800k	200K，之后每800K
+200k only	仅200K
+200k, 400k,  800k, 1200k, 1600k	200K,400K,800K,1200K,1600K
+200k, 500k	200K,500K
+200k, 500k & 1,2,3,5 Mil	200K,500K&1,2,3,5百万
+2016	2016
+2022	2022
+2022q	2022Q
+20:00	20:00
+20K	20K
+20K & 60K Only  / 20K Only	仅20K&60K / 仅20K
+20K & 70K Only / 30K, 120K, Every 120K	仅20K&70K / 30K,120K，每120K
+20K & Every 60K / 20K & 50K Only	20K，之后每60K / 仅20K&50K
+20K & Every 70K / 20K & 60K Only	20K，之后每70K / 仅20K&60K
+20K / 40K	20K/40K
+20K 150K	20K 150K
+20K 20K	20K 20K
+20K 30K+	20K 30K起
+20K 40K 60K	20K 40K 60K
+20K 50K	20K 50K
+20K 60K 60K+	20K 60K 60K起
+20K 60K+	20K 60K起
+20K 70K	20K 70K
+20K 70K+	20K 70K起
+20K 80K	20K 80K
+20K Only	仅20K
+20K, 70K, Every 70K / 30K & 120K Only	20K,70K，每70K / 仅30K&120K
+20K, Every 100K	20K，每100K
+20K, Every 30K	20K，每30K
+20K, Every 50K	20K，每50K
+20K, Every 60K	20K，每60K
+20K, Every 70K	20K，每70K
+20K, every 50K	20K，每50K
+20P Level	20P等级
+20k	20K
+20k  50k  50k	20K 50K 50K
+20k  60k	20K 60K
+20k  60k  60k	20K 60K 60K
+20k  70k  70k	20K 70K 70K
+20k  70k 120k 170k	20K 70K 120K 170K
+20k  80k  80k	20K 80K 80K
+20k  80k  80k+	20K 80K 80K起
+20k  80k 300k	20K 80K 300K
+20k & 60k Only	仅20K&60K
+20k & 60k only	仅20K&60K
+20k & 70k Only	仅20K&70K
+20k & 80k Only	仅20K&80K
+20k 100k	20K 100K
+20k 100k 100k+	20K 100K 100K起
+20k 100k 200k 400k 800k	20K 100K 200K 400K 800K
+20k 120k 100k+	20K 120K 100K起
+20k 120k then every 100k	20K 120K，之后每100K
+20k 170k 150k+	20K 170K 150K起
+20k 30k and every 10k	20K 30K，之后每10K
+20k 40k 100k 60k+	20K 40K 100K 60K起
+20k 40k 120k 480k 2400k	20K 40K 120K 480K 2400K
+20k 40k 20k+	20K 40K 20K起
+20k 40k and every 20k	20K 40K，之后每20K
+20k 50k	20K 50K
+20k 50k 150k 100k+	20K 50K 150K 100K起
+20k 50k 30k+	20K 50K 30K起
+20k 50k then every 30k	20K 50K，之后每30K
+20k 55k and every 35k	20K 55K，之后每35K
+20k 60k	20K 60K
+20k 60k 40k+	20K 60K 40K起
+20k 60k 60k+	20K 60K 60K起
+20k 60k and every 40k	20K 60K，之后每40K
+20k 70k	20K 70K
+20k 70k 120k 170k	20K 70K 120K 170K
+20k 70k 50k+	20K 70K 50K起
+20k 70k 70k	20K 70K 70K
+20k 70k 70k+	20K 70K 70K起
+20k 70k and every 70k	20K 70K，之后每70K
+20k 70k then every 50k	20K 70K，之后每50K
+20k 80k	20K 80K
+20k 80k 80k+	20K 80K 80K起
+20k 90k 70k+	20K 90K 70K起
+20k 90k then every 70k	20K 90K，之后每70K
+20k And Every 50k	20K，之后每50K
+20k Only	仅20K
+20k Points	20K分
+20k and 100k	20K和100K
+20k and 50k	20K和50K
+20k and 70k	20K和70K
+20k and 80k	20K和80K
+20k and 90k	20K和90K
+20k and every 100k	20K，之后每100K
+20k and every 30k	20K，之后每30K
+20k and every 40k	20K，之后每40K
+20k and every 50k	20K，之后每50K
+20k and every 60k	20K，之后每60K
+20k and every 70k	20K，之后每70K
+20k and every 80k	20K，之后每80K
+20k and every 90k	20K，之后每90K
+20k every 80k	20K，每80K
+20k only	仅20K
+20k then every 100k	20K，之后每100K
+20k then every 40k	20K，之后每40K
+20k then every 60k	20K，之后每60K
+20k then every 70k	20K，之后每70K
+20k then every 80k	20K，之后每80K
+20k then every 90k	20K，之后每90K
+20k,  70k and 120k	20K,70K和120K
+20k, 100k, 200k	20K,100K,200K
+20k, 120k, then every 100k	20K,120K，之后每100K
+20k, 220k, then every 200k	20K,220K，之后每200K
+20k, 320k, then every 300k	20K,320K，之后每300K
+20k, 40k and every 60k	20K、40K，之后每60K
+20k, 40k then every 30k	20K,40K，之后每30K
+20k, 50k and every 50k	20K、50K，之后每50K
+20k, 50k and every 70k	20K、50K，之后每70K
+20k, 50k, 100k, 200k and 500k	20K,50K,100K,200K和500K
+20k, 60k, 100k and 140k	20K,60K,100K和140K
+20k, 70k & Every 70k	20K,70K&每70K
+20k, 80k & Every 80k	20K,80K&每80K
+20k, 80k then every 100k	20K,80K，之后每100K
+20k, then every 30k	20K，之后每30K
+20k/40k	20K/40K
+20k/50k/100k	20K/50K/100K
+20p	20P
+20p / 50c per play	每次游玩20P/50C
+20p Enabled	20P开启
+20s (Stage 1: 25s)	20秒（第1关：25秒）
+21	21
+21 Points and 1 Adv.	21分+1次进阶
+21 Points and 2 Adv.	21分+2次进阶
+21%	21%
+210	210
+22	22
+22 (Saturn)	22（土星）
+22%	22%
+220	220
+220,000, 1,200,000	220000,1200000
+225 sec	225秒
+23%	23%
+230	230
+24	24
+24 Counts (USA)	24计数（美版）
+24%	24%
+240	240
+240 (Cheat)	240（作弊）
+240,000, 1,400,000	240000,1400000
+240000	240000
+2400k	2400K
+25	25
+25 s	25秒
+25%	25%
+25% (default: others)	25%（默认：其他）
+25/45 (Easy)	25/45（简单）
+250	250
+250,000 Only	仅250000
+2500	2500
+25000	25000
+25000 100000	25000 100000
+250000 every	每250000
+250K, 1M, 3M, 7M, 15M	250K,1百万,3百万,7百万,15百万
+250K, 250K Every	250K，每250K
+250k 500k	250K 500K
+250k only	仅250K
+250k, 500k, 1000k, 1500k, 2000k	250K,500K,1000K,1500K,2000K
+252	252
+254 (Cheat)	254（作弊）
+255	255
+255 (Cheat)	255（作弊）
+255 Lives	255条命
+255 Lives (Cheat)	255生命（作弊）
+256	256
+256 (Cheat)	256（作弊）
+25k 75k and every 50k	25000、75000，之后每50000
+25k and 100k	25000和100000
+25k, 45k and 70k	25000、45000和70000
+25s (Stage 1: 30s)	25秒（第1关：30秒）
+26%	26%
+27%	27%
+270	270
+270 Degree	270度
+270'	270'
+28 (Cheat)	28（作弊）
+28%	28%
+280000	280000
+2800000	2800000
+29 Enemies	29个敌人
+29%	29%
+2:00	2:00
+2:00/1:00 Extra	2:00/1:00 奖励命
+2:00/1:05 Extra	2:00/1:05 奖励命
+2:00/1:15 Extra	2:00/1:15 奖励命
+2:00/1:30 Extra	2:00/1:30 奖励命
+2:05	2:05
+2:10	2:10
+2:12	2:12
+2:15	2:15
+2:20	2:20
+2:24	2:24
+2:25	2:25
+2:30	2:30
+2:30/1:15 Extra	2:30/1:15 奖励命
+2:30/1:20 Extra	2:30/1:20 奖励命
+2:30/1:30 Extra	2:30/1:30 奖励命
+2:30/1:45 Extra	2:30/1:45 奖励命
+2:35	2:35
+2:36	2:36
+2:40	2:40
+2:45	2:45
+2:50	2:50
+2:55	2:55
+2C	2C
+2C 1C	2币1局
+2C 1C / 1C 3C	2币1局 / 1币3局
+2C 1C / 2C 1C	2币1局 / 2币1局
+2C 1C, 1C 1C	2币1局，1币1局
+2C 1P, 2C 3P	2币1P，2币3P
+2C 1P, 2C 5P	2币1P，2币5P
+2C 1P, 2C 7P	2币1P，2币7P
+2C 2C	2币2局
+2C 3C	2币3局
+2C 4C	2币4局
+2C 6C	2币6局
+2C 6OC 8M / 4C 18OC 16M	2C6OC8M/4C18OC16M
+2C 7C	2币7局
+2C 8C	2币8局
+2C Start, 1C to Continue	投2币开始，1币续关
+2C to Start, 1 to Cont	投2币开始，1币续关
+2C to start, 1C to continue	投2币开始，1币续关
+2C/1C  3C/2C	2币1局 3币2局
+2C/1C 1C/1C 1C/3C 1C/7C	2币1局 1币1局 1币3局 1币7局
+2C/1C 1C/2C	2币1局 1币2局
+2C/1C 1C/2C 1C/3C 1C/7C	2币1局 1币2局 1币3局 1币7局
+2C/1P, 50P Coin/3P	2币1P，50币/3P
+2C_1C	2币1局
+2C_2C	2币2局
+2C_3C	2币3局
+2C_4C	2币4局
+2C_5C	2币5局
+2D	2D
+2F/1P, 5F Coin/3P	2F/1P，5F币/3P
+2P	2P
+2P 1:30 | 3P 2:00 | 4P 2:30	2P限时1:30 | 3P限时2:00 | 4P限时2:30
+2P 2:00 | 3P 2:30 | 4P 3:00	2P限时2:00 | 3P限时2:30 | 4P限时3:00
+2P 2:30 | 3P 3:00 | 4P 3:30	2P限时2:30 | 3P限时3:00 | 4P限时3:30
+2P 3:00 | 3P 3:30 | 4P 4:00	2P限时3:00 | 3P限时3:30 | 4P限时4:00
+2P Can Start Anytime	2P可随时加入
+2P Game Time	2P游戏时长
+2P Starting Score	2P起始分数
+2P Upright	2P立式机台
+2c_1c	2币1局
+2k 10k 30k	2000、10000、30000
+2min 20sec	2分20秒
+2nd	第2
+2nd & 3rd Bonus Life	第2、第3次奖励命
+2nd Bonus	第2次奖励
+2nd Bonus Given	已发放第2次奖励
+2nd Bonus Life	第2条奖励命
+2nd Extend ONLY	仅第2次奖励命
+2nd Maze	第2迷宫
+2nd Stage Maximum	第2关上限
+2x (640x448)	2倍(640×448)
+2x10P/1P, 50P Coin/3P	2×10P/1P，50币/3P
+3	3
+3 (2 in Free Play)	3（免费游玩时为2）
+3 (2 when continue)	3（续关时为2）
+3 (Benetton)	3（贝纳通）
+3 (Blue Car)	3（蓝色车辆）
+3 (Green Car)	3（绿色车辆）
+3 (Middle)	3（中等）
+3 (Normal)	3（普通）
+3 (Red-White Car)	3（红白车辆）
+3 (duplicate 1)	3（重复项1）
+3 (duplicate 2)	3（重复项2）
+3 / 5	3/5
+3 : 1	3:1
+3 : 2	3:2
+3 : 3	3:3
+3 : 4	3:4
+3 Areas	3个区域
+3 Cars, Easy	3辆车，简单
+3 Cars, Hard	3辆车，困难
+3 Cars, Medium	3辆车，中等
+3 Characters	3名角色
+3 Coin  1 Credit	3币1局
+3 Coin  1 Credits	3币1局
+3 Coin  2 Credits	3币2局
+3 Coin 1 Credit	3币1局
+3 Coin 1 Credits	3币1局
+3 Coin 1 Play	3币1局
+3 Coin Units for 1 Credit	3币兑换1局
+3 Coin-1 Play	3币1局
+3 Coin/1 Credit - 5 Coins/2 Credits	3币1局 - 5币2局
+3 Coin/5 Credits	3币5局
+3 Coin/6 Credits	3币6局
+3 Coins	3币
+3 Coins / 1 Credit	3币1局
+3 Coins / 2 Credits	3币2局
+3 Coins 1 Credit	3币1局
+3 Coins 1 Credits	3币1局
+3 Coins 1 Credits (Mode 2)	3币1局（模式2）
+3 Coins 1 Play	3币1局
+3 Coins 2 Credit	3币2局
+3 Coins 2 Credits	3币2局
+3 Coins 2 Plays	3币2局
+3 Coins 3 Credits	3币3局
+3 Coins 4 Credits	3币4局
+3 Coins 4 Plays	3币4局
+3 Coins 5 Credits	3币5局
+3 Coins 5 Plays	3币5局
+3 Coins Start, 1 Coin Continue	投3币开始，1币续关
+3 Coins Start, 2 Coins Continue	投3币开始，2币续关
+3 Coins Start, 3 Coins Continue	投3币开始，3币续关
+3 Coins/1 Credit	3币1局
+3 Coins/1 Credit, 9/4	3币1局，9/4
+3 Coins/2 Credits	3币2局
+3 Coins/4 Credits	3币4局
+3 Coins/5 Credits	3币5局
+3 Coins/6 Credits	3币6局
+3 Coins/7 Credits	3币7局
+3 Coins/8 Credits	3币8局
+3 Credits	3局
+3 Credits 1 Health Pack	3局1个回血包
+3 Dots	3个豆子
+3 Game Match	三局赛制
+3 Games	3局
+3 Games Match	三局赛制
+3 Hearts	3颗心
+3 Inning	3回合
+3 Letters	3个字母
+3 Min.	3分钟
+3 Minutes	3分钟
+3 Player	3人
+3 Players	3人
+3 Players 1 Shooter	3玩家1枪台
+3 Players 1 Shooters	3玩家1枪台
+3 Players 3 Shooters	3玩家3枪台
+3 Players, 2 Slots	3玩家，2席位
+3 Players, 3 Slots	3玩家，3席位
+3 Seconds	3秒
+3 Start/1 Continue	3币开局/1币续关
+3 Start/2 Continue	3币开局/2币续关
+3 Start/3 Continue	3币开局/3币续关
+3 Times	3次
+3 To Start, 1 To Continue	3币开局，1币续关
+3 To Start, 2 To Continue	3币开局，2币续关
+3 Under	低于3
+3 bars	3格
+3 cars	3辆车
+3 coins	3币
+3 coins 1 credit	3币1局
+3 coins 1 play	3币1局
+3 coins 2 credits	3币2局
+3 coins 4 credits	3币4局
+3 coins = 1 credit	3币=1局
+3 credits/2 coins	3局/2币
+3 for 1 Credit / 7 for 2 Credits	3币换1局 / 7币换2局
+3 gives 1	投3币得1局
+3 gives 1 more	投3币多1局
+3 min	3分钟
+3 min 20 sec	3分20秒
+3 min/1.5 min	3分钟/1分30秒
+3 minutes	3分钟
+3 per Credit	每局3次
+3 players	3人
+3 s	3秒
+3 seconds	3秒
+3 to start, 2 to continue	3币开局，2币续关
+3 to start/2 to continue	3币开局/2币续关
+3 under 4000 pts	4000分以下为3
+3 x credits	3×局数
+3%	3%
+3'	3'
+3+1	3+1
+3-4-5-6-7-80000 Points	3-4-5-6-7-80000分
+3-5	3-5
+3/2/3	3/2/3
+3/3	3/3
+3/4	3/4
+3/5	3/5
+30	30
+30 Seconds	30秒
+30 s	30秒
+30 sec	30秒
+30 seconds	30秒
+30 secs	30秒
+30%	30%
+30,000	30000
+30,000 Every 60,000	30000，之后每60000
+30,000 Every 80,000	30000，之后每80000
+30,000 Points	30000分
+30,70,110	30、70、110
+30/40/500K Points	30000/40000/500000分
+30/50 (Medium)	30/50（中等）
+300	300
+300 Seconds	300秒
+300,000	300000
+300,000 800,000 every	300000、800000，之后每
+300,000pts 800,000pts	300000分、800000分
+3000	3000
+3000 Lines	3000行
+30000	30000
+30000 & 80000 Points	30000和80000分
+30000 & 80000, Every 80000 Points	30000、80000，之后每80000分
+30000 - 60000	30000-60000
+30000 100000	30000、100000
+30000 100000 200000	30000、100000、200000
+30000 120000	30000、120000
+30000 150000	30000、150000
+30000 200000	30000、200000
+30000 50000	30000、50000
+30000 60000	30000、60000
+30000 60000 90000	30000、60000、90000
+30000 70000	30000、70000
+30000 80000	30000、80000
+30000 80000 80000	30000、80000、80000
+30000 90000	30000、90000
+30000 90000 120000	30000、90000、120000
+30000 90000 90000	30000、90000、90000
+30000 Every 90000	30000，之后每90000
+30000 Only	仅30000
+30000 and every 50000	30000，之后每50000
+30000 and every 60000	30000，之后每60000
+30000 and every 70000	30000，之后每70000
+30000 and every 80000	30000，之后每80000
+30000 only	仅30000
+30000 then every 70000	30000，之后每70000
+30000, 100000, Every 100000	30000、100000，之后每100000
+30000, 80000 and every 80000 Points	30000、80000，之后每80000分
+30000, 80000, 80000	30000、80000、80000
+30000, Fastest	30000，最快
+30000, every 40000 after	30000，之后每40000
+30000, every 50000 after	30000，之后每50000
+300000	300000
+300000 - 800000	300000-800000
+300000 1000000	300000、1000000
+300000 500000	300000、500000
+300000 points	300000分
+300000 pts every	300000分，之后每
+300000 pts.	300000分
+300000/500000	300000/500000
+3000000	3000000
+3000000 each	每项3000000
+30000?	30000？
+300K 400K	30万、40万
+300K, 1000K	30万、100万
+300K, 500K Every	30万、50万，之后每
+300K, Every 500K	30万，之后每50万
+300k	30万
+300k & 600k	30万、60万
+300k 1000k 700k+	30万、100万、70万起
+300k 700k 400k+	30万、70万、40万起
+300k Only	仅30万
+300k and 1000k only	仅30万、100万
+300k and 400k	30万、40万
+300k and every 300k	30万，之后每30万
+300k and every 800k	30万，之后每80万
+300k only	仅30万
+300k, 600k	30万、60万
+30K	3万
+30K / 60K	3万/6万
+30K 100K	3万、10万
+30K 100K 200K 400K 600K 1M	3万、10万、20万、40万、60万、100万
+30K 200K	3万、20万
+30K 30K	3万、3万
+30K 60K 90K	3万、6万、9万
+30K 70K+	3万、7万起
+30K 80K	3万、8万
+30K 80K 150K	3万、8万、15万
+30K 80K 150K 300K 500K 1M	3万、8万、15万、30万、50万、100万
+30K 80K every 100K	3万、8万，之后每10万
+30K 80K+	3万、8万起
+30K 90k 60k+	3万、9万、6万起
+30K Only	仅3万
+30K and 100k	3万、10万
+30K only	仅3万
+30K, 100K, Every 100K / 30K, 80K, Every 80K	3万、10万，之后每10万 / 3万、8万，之后每8万
+30K, 250K, 1M, 3M, 7M	3万、25万、100万、300万、700万
+30K, 70K, Every 70K	3万、7万，之后每7万
+30K, Every 40K	3万，之后每4万
+30K, Every 60K	3万，之后每6万
+30K, Every 70K	3万，之后每7万
+30K, Every 90K	3万，之后每9万
+30K, every 100K	3万，之后每10万
+30k	3万
+30k   80k 160k	3万、8万、16万
+30k  80k	3万、8万
+30k  80k  80k+	3万、8万、8万起
+30k  80k 160k	3万、8万、16万
+30k & 100k Only	仅3万、10万
+30k & 120k Only	仅3万、12万
+30k & 60k Only	仅3万、6万
+30k & 60k only	仅3万、6万
+30k & 70k Only	仅3万、7万
+30k & 80k Only	仅3万、8万
+30k & Every 70k	3万，之后每7万
+30k 100k	3万、10万
+30k 100k 100k	3万、10万、10万
+30k 100k 100k+	3万、10万、10万起
+30k 100k 150k+	3万、10万、15万起
+30k 100k 170k 240k	3万、10万、17万、24万
+30k 100k 200k	3万、10万、20万
+30k 100k 200k 100k+	3万、10万、20万、10万起
+30k 100k 200k 400k	3万、10万、20万、40万
+30k 100k 400k	3万、10万、40万
+30k 100k and ...	3万、10万以及……
+30k 100k and every 100k	3万、10万，之后每10万
+30k 100k and every 150k	3万、10万，之后每15万
+30k 100k and every 200k	3万、10万，之后每20万
+30k 100k and every 300k	3万、10万，之后每30万
+30k 100k then every 70k	3万、10万，之后每7万
+30k 110k 80k+	3万、11万、8万起
+30k 120k	3万、12万
+30k 120k 120k	3万、12万、12万
+30k 120k 210k 300k	3万、12万、21万、30万
+30k 120k and ...	3万、12万以及……
+30k 130k 100k+	3万、13万、10万起
+30k 130k then every 100k	3万、13万，之后每10万
+30k 150k	3万、15万
+30k 150k 300k 600k	3万、15万、30万、60万
+30k 150k and every 600k	3万、15万，之后每60万
+30k 150k and...	3万、15万以及……
+30k 180k 150k+	3万、18万、15万起
+30k 200k	3万、20万
+30k 200k 500k	3万、20万、50万
+30k 50k 100k 200k 300k	3万、5万、10万、20万、30万
+30k 50k 120k 70k+	3万、5万、12万、7万起
+30k 50k 20k+	3万、5万、2万起
+30k 50k 50k+	3万、5万、5万起
+30k 60k	3万、6万
+30k 60k 30k+	3万、6万、3万起
+30k 60k 60k+	3万、6万、6万起
+30k 60k and every 30k	3万、6万，之后每3万
+30k 60k then every 30k	3万、6万，之后每3万
+30k 70k	3万、7万
+30k 70k 110k then every 30k	3万、7万、11万，之后每3万
+30k 70k 40k+	3万、7万、4万起
+30k 70k 70k+	3万、7万、7万起
+30k 70k and every 70k	3万、7万，之后每7万
+30k 80k	3万、8万
+30k 80k 150k	3万、8万、15万
+30k 80k 50k+	3万、8万、5万起
+30k 80k 80k	3万、8万、8万
+30k 80k 80k+	3万、8万、8万起
+30k 80k and ...	3万、8万以及……
+30k 80k and every 100k	3万、8万，之后每10万
+30k 80k and every 50k	3万、8万，之后每5万
+30k 80k and every 80k	3万、8万，之后每8万
+30k 80k then every 50k	3万、8万，之后每5万
+30k 90k 60k+	3万、9万、6万起
+30k 90k 90k+	3万、9万、9万起
+30k 90k and every 60k	3万、9万，之后每6万
+30k And Every 70k	3万，之后每7万
+30k Only	仅3万
+30k Then Every 100k	3万，之后每10万
+30k and 100k	3万、10万
+30k and 150k	3万、15万
+30k and 70k	3万、7万
+30k and 80k	3万、8万
+30k and 90k	3万、9万
+30k and every 50k	3万，之后每5万
+30k and every 60k	3万，之后每6万
+30k and every 70k	3万，之后每7万
+30k and every 80k	3万，之后每8万
+30k every 80k	3万，每8万
+30k every 90k	3万，每9万
+30k only	仅3万
+30k then every 50k	3万，之后每5万
+30k then every 70k	3万，之后每7万
+30k then every 90k	3万，之后每9万
+30k,  80k and 150k	3万、8万和15万
+30k, 100k & Every 100k	3万、10万，之后每10万
+30k, 100k & Every 80k	3万、10万，之后每8万
+30k, 100k and 200k	3万、10万和20万
+30k, 120k & Every 120k	3万、12万，之后每12万
+30k, 130k, then every 100k	3万、13万，之后每10万
+30k, 50k and 100k	3万、5万和10万
+30k, 50k and every 70k	3万、5万，之后每7万
+30k, 60k and every 70k	3万、6万，之后每7万
+30k, 70k then every 70k	3万、7万，之后每7万
+30k, 80k	3万、8万
+30k, 80k & Every 80k	3万、8万，之后每8万
+30k, 80k & every 80k	3万、8万，之后每8万
+30k, 80k and every 80k	3万、8万，之后每8万
+30k, 80k, 130k and 180k	3万、8万、13万和18万
+30k, then every 30k	3万，之后每3万
+30k, then every 40k	3万，之后每4万
+30k, then every 50k	3万，之后每5万
+30k/50k	3万/5万
+30k/80k/150k	3万/8万/15万
+31%	31%
+32	32
+32 (on)	32（开启）
+32 Hitpoints	32点生命值
+32 s	32秒
+32%	32%
+32/64	32/64
+320000	320000
+3200k	320万
+32500	32500
+32768	32768
+32K ROM's	32K 镜像
+33	33
+33%	33%
+34 Enemies	34个敌人
+34% (default: equites)	34%（默认：equites）
+35	35
+35%	35%
+35/60	35/60
+3500	3500
+35000	35000
+36%	36%
+360 Degree	360度
+37%	37%
+38%	38%
+39 Enemies	39个敌人
+39%	39%
+3: Copyright Screen Color + ?	3：版权画面颜色+？
+3:00	3:00
+3:00/1:30 Extra	3:00/1:30 奖励命
+3:00/1:35 Extra	3:00/1:35 奖励命
+3:00/1:45 Extra	3:00/1:45 奖励命
+3:00/2:00 Extra	3:00/2:00 奖励命
+3:05	3:05
+3:10	3:10
+3:15	3:15
+3:20	3:20
+3:30	3:30
+3:30/1:45 Extra	3:30/1:45 奖励命
+3:30/1:50 Extra	3:30/1:50 奖励命
+3:30/2:00 Extra	3:30/2:00 奖励命
+3:30/2:15 Extra	3:30/2:15 奖励命
+3:40	3:40
+3C 1C	3币1局
+3C 1P, 3C 10P	3币1P，3币10P
+3C 1P, 3C 4P	3币1P，3币4P
+3C 1P, 3C 7P	3币1P，3币7P
+3C_1C	3币1局
+3C_2C	3币2局
+3C_4C	3币4局
+3D Effects	3D效果
+3D wave shots slow-med-fast	3D波弹 慢-中-快
+3K	3千
+3K 30K	3千、3万
+3P	3P
+3P/4P	3P/4P
+3min	3分钟
+3rd Maze	第3迷宫
+3rd Stage Maximum	第3关上限
+4	4
+4 (3 in Free Play)	4（免费游玩时为3）
+4 (3 when continue)	4（续关时为3）
+4 (Advanced)	4（高级）
+4 (Difficult)	4（困难）
+4 (Ferrari)	4（法拉利）
+4 (Forest 2)	4（森林2）
+4 (Hard)	4（困难）
+4 (No Points Bonus Lives)	4（无分数奖励命）
+4 (Normal)	4（普通）
+4 (Venus)	4（金星）
+4 (Yellow Car)	4（黄色车辆）
+4 / 6	4/6
+4 : 1	4:1
+4 : 2	4:2
+4 : 3	4:3
+4 : 4	4：4
+4：4\	4：4
+4 Areas	4区域
+4 Buttons	4按键
+4 Coin 1 Credit	4币1次
+4 Coin 1 Credits	4币1次
+4 Coin 1 Play	4币1次
+4 Coin 3 Play	4币3次
+4 Coin 5 Play	4币5次
+4 Coin Units for 1 Credit	4币单位兑换1次
+4 Coin Units for 2 Credit	4币单位兑换2次
+4 Coin-1 Play	4币1局
+4 Coin-3 Play	4币3局
+4 Coin-5 Play	4币5局
+4 Coin/6 Credits	4币6次
+4 Coins	4币
+4 Coins / 1 Credit	4币1次
+4 Coins 1 Credit	4币1次
+4 Coins 1 Credits	4币1次
+4 Coins 1 Credits (Mode 2)	4币1次（模式2）
+4 Coins 1 Credits=	4币1次=
+4 Coins 1 Play	4币1次
+4 Coins 2 Credits	4币2次
+4 Coins 3 Credits	4币3次
+4 Coins 3 Plays	4币3次
+4 Coins 4 Credits	4币4次
+4 Coins 5 Credits	4币5次
+4 Coins 5 Plays	4币5次
+4 Coins 7 Credits	4币7次
+4 Coins Start, 1 Coin Continue	开局4币，续关1币
+4 Coins Start, 2 Coins Continue	开局4币，续关2币
+4 Coins Start, 3 Coins Continue	开局4币，续关3币
+4 Coins Start, 4 Coins Continue	开局4币，续关4币
+4 Coins/1 Credit	4币1次
+4 Coins/1 Credit, 12/4	4币1次，12/4
+4 Coins/3 Credits	4币3次
+4 Coins/6 Credits	4币6次
+4 Coins/8 Credits	4币8次
+4 Credits	4次
+4 Credits 1 Health Pack	4次兑换1个生命包
+4 Credits 18 Outcounts 16 Min	4次、18出局数、16分钟
+4 Games	4局
+4 Hearts	4生命
+4 Inning	4回合
+4 Joysticks	4摇杆
+4 Kinds	4种
+4 Million	4百万
+4 Min.	4分钟
+4 Minutes	4分钟
+4 Normal	普通
+4 Player	4人
+4 Player 1&2 3&4 Share Coins	4玩家：1&2、3&4分组共用投币
+4 Player Cocktail	4玩家桌式机台
+4 Player Seprate Coins	4玩家独立投币
+4 Player Shared Coins	4玩家共用投币
+4 Player Upright A	4玩家直立机台A
+4 Player Upright B	4玩家直立机台B
+4 Players	4人
+4 Players & 1 Coin Slot	4玩家 & 1个投币口
+4 Players & 4 Coin Slots	4玩家 & 4个投币口
+4 Players (2x 2P Linked) & 1-4 Coin Slots	4玩家（两组双人联机）& 1-4投币口
+4 Players (Team)	4玩家（组队）
+4 Players / 2 Cabinets Combined	4玩家 / 两台机台联动
+4 Players / 2 Coin Slots	4玩家 / 2个投币口
+4 Players / 4 Coin Slots	4玩家 / 4个投币口
+4 Players, 2 Slots	4玩家，2投币口
+4 Players, 4 Slots	4玩家，4投币口
+4 Players, Freeplay	4玩家，免费游玩
+4 Players/1 Machine	4人同机
+4 Players/2 Machines	4玩家分两台机
+4 Sides	4面
+4 Start/1 Continue	开局4币，续关1币
+4 Start/2 Continue	开局4币，续关2币
+4 bars	4条
+4 coins	4币
+4 coins 1 credit	4币1次
+4 coins 1 credits	4币1次
+4 coins 1 play	4币1次
+4 coins 3 credits	4币3次
+4 credits/3 coins	3币4次
+4 gives 1	投4得1
+4 gives 1 more	投4额外多得1
+4 gives 2	投4得2
+4 minutes	4分钟
+4 players	4人
+4 s	4秒
+4 sec	4秒
+4 to start, 3 to continue	开局4币，续关3币
+4%	4%
+4'	4'
+4-4	4-4
+4-6	4-6
+4-Way	四向摇杆
+4-Way Alt.	四向（交替）
+4-Way Mode	四向模式
+4-player	4玩家
+4/100/60/300	4/100/60/300
+4/3/4	4/3/4
+4/7	4/7
+40	40
+40 Hitpoints	40生命值
+40 Seconds	40秒
+40 s	40秒
+40 sec	40秒
+40 seconds	40秒
+40%	40%
+40,000 Every 90,000	40000分，之后每90000分
+40,000 Points	40000分
+40/60	40/60
+40/60 (Hard)	40/60（困难）
+400	400
+400 Seconds	400秒
+400,000pts only	仅400000分
+4000	4000
+40000	40000
+40000 - 80000	40000-80000
+40000 / 100000	40000/100000
+40000 100000	40000 100000
+40000 200000	40000 200000
+40000 60000	40000 60000
+40000 70000	40000 70000
+40000 80000	40000 80000
+40000 90000	40000 90000
+40000 and 80000	40000和80000
+40000 and every 100000	40000，之后每100000
+40000 and every 80000	40000，之后每80000
+40000, 80000, 100000	40000,80000,100000
+40000, 80000, 80000	40000,80000,80000
+40000, every 50000 after	40000，之后每50000
+400000	400000
+400000 1000000	400000 1000000
+4000000 each	每项4000000
+400K	400K
+400K 400K	400K 400K
+400K Only	仅400K
+400k	400k
+400k 500k	400k 500k
+400k 800k	400k 800k
+400k 900k 500k+	400K 900K 500K+
+400k and 500k	400K和500K
+400k and 800k	400K和800K
+400k only	仅400K
+40K	40K
+40K / 80K	40K/80K
+40K 100K 180K 300K 500K 1M	40K 100K 180K 300K 500K 1M
+40K 100K 200K	40K 100K 200K
+40K 100K+	40K 100K+
+40K 200K	40k 200k
+40K 40K	40k 40k
+40K 70K 100K	40K 70K 100K
+40K 80K 120K	40K 80K 120K
+40K 80K+	40K 80K+
+40K 90K	40k 90k
+40K Only	仅40K
+40K only	仅40K
+40K, 80K, Every 80K	40K,80K，之后每80K
+40K, Every 80K	40K，之后每80K
+40k	40k
+40k & 120k Only	仅40K和120K
+40k & 80k Only	仅40K和80K
+40k & Every 80k	40K，之后每80K
+40k 100k	40k 100k
+40k 100k 100k+	40K 100K 100K+
+40k 100k 60k+	40K 100K 60K+
+40k 110k 70k+	40K 110K 70K+
+40k 110k then every 70k	40K、110K，之后每70K
+40k 120k	40k 120k
+40k 120k 200k	40K 120K 200K
+40k 120k 200k 400k 600k 1m	40K 120K 200K 400K 600K 1M
+40k 120k 240k	40K 120K 240K
+40k 120k 240k 480k	40K 120K 240K 480K
+40k 120k 80k+	40K 120K 80K+
+40k 120k and every 120k	40k 120k，之后每120k
+40k 140k	40k 140k
+40k 140k 250k 400k 700k 1m	40K 140K 250K 400K 700K 1M
+40k 140k 280k	40K 140K 280K
+40k 140k then every 100k	40K、140K，之后每100K
+40k 150k and every 150k	40k 150k，之后每150k
+40k 200k 500k	40K 200K 500K
+40k 60k 20k+	40K 60K 20K+
+40k 70k 30k+	40K 70K 30K+
+40k 70k then every 30k	40K、70K，之后每30K
+40k 80k	40k 80k
+40k 80k 80k+	40K 80K 80K+
+40k 90k	40k 90k
+40k 90k 90k+	40K 90K 90K+
+40k 90k and every 50k	40k 90k，之后每50k
+40k 90k then every 50k	40K、90K，之后每50K
+40k And Every 80k	40k，之后每80k
+40k Only	仅40K
+40k and 140k	40K和140K
+40k and 70k	40K和70K
+40k and 80k	40K和80K
+40k and 90k	40K和90K
+40k and every 100k	40k，之后每100k
+40k and every 80k	40k，之后每80k
+40k every 90k	40K，之后每90K
+40k only	仅40K
+40k then every 60k	40K，之后每60K
+40k then every 80k	40K，之后每80K
+40k,  80k, 120k, 160k	40K,80K,120K,160K
+40k, 100k & Every 100k	40K,100K，之后每100K
+40k, 120k & Every 120k	40K,120K，之后每120K
+40k, 120k and 480k	40K,120K和480K
+40k, 120k, then every 100k	40K,120K，之后每100K
+40k, 150k, 300k	40K,150K,300K
+40k, 240k, then every 200k	40K,240K，之后每200K
+40k, 340k, then every 300k	40K,340K，之后每300K
+40k, 60k and 90k	40K,60K和90K
+40k, 70k and every 80k	40k、70k，之后每80k
+40k, 90k then every 90k	40K,90K，之后每90K
+40k, then every 30k	40K，之后每30K
+40k, then every 50k	40K，之后每50K
+40k/70k	40K/70K
+41%	41%
+42%	42%
+42/60	42/60
+43%	43%
+44 Enemies	44个敌人
+44%	44%
+45	45
+45 Degree Angle	45度角
+45 sec	45秒
+45%	45%
+450	450
+4500	4500
+46%	46%
+47%	47%
+47/60	47/60
+47500	47500
+48	48
+48%	48%
+48/64	48/64
+49 Enemies	49个敌人
+49%	49%
+4:00	4:00
+4:00/2:00 Extra	4:00/2:00额外时长
+4:00/2:05 Extra	4:00/2:05额外时长
+4:00/2:15 Extra	4:00/2:15额外时长
+4:00/2:30 Extra	4:00/2:30额外时长
+4:3	4:3
+4:30	4:30
+4C 1C	4币1次
+4C 1P, 4C 13P	4C1P,4C13P
+4C 1P, 4C 5P	4C1P,4C5P
+4C 1P, 4C 9P	4C1P,4C9P
+4C to start, 2C to continue	开局4币，续关2币
+4C_1C	4C1C
+4C_2C	4C2C
+4C_3C	4C3C
+4K 40K	4k 40k
+4P Cocktail	4P桌式机台
+4k 15k 40k	4K 15K 40K
+4th	第4
+4th Stage Maximum	第4关上限
+4x (1280x896)	4倍 (1280x896)
+5	5
+5  (Small)	5（小）
+5  (4 in Free Play)	5（免费游玩时为4）
+5  (Average)	5（中等）
+5  (Infinite)	5（无限）
+5  (Medium)	5（中等）
+5  (Normal)	5（普通）
+5  (Tyrrell)	5（Tyrrell）
+5  (Very Hard)	5（非常困难）
+5  (retofin2 4)	5（retofin2 4）
+5 / 2	5/2
+5 / 7	5/7
+5 : 1	5：1
+5 Coin 1 Credit	5币1次
+5 Coin 6 Play	5币6次
+5 Coin Units for 1 Credit	5币单位兑换1次
+5 Coin-6 Play	5币6局
+5 Coins 1 Credit	5币1次
+5 Coins 1 Credits	5币1次
+5 Coins 1 Play	5币1次
+5 Coins 2 Plays	5币2次
+5 Coins 3 Credits	5币3次
+5 Coins 3 Plays	5币3次
+5 Coins 4 Credits	5币4次
+5 Coins/1 Credit	5币1次
+5 Coins/1 Credit, 15/4	5币1次，15/4
+5 Coins/2 Credits	5币2次
+5 Coins/6 Credits	5币6次
+5 Credits	5次
+5 Credits 1 Health Pack	5次兑换1个生命包
+5 Games Match	5局比赛
+5 Lost Points	5次失败扣除
+5 Minutes	5分钟
+5 Points	5分
+5 Points - 1 Ticket	5分兑换1彩票
+5 Sec	5秒
+5 Times	5次
+5 coins	5币
+5 coins 1 credit	5币1次
+5 coins 3 credits	5币3次
+5 credits/4 coins	4币5次
+5 gives 1	投5得1
+5 gives 1 more	投5额外多得1
+5 minutes	5分钟
+5 s	5秒
+5 sec	5秒
+5 seconds	5秒
+5 times	5次
+5 under 4000 pts	低于4000分时为5
+5%	5%
+5'	5'
+5-5	5-5
+5-7	5-7
+5/3	5/3
+5/4/5	5/4/5
+5/5	5/5
+50	50
+50 Credits	50次
+50 K	50 K
+50 sec	50秒
+50 seconds	50秒
+50%	50%
+50,000 & 200,000	50000和200000
+50,000 Every 70,000	50000分，之后每70000分
+50,000 Points	50000分
+50,100,150	50,100,150
+50/60	50/60
+50/70 (Hardest)	50/70（最难）
+500	500
+500 Lines	500行
+500,000	500000
+500,000 600,000 every	500000、600000，之后每
+500-1500	500-1500
+500/200/10	500/200/10
+5000	5000
+5000 and 10000	5000和10000
+5000/2, 6000/3	5000/2，6000/3
+50000	50000
+50000  200000	50000 200000
+50000  200000 500000	50000 200000 500000
+50000 100000	50000 100000
+50000 120000	50000 120000
+50000 150000	50000 150000
+50000 150000 250000	50000 150000 250000
+50000 200000	50000 200000
+50000 200000 500000	50000 200000 500000
+50000 300000	50000 300000
+50000 50000	50000 50000
+50000 80000	50000 80000
+50000 and 100000	50000和100000
+50000 and every 100000	50000，之后每100000
+50000 and every 50000	50000，之后每50000
+50000 and every 80000	50000，之后每80000
+50000 only	仅50000
+50000, every 70000	50000，之后每70000
+50000, every 70000 after	50000，之后每70000
+500000	500000
+500000 / 1000000	500000/1000000
+500000 points	500000分
+5000000	5000000
+50000?	50000?
+500K	500K
+500K & 1M	500K&1M
+500K Only	仅500K
+500K, 1000K	500K,1000K
+500K, 1500K	500K,1500K
+500K, 2000K	500K,2000K
+500K, 3000K	500K,3000K
+500K, 500K Every	500K，之后每500K
+500K, Every 1500K	500K，之后每1500K
+500k	500k
+500k 1000k	500k 1000k
+500k 1500k 1000k+	500K 1500K 1000K+
+500k 750k	500k 750k
+500k Only	仅500K
+500k and 1000k	500K和1000K
+500k and every 1000k	500k，之后每1000k
+500k only	仅500K
+500k, 1000k and 1500k	500K,1000K和1500K
+50K	50K
+50K  Only	仅50K
+50K 100K	50k 100k
+50K 100K 200K 1M 2M 10M 20M 50M	50K 100K 200K 1M 2M 10M 20M 50M
+50K 150K	50k 150k
+50K 150K 250K 400K 600K	50K 150K 250K 400K 600K
+50K 150K every 200K	50K 150K，之后每200K
+50K 250K	50k 250k
+50K 80K+	50K 80K+
+50K Only	仅50K
+50K and 100K	50K和100K
+50K, 100K, Every 100K	50K,100K，之后每100K
+50K, 200K, Every 200K	50K,200K，之后每200K
+50K, Every 150K	50K，之后每150K
+50K, Every 200K	50K，之后每200K
+50K, Every 50K	50K，之后每50K
+50K, Every 90K	50K，之后每90K
+50K, every 150K	50K，之后每150K
+50P Level	50P等级
+50k	50k
+50k  120k 190k	50K 120K 190K
+50k & Every 70k	50K，之后每70K
+50k 100k	50k 100k
+50k 100k 100k+	50K 100K 100K+
+50k 100k 150k 200k	50K 100K 150K 200K
+50k 100k 200k 200k+	50K 100K 200K 200K+
+50k 100k 50k+	50K 100K 50K+
+50k 100k and every 100k	50k 100k，之后每100k
+50k 100k and every 200k	50k 100k，之后每200k
+50k 100k then every 40k	50K、100K，之后每40K
+50k 120k	50k 120k
+50k 120k 120k+	50K 120K 120K+
+50k 120k 70k+	50K 120K 70K+
+50k 125k and every 75k	50k 125k，之后每75k
+50k 150k	50k 150k
+50k 150k 150k+	50K 150K 150K+
+50k 150k 200k+	50K 150K 200K+
+50k 150k 300k	50K 150K 300K
+50k 150k 300k 500k 700k 1m	50K 150K 300K 500K 700K 1M
+50k 150k 300k 600k	50K 150K 300K 600K
+50k 150k 600k 3000k	50K 150K 600K 3000K
+50k 150k and every 150k	50k 150k，之后每150k
+50k 150k and every 200k	50k 150k，之后每200k
+50k 150k and every 300k	50k 150k，之后每300k
+50k 150k and every 600k	50k 150k，之后每600k
+50k 160k	50k 160k
+50k 200k	50k 200k
+50k 200k 150k+	50K 200K 150K+
+50k 200k and every 300k	50k 200k，之后每300k
+50k 250k 200k+	50K 250K 200K+
+50k 250k 500k	50K 250K 500K
+50k 70k	50k 70k
+50k 80k	50k 80k
+50k And Every 100k	50k，之后每100k
+50k Only	仅50K
+50k and 100k	50K和100K
+50k and 200k	50K和200K
+50k and 250k	50K和250K
+50k and 350k	50K和350K
+50k and 70k	50K和70K
+50k and 90k	50K和90K
+50k and every 100k	50k，之后每100k
+50k and every 120k	50k，之后每120k
+50k and every 150k	50k，之后每150k
+50k and every 200k	50k，之后每200k
+50k and every 60k	50k，之后每60k
+50k and every 80k	50k，之后每80k
+50k and every 90k	50k，之后每90k
+50k only	仅50K
+50k then every 40k	50K，之后每40K
+50k then every 60k	50K，之后每60K
+50k then every 70k	50K，之后每70K
+50k then every 90k	50K，之后每90K
+50k, 100k	50K,100K
+50k, 100k and 200k	50K,100K和200K
+50k, 100k and 300k	50K,100K和300K
+50k, 100k then every 100k	50K,100K，之后每100K
+50k, 100k, 150k	50K,100K,150K
+50k, 100k, 200k and 500k	50K,100K,200K和500K
+50k, 150k	50K,150K
+50k, 150k and 250k	50K,150K和250K
+50k, 200k & 400k	50K,200K&400K
+50k, 200k and 500k	50K,200K和500K
+50k, 200k then every 100k	50K,200K，之后每100K
+50k, 200k, then every 150k	50K,200K，之后每150K
+50k, then every 60k	50K，之后每60K
+50k, then every 70k	50K，之后每70K
+50k, then every 80k	50K，之后每80K
+50k/100k/200k	50K/100K/200K
+50p Enabled	50P开启
+51	51
+51%	51%
+51/60	51/60
+52	52
+52%	52%
+53	53
+53%	53%
+54	54
+54%	54%
+54/60	54/60
+55	55
+55 Seconds	55秒
+55%	55%
+55/60	55/60
+55000	55000
+56	56
+56%	56%
+56/60	56/60
+57	57
+57%	57%
+57/60	57/60
+58	58
+58%	58%
+59	59
+59%	59%
+5:00	5:00
+5:00/2:30 Extra	5:00/2:30额外时长
+5:00/2:35 Extra	5:00/2:35额外时长
+5:00/2:45 Extra	5:00/2:45额外时长
+5:00/3:00 Extra	5:00/3:00额外时长
+5C 1C	5币1次
+5F/1 Credit	5F/1次
+5F/1 Credit 10/3	5F/1次 10/3
+5F/2 Credits	5F/2次
+5F/2 Credits 10/5	5F/2次 10/5
+5K	5K
+5K 50K	5k 50k
+5k 20k 30k	5K 20K 30K
+5k Points	5K分数
+5k, 10k, 18k, 30k	5K,10K,18K,30K
+5k, 15k, 30k	5K,15K,30K
+5th	第5
+5th Stage Maximum	第5关上限
+6	6
+6 (5 in Free Play)	6（免费游玩时为5）
+6 (Desert 2)	6（Desert2）
+6 (Extra Hard)	6（超难）
+6 (Lotus)	6（Lotus）
+6 / 3	6/3
+6 Coin  1 Credit	6币1次
+6 Coin 3 Play	6币3次
+6 Coin-3 Play	6币3局
+6 Coins 1 Credit	6币1次
+6 Coins 1 Credits	6币1次
+6 Coins 1 Play	6币1次
+6 Coins/1 Credit	6币1次
+6 Coins/2 Credits	6币2次
+6 Coins/4 Credits	6币4次
+6 Credits	6次
+6 Lost Points	6次失败扣除
+6 Minutes	6分钟
+6 Under	低于6
+6 coins	6币
+6 coins 1 credit	6币1次
+6 credits/4 coins	4币6次
+6 credits/5 coins	5币6次
+6 gives 1 more	投6额外多得1
+6 sec	6秒
+6 seconds	6秒
+6%	6%
+6'	6'
+6/200/70/300	6/200/70/300
+6/4	6/4
+6/5/6	6/5/6
+60	60
+60 Seconds	60秒
+60 sec	60秒
+60 seconds	60秒
+60%	60%
+60.00	60.00
+60.18	60.18
+60/60	60/60
+600	600
+6000	6000
+6000/2, 7000/3	6000/2，7000/3
+60000	60000
+60000 / 150000	60000/150000
+600000	600000
+600K	600K
+600k	600k
+600k 800k	600k 800k
+600k Only	仅600K
+600k and every 1400k	600k，之后每1400k
+600k only	仅600K
+600k, 2000k and every 4500k	600k、2000k，之后每4500k
+60K	60K
+60K 100K 60K+	60K 100K 60K+
+60K 60K 60K+	60K 60K 60K+
+60K Only	仅60K
+60K/120K/240K/480K	60K/120K/240K/480K
+60k	60k
+60k & 90k	60K和90K
+60k & Every 80k	60K，之后每80K
+60k 120k	60k 120k
+60k 120k 120k+	60K 120K 120K+
+60k 140k 80k+	60K 140K 80K+
+60k 150k	60k 150k
+60k 160k 100k+	60K 160K 100K+
+60k 200k	60k 200k
+60k 200k and every 200k	60k 200k，之后每200k
+60k 80k	60k 80k
+60k and 130k	60K和130K
+60k and every 100k	60k，之后每100k
+60k and every 80k	60k，之后每80k
+60k only	仅60K
+60k then every 50k	60K，之后每50K
+60k then every 90k	60K，之后每90K
+60k, 120k	60K,120K
+60k, 120k, 180k	60K,120K,180K
+60k, 160k, then every 100k	60K,160K，之后每100K
+60k, 260k, then every 200k	60K,260K，之后每200K
+60k, 360k, then every 300k	60K,360K，之后每300K
+60k, then every 70k	60K，之后每70K
+60k/120k/240k/480k	60K/120K/240K/480K
+60s	60秒
+61	61
+61%	61%
+62	62
+62%	62%
+62500	62500
+63	63
+63%	63%
+64	64
+64%	64%
+65	65
+65 Seconds	65秒
+65%	65%
+66	66
+66%	66%
+67	67
+67%	67%
+68	68
+68%	68%
+69	69
+69%	69%
+6:00	6:00
+6C to start, 3C to continue	开局6币，续关3币
+6K 60K	6k 60k
+6k 20k 50k	6K 20K 50K
+7	7
+7 (Hardest)	7（最难）
+7 (Jordan)	7（Jordan）
+7 (Mercury)	7（水星）
+7 - Hardest	7-最难
+7 / 3	7/3
+7 / 4	7/4
+7 Coins 1 Credit	7币1次
+7 Coins 1 Credits	7币1次
+7 Coins 1 Play	7币1次
+7 Coins/1 Credit	7币1次
+7 Coins/2 Credits	7币2次
+7 Credits	7次
+7 Games Match	7局比赛
+7 Kinds	7种
+7 Lost Points	7次失败扣除
+7 coins	7币
+7 gives 1 more	投7额外多得1
+7 sec	7秒
+7 seconds	7秒
+7 shots / seconds	7发/秒
+7%	7%
+7-7	7-7
+7/5	7/5
+70	70
+70 (Cheat)	70（作弊）
+70 K	70 K
+70 Sec	70秒
+70 Seconds	70秒
+70 Secs	70秒
+70 sec	70秒
+70 seconds	70秒
+70%	70%
+70,000	70000
+70-78	70-78
+700	700
+7000	7000
+7000/2, 8000/3	7000/2，8000/3
+70000	70000
+70000 140000 210000	70000 140000 210000
+70000 150000	70000 150000
+70000 200000	70000 200000
+70000 200000 1M	70000 200000 1M
+70000 and 140000	70000和140000
+70000, 200000	70000,200000
+70000, every 90000	70000，之后每90000
+700000	700000
+7000000	7000000
+700K & 1.5M	700K&1.5M
+700K, 1.5M, 3M & 4.5M	700K,1.5M,3M&4.5M
+70K	70K
+70K 200K 500K...	70K 200K 500K...
+70K, 200K Only	仅70K、200K
+70K, Every 200K	70K，之后每200K
+70K, every 200K	70K，之后每200K
+70k	70k
+70k 140k	70k 140k
+70k 160k 90k+	70K 160K 90K+
+70k 200k	70k 200k
+70k 200k 1000k	70K 200K 1000K
+70k 200k 200k+	70K 200K 200K+
+70k 270k	70k 270k
+70k 270k 200k+	70K 270K 200K+
+70k 280k 1400k	70K 280K 1400K
+70k and 200k	70K和200K
+70k and every 150k	70k，之后每150k
+70k and every 200k	70k，之后每200k
+70k only	仅70K
+70k, 150k	70K,150K
+70k, 200k	70K,200K
+70k, 250k & 500k	70K,250K&500K
+70s	70秒
+71	71
+71%	71%
+72	72
+72%	72%
+73	73
+73%	73%
+74	74
+74%	74%
+75	75
+75 sec	75秒
+75%	75%
+750	750
+75000	75000
+750000	750000
+750k 1500k	750k 1500k
+75k 150k	75k 150k
+75k 150k 150k+	75K 150K 150K+
+76	76
+76%	76%
+77	77
+77%	77%
+78	78
+78%	78%
+79	79
+79%	79%
+7:00	7:00
+7K 70K	7k 70k
+7th inning	第7回合
+8	8
+8  (Normal)	
+8 (Difficult)	8（困难）
+8 (Hard)	8（困难）
+8 (Hardest)	8（最难）
+8 (Ligier)	8（Ligier）
+8 (Normal)	8（普通）
+8 (Strong)	8（强）
+8 (expert)	8（专家）
+8 / 5	8/5
+8 Coins 1 Credit	8币1次
+8 Coins 1 Credits	8币1次
+8 Coins 1 Play	8币1次
+8 Coins 3 Credits	8币3次
+8 Coins 3 Plays	8币3次
+8 Coins/1 Credit	8币1次
+8 Hard	8困难
+8 Letters	8字母
+8 Lost Points	8丢失分数
+8 Times	8次
+8 bars	8条槽
+8 coins 3 credits	8币3次
+8 seconds	8秒
+8 times	8次
+8 way Joystick	8向摇杆
+8%	8%
+8,000 Points	8000分
+8-Way	8向
+8/200/80/400	8/200/80/400
+8/6	8/6
+80	80
+80 Sec	80秒
+80 Seconds	80秒
+80 sec	80秒
+80 seconds	80秒
+80%	80%
+800	800
+800-2000	800-2000
+8000	8000
+8000 points	8000分
+80000	80000
+80000 150000	80000 150000
+80000 300000	80000 300000
+800000	800000
+800K	800K
+800k	800k
+800k 1500k	800K 1500K
+800k and 2000k only	仅800K和2000K
+800k only	仅800K
+80K 100K+	80K 100K+
+80K 200K 350K	80K 200K 350K
+80K, 500k, 2M, 5M, 10M	80K,500K,2M,5M,10M
+80K/160K/320K/640K	80K/160K/320K/640K
+80k	80k
+80k & Every 100k	80K，之后每100K
+80k 100k	80k 100k
+80k 150k	80k 150k
+80k 250k	80k 250k
+80k and 160k	80K和160K
+80k and every 100k	80k，之后每100k
+80k and every 120k	80k，之后每120k
+80k and every 160k	80k，之后每160k
+80k and every 400k	80k，之后每400k
+80k only	仅80K
+80k then every 100k	80K，之后每100K
+80k then every 80k	80K，之后每80K
+80k, 200k, 500k, 1000k	80K,200K,500K,1000K
+80k/160k/320k/640k	80K/160K/320K/640K
+80s	80
+81%	81%
+82%	82%
+83%	83%
+84%	84%
+85%	85%
+850	850
+86%	86%
+87%	87%
+88%	88%
+89%	89%
+8:00	8:00
+8:30	8:30
+8K & 16K ROM's	8K&16K ROM
+8K 80K	8k 80k
+8k 30k 30k+	8K 30K 30K+
+9	9
+9 / 4	9/4
+9 Coins 1 Credit	9币1次
+9 Coins 1 Credits	9币1次
+9 Coins 1 Play	9币1次
+9 Coins/1 Credit	9币1次
+9 Credits	9次
+9 per Credit	每次9个
+9 seconds	9秒
+9%	9%
+9-11	9-11
+9-9	9-9
+90	90
+90 K	90K
+90 Seconds	90秒
+90 Secs	90秒
+90 Units	90单元
+90 sec	90秒
+90 seconds	90秒
+90%	90%
+90'	90'
+900	900
+9000	9000
+90000	90000
+90000 + Difficulty * 10000	90000+难度*10000
+90000 and 180000	90000和180000
+900k 950k 990k	900K 950K 990K
+90K	90K
+90K Only	仅90K
+90k	90k
+90k 200k 110k+	90K 200K 110K+
+90k 240k 150k+	90K 240K 150K+
+90k 350k	90k 350k
+90s	90
+91%	91%
+92%	92%
+93%	93%
+94%	94%
+95%	95%
+96	96
+96%	96%
+97%	97%
+98%	98%
+99	99
+99 (Cheat)	99（作弊）
+99 Credits	99次
+99 Credits / Sound Test	99次/音效测试
+99 Men/Max Timer	99命/最大计时
+99 Times	99次
+99%	99%
+9999	9999
+9:00	9:00
+9:30	9:30
+9K 90K	9k 90k
+:1,2,3,4	:1,2,3,4
+:32/:24	:32/:24
+:48/:36	:48/:36
+? Senin Mode ?	?Senin模式?
+?? 0	?? 0
+?? 1	?? 1
+?? 2	?? 2
+?? 3	?? 3
+???	???
+A	A
+A (8 Levels)	A（8等级）
+A (Average)	A（平均）
+A (Easiest)	A（最简单）
+A (Easy)	A（简单）
+A (Longest)	A（最长）
+A (easy)	A（简单）
+A - 1c/1c B - 1c/2c	A-1币/1次 B-1币/2次
+A - 1c/2c B - 1c/4c	A-1币/2次 B-1币/4次
+A - 2c/3c B - 1c/3c	A-2币/3次 B-1币/3次
+A - 2c/5c B - 1c/5c	A-2币/5次 B-1币/5次
+A 1 Coin/1 Credit B 1 Coin/2 Credits	A 1币/1次 B 1币/2次
+A 1-1 B 1-1	A 1-1 B 1-1
+A 1/1 B 1/1	A 1/1 B 1/1
+A 1/1 B 1/2	A 1/1 B 1/2
+A 1/1 B 1/3	A 1/1 B 1/3
+A 1/1 B 1/4	A 1/1 B 1/4
+A 1/1 B 1/5	A 1/1 B 1/5
+A 1/1 B 1/6	A 1/1 B 1/6
+A 1/1 B 2/1	A 1/1 B 2/1
+A 1/1 B 2/3	A 1/1 B 2/3
+A 1/1 B 3/1	A 1/1 B 3/1
+A 1/1 B 4/1	A 1/1 B 4/1
+A 1/1 B 4/5	A 1/1 B 4/5
+A 1/2 B 1/1	A 1/2 B 1/1
+A 1/2 B 1/10	A 1/2 B 1/10
+A 1/2 B 1/11	A 1/2 B 1/11
+A 1/2 B 1/12	A 1/2 B 1/12
+A 1/2 B 1/2	A 1/2 B 1/2
+A 1/2 B 1/4	A 1/2 B 1/4
+A 1/2 B 1/5	A 1/2 B 1/5
+A 1/2 B 1/6	A 1/2 B 1/6
+A 1/2 B 2/1	A 1/2 B 2/1
+A 1/2 B 3/1	A 1/2 B 3/1
+A 1/3 B 1/1	A 1/3 B 1/1
+A 1/3 B 1/6	A 1/3 B 1/6
+A 1/3 B 2/1	A 1/3 B 2/1
+A 1/4 B 1/1	A 1/4 B 1/1
+A 1/5 B 1/1	A 1/5 B 1/1
+A 1/5 B 1/2	A 1/5 B 1/2
+A 1/6 B 1/1	A 1/6 B 1/1
+A 16	A 16
+A 1C 1C / B 1C 2C	A 1币1次 / B 1币2次
+A 1C 1C / B 1C 3C	A 1币1次 / B 1币3次
+A 1C 1C / B 1C 5C	A 1币1次 / B 1币5次
+A 1C 1C / B 1C 6C	A 1币1次 / B 1币6次
+A 1C/1C  B 1C/1C	A 1币/1次  B 1币/1次
+A 1C/1C  B 1C/3C	A 1币/1次  B 1币/3次
+A 1C/1C  B 1C/5C	A 1币/1次  B 1币/5次
+A 1C/1C  B 1C/6C	A 1币/1次  B 1币/6次
+A 1C/1C  B 2C/1C	A 1币/1次  B 2币/1次
+A 1C/1C  B 2C/3C	A 1币/1次  B 2币/3次
+A 1C/1C  B 4C/1C	A 1币/1次  B 4币/1次
+A 1C/1C  B 4C/5C	A 1币/1次  B 4币/5次
+A 1C/1C B 1C/1C	A 1币/1次 B 1币/1次
+A 1C/1C B 1C/2C	A 1币/1次 B 1币/2次
+A 1C/1C B 1C/3C	A 1币/1次 B 1币/3次
+A 1C/1C B 1C/4C	A 1币/1次 B 1币/4次
+A 1C/1C B 1C/5C	A 1币/1次 B 1币/5次
+A 1C/1C B 1C/6C	A 1币/1次 B 1币/6次
+A 1C/1C B 2C/1C	A 1币/1次 B 2币/1次
+A 1C/1C B 3C/1C	A 1币/1次 B 3币/1次
+A 1C/1P  B 1C/1P	A 1币/1次  B 1币/1次
+A 1C/1P  B 1C/1P  C 1C/1P	A 1币/1次  B 1币/1次  C 1币/1次
+A 1C/1P  B 1C/2P	A 1币/1次  B 1币/2次
+A 1C/1P  B 1C/3P	A 1币/1次  B 1币/3次
+A 1C/1P  B 1C/5P	A 1币/1次  B 1币/5次
+A 1C/1P  B 1C/6P	A 1币/1次  B 1币/6次
+A 1C/1P  B 1C/6P  C 1C/1P	A 1币/1次  B 1币/6次  C 1币/1次
+A 1C/1P  B 2C/1P	A 1币/1次  B 2币/1次
+A 1C/1P  B 2C/1P  C 1C/1C	A 1币/1次  B 2币/1次  C 1币/1次
+A 1C/1P  B 2C/1P  C 1C/1P	A 1币/1次  B 2币/1次  C 1币/1次
+A 1C/1P 2C/3P  B 1C/2P	A 1币/1次 2币/3次  B 1币/2次
+A 1C/1P 2C/3P  B 1C/3P	A 1币/1次 2币/3次  B 1币/3次
+A 1C/1P B 1C/4P	A 1币/1次 B 1币/4次
+A 1C/2C  B 1C/2C	A 1币/2次  B 1币/2次
+A 1C/2C B 1C/10C	A 1币/2次 B 1币/10次
+A 1C/2C B 1C/11C	A 1币/2次 B 1币/11次
+A 1C/2C B 1C/12C	A 1币/2次 B 1币/12次
+A 1C/2C B 1C/1C	A 1币/2次 B 1币/1次
+A 1C/2C B 1C/3C	A 1币/2次 B 1币/3次
+A 1C/2C B 1C/4C	A 1币/2次 B 1币/4次
+A 1C/2C B 1C/5C	A 1币/2次 B 1币/5次
+A 1C/2C B 1C/6C	A 1币/2次 B 1币/6次
+A 1C/2C B 2C/1C	A 1币/2次 B 2币/1次
+A 1C/2P  B 1C/12P	A 1币/2次  B 1币/12次
+A 1C/2P  B 1C/1P	A 1币/2次  B 1币/1次
+A 1C/2P  B 1C/1P  C 1C/2C	A 1币/2次  B 1币/1次  C 1币/2次
+A 1C/2P  B 1C/1P  C 1C/2P	A 1币/2次  B 1币/1次  C 1币/2次
+A 1C/2P  B 1C/6P	A 1币/2次  B 1币/6次
+A 1C/2P  B 2C/1P	A 1币/2次  B 2币/1次
+A 1C/2P  B 4C/1P  C 1C/2P	A 1币/2次  B 4币/1次  C 1币/2次
+A 1C/2P 2C/4P  B 1C/4P	A 1币/2次 2币/4次  B 1币/4次
+A 1C/2P 2C/5P  B 1C/5P	A 1币/2次 2币/5次  B 1币/5次
+A 1C/2P B 1C/2P	A 1币/2次 B 1币/2次
+A 1C/3C B 1C/1C	A 1币/3次 B 1币/1次
+A 1C/3C B 1C/3C	A 1币/3次 B 1币/3次
+A 1C/3C B 1C/6C	A 1币/3次 B 1币/6次
+A 1C/3C B 3C/1C	A 1币/3次 B 3币/1次
+A 1C/3P  B 2C/1P	A 1币/3次  B 2币/1次
+A 1C/3P  B 2C/1P  C 1C/3P	A 1币/3次  B 2币/1次  C 1币/3次
+A 1C/3P  B 3C/1P	A 1币/3次  B 3币/1次
+A 1C/3P  B 3C/1P  C 1C/3C	A 1币/3次  B 3币/1次  C 1币/3次
+A 1C/3P  B 3C/1P  C 1C/3P	A 1币/3次  B 3币/1次  C 1币/3次
+A 1C/3P B 1C/3P	A 1币/3次 B 1币/3次
+A 1C/4C B 4C/1C	A 1币/4次 B 4币/1次
+A 1C/4P  B 3C/1P  C 1C/4P	A 1币/4次  B 3币/1次  C 1币/4次
+A 1C/4P  B 4C/1P	A 1币/4次  B 4币/1次
+A 1C/4P  B 4C/1P  C 1C/4C	A 1币/4次  B 4币/1次  C 1币/4次
+A 1C/4P  B 4C/1P  C 1C/4P	A 1币/4次  B 4币/1次  C 1币/4次
+A 1C/4P B 1C/4P	A 1币/4次 B 1币/4次
+A 1C/5C B 5C/1C	A 1币/5次 B 5币/1次
+A 1C/5P  B 1C/1P  C 1C/5P	A 1币/5次  B 1币/1次  C 1币/5次
+A 1C/6C B 6C/1C	A 1币/6次 B 6币/1次
+A 1C/6P  B 1C/1P	A 1币/6次  B 1币/1次
+A 1C/99P  B 1C/99P	A 1币/99次  B 1币/99次
+A 2 Coins/3 Credits B 1 Coin/3 Credits	A 2币/3次 B 1币/3次
+A 2-1 B 1-2	A 2-1 B 1-2
+A 2/1 B 1/1	A 2/1 B 1/1
+A 2/1 B 1/2	A 2/1 B 1/2
+A 2/1 B 1/3	A 2/1 B 1/3
+A 2/1 B 1/5	A 2/1 B 1/5
+A 2/1 B 1/6	A 2/1 B 1/6
+A 2/1 B 2/1	A 2/1 B 2/1
+A 2/1 B 2/3	A 2/1 B 2/3
+A 2/1 B 2/5	A 2/1 B 2/5
+A 2/1 B 3/2	A 2/1 B 3/2
+A 2/3 B 2/1	A 2/3 B 2/1
+A 2/5 B 1/1	A 2/5 B 1/1
+A 2C 1C / B 1C 2C	A 2币1次 / B 1币2次
+A 2C 1C / B 1C 3C	A 2币1次 / B 1币3次
+A 2C 1C / B 1C 5C	A 2币1次 / B 1币5次
+A 2C 1C / B 1C 6C	A 2币1次 / B 1币6次
+A 2C/1C  B 1C/1C	A 2币/1次  B 1币/1次
+A 2C/1C  B 1C/3C	A 2币/1次  B 1币/3次
+A 2C/1C  B 1C/5C	A 2币/1次  B 1币/5次
+A 2C/1C  B 1C/6C	A 2币/1次  B 1币/6次
+A 2C/1C  B 2C/1C	A 2币/1次  B 2币/1次
+A 2C/1C B 1C/1C	A 2币/1次 B 1币/1次
+A 2C/1C B 1C/3C	A 2币/1次 B 1币/3次
+A 2C/1C B 3C/1C	A 2币/1次 B 3币/1次
+A 2C/1P  B 1C/1P	A 2币/1次  B 1币/1次
+A 2C/1P  B 1C/2P	A 2币/1次  B 1币/2次
+A 2C/1P  B 1C/2P 2C/5P	A 2币/1次  B 1币/2次 2币/5次
+A 2C/1P  B 1C/3P	A 2币/1次  B 1币/3次
+A 2C/1P  B 1C/3P  C 2C/1P	A 2币/1次  B 1币/3次  C 2币/1次
+A 2C/1P  B 2C/1P	A 2币/1次  B 2币/1次
+A 2C/1P  B 2C/1P  C 2C/1P	A 2币/1次  B 2币/1次  C 2币/1次
+A 2C/1P B 1C/2P	A 2币/1次 B 1币/2次
+A 2C/1P B 1C/3P	A 2币/1次 B 1币/3次
+A 2C/2P  B 1C/3P	A 2币/2次  B 1币/3次
+A 2C/3C B 7C/1C	A 2币/3次 B 7币/1次
+A 3-1 B 1-3	A 3-1 B 1-3
+A 3/1 B 1/1	A 3/1 B 1/1
+A 3/1 B 1/2	A 3/1 B 1/2
+A 3/1 B 1/3	A 3/1 B 1/3
+A 3/1 B 1/4	A 3/1 B 1/4
+A 3/1 B 1/5	A 3/1 B 1/5
+A 3/1 B 3/1	A 3/1 B 3/1
+A 3C 1C / B 1C 2C	A 3币1次 / B 1币2次
+A 3C 1C / B 1C 3C	A 3币1次 / B 1币3次
+A 3C 1C / B 1C 5C	A 3币1次 / B 1币5次
+A 3C 1C / B 1C 6C	A 3币1次 / B 1币6次
+A 3C/1C  B 1C/2C	A 3币/1次  B 1币/2次
+A 3C/1C  B 1C/4C	A 3币/1次  B 1币/4次
+A 3C/1C  B 3C/1C	A 3币/1次  B 3币/1次
+A 3C/1C B 1C/5C	A 3币/1次 B 1币/5次
+A 3C/1P  B 1C/3P	A 3币/1次  B 1币/3次
+A 3C/1P B 1C/2P	A 3币/1次 B 1币/2次
+A 3C/2C B 8C/1C	A 3币/2次 B 8币/1次
+A 4-1 B 1-4	A 4-1 B 1-4
+A 4/1 B 1/1	A 4/1 B 1/1
+A 4/1 B 1/4	A 4/1 B 1/4
+A 4C/1C B 1C/6C	A 4币/1次 B 1币/6次
+A 4C/1P  B 1C/4P	A 4币/1次  B 1币/4次
+A 4C/1P B 1C/1P	A 4币/1次 B 1币/1次
+A 5/1 B 1/6	A 5/1 B 1/6
+A Little	少量
+A and B	A和B
+A only	仅A
+A to B	A切B
+A to C	A切C
+A to E	A切E
+A- 1c/1c B-1c/6c	A-1币/1次 B-1币/6次
+A- 2c/1c B-1c/3c	A-2币/1次 B-1币/3次
+A: 1C/1C B: 1C/6C	A:1币/1次 B:1币/6次
+A: 2C/1C B: 1C/3C	A:2币/1次 B:1币/3次
+AES	AES
+AES Japan	AES 日版
+AES World	AES 世界版
+AES system	AES 系统
+Above Average	高于平均
+Accel by	加速由
+Acceleration Rate	加速度
+Accurate (Buffis)	精确（Buffis）
+Action Game Level	动作游戏难度
+Action Lives	初始生命数
+Activate 'Score Line'? (Cheat)	启用分数线？（作弊）
+Active High	高电平有效
+Active Low	低电平有效
+Adaptive Difficulty	自适应难度
+Add Time (after round clear)	回合通关后追加时间
+Add a Coin?	投币+1？
+Additional Bonus	额外奖励
+Additional Bonus (Second)	额外奖励（第二档）
+Additional Bonus Life	额外奖励生命
+Additional Obstacles	额外障碍物
+Additional Time	追加时间
+Adj's Lockout	调整锁定
+Adjustable	可调节
+Advance Level on Getting Diamond	拾取钻石提升关卡
+Advanced	高级
+Advertise & Playtime	演示&游玩时长
+Advertise Sound	演示音效
+Advertise Sound Off	演示音效关闭
+Advertise Sound On	演示音效开启
+Advertise sound	演示音效
+After 10 racks	10局之后
+After 15 Seconds	15秒后
+After 20 racks	20局之后
+After 3 Consecutive Wins	三连胜之后
+After 3rd Level	第3关之后
+After 4 Stages	4个关卡之后
+After 4th Level	第4关之后
+After Every Win	每次获胜之后
+After Inning 6	第6局之后
+After Innings 3 and 6	第3、6局之后
+After Innings 3, 5 and 7	第3、5、7局之后
+After Innings 5 and 7	第5、7局之后
+After Last Event	最后事件之后
+After Stage 10	第10关之后
+After VS Mode	对战模式结束后
+Alens' Speed	Alens速度
+Alien Challenge	外星人挑战
+Alien Craft Movement	外星飞船移动
+All Modes	全部模式
+All Rights Reserved	版权所有
+All Ships at Start (Cheat)	开局拥有全部飞船（作弊）
+All Tests	全部测试项
+All The Time	一直生效
+All The Time Vibration	持续震动
+Allow 2 Player Game	允许双人游戏
+Allow 2 Players Game	允许双人游戏
+Allow Buy In	允许续投
+Allow Continue	允许续关
+Allow Continue (Scramble)	允许续关（Scramble）
+Allow Continue (Vs. Mode)	允许续关（对战模式）
+Allow Diagonal Moves	允许斜向移动
+Allow Invulnerability (Cheat)	允许无敌（作弊）
+Allow Join	允许中途加入
+Allow Level Select	允许选关
+Allow P2 to Join / Always Split Screen	允许P2加入 / 始终分屏
+Allow P2 to Join Game	允许P2加入游戏
+Allow Pinfu With Tsumo	允许自摸平和
+Allow Pinfu with Tsumo	允许自摸平和
+Allow Round Select	允许选回合
+Allow VS Mode	允许对战模式
+Allow Versus Mode	允许对战模式
+Allow continue	允许续关
+Allow killing each other	允许互相攻击
+Allow vs match with 1 Credit	1次游戏机会即可对战
+Allow_Continue	允许续关
+Alpha Fighter Lives	Alpha战机生命数
+Alpha-Numeric	字母数字
+Alt. sound effects	替代音效
+Alternate	交替
+Alternate Controls	交替操作
+Alternate Enemies	敌人轮换
+Alternate, Dual	交替，双人
+Alternate, Single	交替，单人
+Alternating	轮流
+Alternative graphics	替换画面
+Always	总是
+Always Black	始终黑屏
+Always Hard	固定困难
+Always On	始终开启
+Always Player	玩家固定
+Always have gunsight power up	准星强化常驻
+Amber	琥珀色
+America Type	美版
+American (25c / 50c)	美式（25分/50分）
+Ammo Magazines at Start	开局弹匣数量
+Amusement	娱乐模式
+Analog	模拟
+Analog (Meter)	模拟（仪表）
+Analog (Unemulated)	模拟（未模拟）
+Analog Accelarator	模拟加速器
+Analog Wheel / Manual Trans	模拟方向盘 / 手动变速箱
+Analyzer	分析仪
+Answer Counts	答题次数
+Anthem Only	仅播放主题曲
+Antiquity	古旧版
+Any	任意
+Any Button to Start	任意键开始
+Appear In Last 30 Seconds	最后30秒出现
+Arcade	街机版
+Armors	护甲
+As Start Price	作为初始价格
+Asia	亚洲版
+Asia / Europe	亚/欧版
+Asia MV1B 263	亚洲 MV1B 263
+Ask Player	询问玩家
+Aspect Ratio	画面比例
+Astronauts Kidnapped	被绑架宇航员
+At 1 Loop	第1循环
+At Every Gamedemo	每次演示画面
+Atari/Namco	雅达利/南梦宫
+Athena (Japan Only)	Athena（仅日版）
+Athena (Japan)	Athena（日版）
+Athena / Taito (Japan)	Athena / 太东（日版）
+Atomic Point	原子分数
+Att Pay - 1P	赔付 - 1P
+Att Pay - 2P	赔付 - 2P
+Attack	攻击
+Attack Level	攻击等级
+Attack button to start	攻击键开始游戏
+Attendant Pay	管理员赔付
+Attract Animation	演示动画
+Attract Lights	演示灯光
+Attract Mode	演示模式
+Attract Music	演示音乐
+Attract Sound	演示音效
+Attract Sound on Title Screen	标题页演示音效
+Australia	澳大利亚
+Australia 1	澳大利亚1
+Austria	奥地利
+Austria (German Tuning license)	奥地利（德语调校授权）
+Austria 1	奥地利1
+Auto	自动
+Auto Data Sampling	自动数据采样
+Auto Fire	自动开火
+Auto High Score Reset	自动重置最高分
+Auto Mode After Reach	立直后自动模式
+Auto Reach	自动立直
+Auto Round Advance (Cheat)	自动进回合（作弊）
+Auto Shot	自动射击
+Auto Tsumo	自动自摸
+Auto Tsumo after Reach	立直后自动自摸
+AutoPlay Mode (Debug)	自动游玩（调试）
+Autofire	连发
+Automatic	自动
+Automatic Car Select	自动选车
+Automatic Game Start	自动开始游戏
+Available	可用
+Average	平均
+Avid Golfer	资深高尔夫选手
+Award Bonus Life	奖励生命
+Award Credit	奖励游戏次数
+B	B
+B (4 Levels)	B（4档难度）
+B (Easy)	B（简单）
+B (normal)	B（普通）
+B 14	B14
+B&W	黑白
+B/W	黑白
+B:120/A:100/M:100/BG:80	B:120/A:100/M:100/BG:80
+B:140/A:120/M:100/BG:80	B:140/A:120/M:100/BG:80
+B:160/A:140/M:120/BG:100	B:160/A:140/M:120/BG:100
+B:180/A:160/M:140/BG:120	B:180/A:160/M:140/BG:120
+BIOS	BIOS
+BIOS Version	BIOS版本
+BNS Enterprises	BNS Enterprises
+Back Gear	倒挡
+Back to Stage 1	回到第1关
+Background	背景
+Background Music	背景音乐
+Background Scenery	背景景物
+Background Sound	背景音效
+Background Test	背景测试
+Background Type	背景类型
+Backhand	反手
+Bad	差
+Ball Control Check	球控制检测
+Ball Save Barrier	保球屏障
+Ball Speed	球速
+Balls	球数
+Balls Have Eyes	球带追踪
+Balls Limit	球数上限
+Bank 1-5	存储组1-5
+Bank 1-6	存储组1-6
+Bank 2-1	存储组2-1
+Bank 2-2	存储组2-2
+Bank 2-3	存储组2-3
+Bank 2-4	存储组2-4
+Bank 2-5	存储组2-5
+Bank 2-6	存储组2-6
+Bank 2-7	存储组2-7
+Bank 2-8	存储组2-8
+Bank 3-1	存储组3-1
+Bank 3-2	存储组3-2
+Bank 3-3	存储组3-3
+Base Ship Invulnerability	母舰无敌
+Base Ship Invulnerability (Cheat)	母舰无敌（作弊）
+Base Time	基础时长
+Based on Inning	按局数判定
+Basic Player	基础玩家
+Battery Options	电池选项
+Battle Start credit	开局次数
+Beep	提示音
+Beer Frame	啤酒画面框
+Beer Frame Message	啤酒框提示文字
+Beetle	甲虫
+Before Draw	绘制前
+Before Exec	指令执行前
+Beginner	新手
+Beginning of Stage	关卡起始
+Belgium	比利时
+Belgium 1	比利时1
+Belgium 2	比利时2
+Best	最佳
+Best 5 Scores	前五高分
+Best of 1	一局定胜负
+Best of 3	三局两胜
+Best of 5	五局三胜
+Best of 7	七局四胜
+Bet	下注
+Better	较好
+Betting Clock Speed	下注倒计时速度
+Biff's Attack Power	Biff攻击威力
+Big	大
+Biggest	最大
+Bill Validator	纸币识别器
+Bios Version	BIOS版本
+Bios select (Fake)	BIOS选择（伪）
+Bird Speed	飞鸟速度
+Bit Fast	稍快
+Bit Slow	稍慢
+Blank special rapid multiple shots	空白特殊快速连射
+Blinking Brick Awards 30 Seconds	闪烁砖块奖励30秒
+Blitter Delay	Blitter延迟
+Blitter Timing	Blitter时序
+Block Carnival	方块嘉年华
+Blocks Don't Drop	方块不下落
+Blood	血腥开关
+Blood Color	血液颜色
+Blood Colour	血液颜色
+Blood Effect	血腥效果
+Blood Free Mode	无血腥模式
+Blood Level	血腥等级
+Blood Mode	血腥模式
+Blood color	血液颜色
+Blue	蓝色
+Blue, Weird mountains	蓝色，奇异山脉
+Board 1 (Main)	板1（主）
+Board 2 (Sub)	板2（副）
+Board ID	板ID
+Boat Motor	船马达
+Bobble Bobble	Bobble Bobble
+Body Check	机身检测
+Body Fault	机身故障
+Bomb	炸弹
+Bomb Stock	炸弹存量
+Bomber Man	炸弹人
+Bomber Man World	炸弹人世界版
+Bomber Stock	炸弹存量
+Bombs	炸弹
+Bongo Time	Bongo计时
+Bonus	奖励
+Bonus 1st/2nd	奖励第1/2档
+Bonus Adder	奖励加分
+Bonus Advantage	奖励优势
+Bonus At	奖励触发分数
+Bonus Ball	奖励球
+Bonus Balls (Multiple coins)	奖励球（多币）
+Bonus Bar Level	奖励条等级
+Bonus City	奖励城市
+Bonus Coin Adder	奖励币增量
+Bonus Coins	奖励币
+Bonus Credit for 4 Coins	投4币赠送次数
+Bonus Credits	奖励次数
+Bonus Energy	奖励能量
+Bonus Every	每达到该值奖励
+Bonus Fighter (1,2,3) / (5)	奖励战机(1,2,3)/(5)
+Bonus Game Only	仅奖励关卡
+Bonus Help	奖励提示
+Bonus Holes	奖励洞
+Bonus Human Every	玩家每达到该值奖励
+Bonus Item Select (cheat)	奖励道具选择（作弊）
+Bonus Level	奖励关卡
+Bonus Levels (in thousands)	奖励关卡（千分单位）
+Bonus Life	奖励生命
+Bonus Life (1,2,3) / (5)	奖励生命(1,2,3)/(5)
+Bonus Life (Galactic Convoy)	奖励生命（银河护航）
+Bonus Life (Galaxian)	奖励生命（小蜜蜂）
+Bonus Life (Ghost Muncher)	奖励生命（幽灵吞噬）
+Bonus Life / Enemy Bullet Speed	奖励生命/敌弹速度
+Bonus Life For Final UFO	击毁最终UFO奖励生命
+Bonus Life Occurrence	奖励生命触发
+Bonus Life Type	奖励生命类型
+Bonus Life/Continue	奖励生命/续关
+Bonus Life?	是否奖励生命？
+Bonus Lives	奖励生命
+Bonus Occurrence	奖励触发
+Bonus Ocurrence	奖励触发
+Bonus Points	奖励分
+Bonus Points Rate	奖励分倍率
+Bonus Quiz	奖励问答
+Bonus Shields	奖励护盾
+Bonus Stage Energy	奖励关卡能量
+Bonus Time	奖励时间
+Bonus Type	奖励类型
+Bonus Vitality	奖励体力
+Bonus life	奖励生命
+Bonus only	仅奖励关卡
+Bonus time set	奖励时间设定
+Bonus?	是否开启奖励？
+Bonus_Life	奖励生命
+Bonuses	奖励项
+Boom Switch	爆炸开关
+Bosses' messages	Boss提示文字
+Both Off	两者关闭
+Both On	两者开启
+Both Teams' Games Over	两队全部结束
+Bounce Chambers Points	弹跳舱得分
+Bowl Timer	保龄球计时
+Bowling Difficulty	保龄球难度
+Boxes to Marvels	方块转奇迹
+Boxing Match	拳击赛
+Br (Bw)	Br(Bw)
+Brazil	巴西
+Break Time	休息时长
+Brightness	亮度
+Brink Time	临界时长
+Bu	Bu
+Buggy Boy/Taito	Buggy Boy/太东
+Buggy Boy/Tatsumi	Buggy Boy/Tatsumi
+Build 2.1.0212	版本 2.1.0212
+Build 2.1.1811	版本 2.1.1811
+Build 2.3.0320	版本 2.3.0320
+Bullet Color	子弹颜色
+Bullet's Speed	子弹速度
+Bullets	子弹
+Bullets per Magazine	每弹匣子弹数
+Burn-in Test	烧屏测试
+Busy Sleep (test)	忙等待（测试）
+Button	按键
+Button 1	按键1
+Button 1 Normal, Button 3 Rapid Fire	按键1普通，按键3连发
+Button 1 Rapid Fire, Button 3 No Function	按键1连发，按键3无功能
+Button 2 (Cocktail) (Not a DIP)	按键2（台桌式）（非DIP）
+Button 2 (Not a DIP)	按键2（非DIP）
+Button A	A键
+Button B	B键
+Button Layout	按键布局
+Buttons	按键
+Buttons Layout	按键布局
+Buy Balls With Credits	用次数购买球
+Buy In	续投
+Buy In Price	续投价格
+Buy Screen Bonus Points	购买画面奖励分
+Buy in During Final Round	最后回合可续投
+Buy-In	续投
+Buy-In Feature	续投功能
+Buy-in	续投
+C	C
+C (Hard)	C（困难）
+C (hard)	C（困难）
+CD & Printer	CD与打印机
+CD Loading Speed	CD读取速度
+CDZ BIOS (SMKDAN 0.7b DEC 2010)	CDZ BIOS（SMKDAN 0.7b 2010.12）
+CMOS	CMOS
+CP Single	单人对战
+CP Tag	组队对战
+CPS1 Backdrop (fake)	CPS1背景（伪）
+CPU Player During Multi-Player Game	多人游戏时CPU替补
+CPU Strength	CPU强度
+CPU starts with +6 pts	CPU开局+6分
+Cabinet	机台类型
+Cabinet 1 Controls	机台1操作
+Cabinet 2 Controls	机台2操作
+Cabinet ID	机台ID
+Cabinet Setting	机台设置
+Cabinet Style	机台样式
+Cabinet Type	机台类型
+Call SW	呼叫开关
+Campaign	战役
+Campaign Mode	战役模式
+Can Join During Game	游戏中可加入
+Cancel per credit	单次机会可取消
+Candle	Candle
+Capsule Mode	胶囊模式
+Car	赛车
+Car Hunt Lives	追车生命数
+Car On Extended Play	追加游玩赛车
+Car Type(A)	车型A
+Car Type(B)	车型B
+Card Check	卡片检测
+Card Dispenser	发卡器
+Cardless Mode	无卡模式
+Carolde's Attack Power	Carolde攻击威力
+Castle of Dragon	龙之城堡
+Cell Move	格子移动
+Censor Pictures	图片屏蔽
+Censored Girls	女性画面屏蔽
+Center	居中
+Center Coin	居中投币
+Center Line	中线
+Center Mech	居中机构
+Champion Edition	冠军版
+Championship Game	冠军赛
+Chance Count	机会次数
+Change Setup	修改设置
+Change between Rounds	回合间可修改
+Character Speed	角色速度
+Character Test	角色测试
+Charge by ...	收费规则
+Cheap Continue	低成本续关
+Cheat 1	作弊1
+Cheat 2	作弊2
+Cheating	作弊开启
+Checkered Flag	终点旗
+Chequered Flag	终点旗
+China	中国
+China Tiles	中国牌
+Chinese	中文
+Choose Bonus	选择奖励
+Choose Bonus (Cheat)	选择奖励（作弊）
+Choose Race (US EU FR)	选择赛道（美/欧/法）
+Chute Type	投币通道类型
+Circuit Boards	电路板
+Cities	城市
+City	城市
+Clear	清除
+Clear 'doors' after life lost	失去生命后清除门
+Clear Counters	清空计数器
+Clear Credits on Reset	复位清空次数
+Clear Memory	清空内存
+Clear Men	清空生命
+Clear NVRAM (On, reset, Off, reset)	清空NVRAM（开,复位,关,复位）
+Clear RAM	清空RAM
+Clear Round Allowed	允许清空回合
+Clear Stage Power Up	通关强化
+Clear Swear Words	屏蔽脏话
+Cleared	已通关
+Clip Margin (test)	裁切边距（测试）
+Clock Of Time Limit	限时计时
+Clock Speed	时钟速度
+Cockpit	座舱
+Cockpit Conversion	座舱改装
+Cocktail	台桌式
+Cocktail (2 Players)	台桌式（双人）
+Cocktail (4 Players)	台桌式（四人）
+Cocktail P2 Screen	台桌机P2画面
+Coctail	台桌式（拼写变体）
+Code select (Must reload)	代码选择（需重载）
+Coin	投币
+Coin #1 multiplier	1号币倍率
+Coin #2 multiplier	2号币倍率
+Coin / Credits	币/次数
+Coin 1	币1
+Coin 2	币2
+Coin 3	币3
+Coin : Credit	币:次数
+Coin A	投币A
+Coin A & B	币A&B
+Coin A (EU FR)	币A（欧/法）
+Coin A (JP US)	币A（日/美）
+Coin A (Mode 2)	币A（模式2）
+Coin A 1/1 Coin B 1/1 Coin C 1/2	币A 1/1 币B 1/1 币C 1/2
+Coin A 1/2 Coin B 1/2 Coin C 1/4	币A 1/2 币B 1/2 币C 1/4
+Coin A 1C/1C Coin B 1C/4C	币A 1C/1C 币B 1C/4C
+Coin A 1C/1C Coin B 1C/5C	币A 1C/1C 币B 1C/5C
+Coin A 1C/3C Coin B 2C/7C	币A 1C/3C 币B 2C/7C
+Coin A 2/1 Coin B 2/1 Coin C 1/1	币A 2/1 币B 2/1 币C 1/1
+Coin A 2C/1C Coin B 1C/3C	币A 2C/1C 币B 1C/3C
+Coin A/B	币A/B
+Coin B	投币B
+Coin B (EU FR)	币B（欧/法）
+Coin B (JP US)	币B（日/美）
+Coin B (Mode 2)	币B（模式2）
+Coin B Value	币B面值
+Coin Box	钱箱
+Coin C	投币C
+Coin Case	币盒
+Coin Chute	投币道
+Coin Chute Type	投币道类型
+Coin Chutes	投币滑道
+Coin Counters	投币计数器
+Coin Drop - 1P	1P投币触发
+Coin Drop - 2P	2P投币触发
+Coin During Game	游戏中投币
+Coin Info	投币信息
+Coin Lockout Present?	投币锁定生效？
+Coin Mechanism	投币机构
+Coin Meter	投币计量表
+Coin Meters	投币计量表
+Coin Mode	投币模式
+Coin Multiplier	投币倍率
+Coin Out	退币
+Coin Per Play Display	每局投币显示
+Coin Rate Slot A	A口投币费率
+Coin Rate Slot B	B口投币费率
+Coin SW 1	投币开关1
+Coin SW 2	投币开关2
+Coin Sense 1 - 1P	1P投币感应1
+Coin Sense 1 - 2P	2P投币感应1
+Coin Sense 2 - 1P	1P投币感应2
+Coin Sense 2 - 2P	2P投币感应2
+Coin Sensor	投币传感器
+Coin Setup	投币设置
+Coin Slot	投币口
+Coin Slot A	投币口A
+Coin Slot B	投币口B
+Coin Slot(s)	投币口
+Coin Slots	投币口
+Coin Test	投币测试
+Coin Type	币种类型
+Coin chutes	投币滑道
+Coin mechanism	投币机构
+Coin mode	投币模式
+Coin play	投币游玩
+Coin slot	投币口
+Coin to Credit	投币转次数
+Coin to Start	投币开始游戏
+Coin/Free play	投币/免费模式
+Coin/Heart/Help/6-Help	币/爱心/助命/6助命
+Coin/Time	投币/计时
+Coin1 / Coin2	币1/币2
+Coin_A	币A
+Coin_B	币B
+Coinage	投币费率
+Coinage (Galactic Convoy)	投币费率（银河护航）
+Coinage (Galaxian)	投币费率（小蜜蜂）
+Coinage (Ghost Muncher)	投币费率（幽灵吞噬）
+Coinage (Mode 1)	投币费率（模式1）
+Coinage (Scramble)	投币费率（Scramble）
+Coinage 1	投币费率1
+Coinage 2	投币费率2
+Coinage Bonus	投币奖励
+Coinage Display	投币费率显示
+Coinage Mode	投币费率模式
+Coinage Mode 1	投币费率模式1
+Coinage Source	投币费率来源
+Coinage Type	投币费率类型
+Coinage affects	投币费率影响项
+Coins	投币
+Coins Required	所需币数
+Coins per Life Unit	每生命单位所需币数
+Coins to Continue	续关所需币数
+Coins/Credit A	币/次数 A
+Coins/Credit B	币/次数 B
+Coins/Credits	币/次数
+Collisions	碰撞判定
+Color	颜色
+Color Bar Test	彩条测试
+Color Improvement	色彩增强
+Color Map	色表
+Color Mode	色彩模式
+Color Overlay	颜色叠加层
+Color Settings	色彩设置
+Color Test	色彩测试
+Color test	色彩测试
+Colour Change	颜色切换
+Com put	Comput（拼写错）
+Combined	合并
+Comic Book Offer	漫画赠品
+Commmunicaton	通信（拼写错）
+Common	通用
+Common Coin Mech	共用投币机构
+Communication	通信
+Communication Mode	通信模式
+Company Copyright	公司版权
+Complete Bonus	通关奖励
+Complete Invulnerability	完全无敌
+Complete Invulnerability (Cheat)	完全无敌（作弊）
+Complete Mode	通关模式
+Complex	复杂
+Computer Demonstration	电脑演示
+Computer Hand Open	电脑手牌翻开
+Computer Strength	电脑强度
+Computer's AI (VS Mode)	电脑AI（对战模式）
+Connection Error	连接错误
+Constant	恒定
+Contest	竞赛
+Continue	续关
+Continue Coin	续关投币
+Continue Coins	续关币数
+Continue Discount	续关折扣
+Continue Limit	续关上限
+Continue Mode	续关模式
+Continue Play	续关游玩
+Continue Play Off	关闭续关游玩
+Continue Play On	开启续关游玩
+Continue Plus 1up	续关附赠1UP
+Continue Price	续关价格
+Continue after game over? (Cheat)	GameOver后可续关？（作弊）
+Continue coin	续关投币
+Continue if player busts	玩家爆牌可续关
+Continue impossible	禁止续关
+Continue mode	续关模式
+Continue play	续关游玩
+Continue play time	续关时长
+Continues	续关次数
+Continuous	连续
+Continuous Energy Increment	能量持续递增
+Continuous Play	连续游玩
+Control	操作方式
+Control Configuration	操作配置
+Control Panel	控制面板
+Control Panel Type	控制面板类型
+Control Type	控制类型
+Control in 3D Stages	3D关卡操作
+Controller	控制器
+Controller Select	控制器选择
+Controller Type	控制器类型
+Controls	操作方式
+Controls ?	操作设置？
+Copyright	版权所有
+Copyright Notice	版权声明
+Copyright String	版权文本
+Countdown Speed	倒计时速度
+Countdown Timer	倒计时器
+Counter Check	计数器检测
+Counters	计数器
+Country	地区
+Country Code	地区代码
+Crash Bombs	撞击炸弹
+Crash Loss Time	撞击损失时长
+Crash only	仅撞击判定
+Crazy Scolling	疯狂卷轴（拼写错）
+Crazy Scrolling	疯狂卷轴
+Credit	游戏次数
+Credit Awarded	已奖励次数
+Credit In	次数计入
+Credit Info	次数信息
+Credit Limit	次数上限
+Credit Minimum	最低次数
+Credit Mode	次数模式
+Credit Payout	次数赔付
+Credit Power	次数威力
+Credit Retention	次数保留
+Credit Service	次数服务
+Credit configuration	次数配置
+Credit to Start	开局所需次数
+Credit to start	开局所需次数
+Credit(s) to Start	开局所需次数
+Credit(s)/Ships	次数/飞船
+Credits	游戏次数
+Credits A	次数A
+Credits B	次数B
+Credits Buy Lives During Play	游玩中用次数购买生命
+Credits Display	次数显示
+Credits For 9-Hole	9洞所需次数
+Credits For Extra Hitpoints	额外血量所需次数
+Credits Needed	所需次数
+Credits Per Note	每纸币兑换次数
+Credits To Continue (Vs)	对战续关次数
+Credits To Play	游玩次数
+Credits To Start	开局次数
+Credits To Start (Vs)	对战开局次数
+Credits for 1 Player	单人开局次数
+Credits for 2 Player	双人开局次数
+Credits for Continue	续关次数
+Credits needed	所需次数
+Credits only	仅次数模式
+Credits per Player	每玩家次数
+Credits to Continue	续关次数
+Credits to Start	开局次数
+Credits to Start (Normal)	普通模式开局次数
+Credits to Start (Normal/VS)	普通/对战开局次数
+Credits to Start (VS)	对战开局次数
+Crocodiles (Tong Boy)	鳄鱼（Tong Boy）
+Cropped	裁切
+Cross Hatch	交叉影线
+Cross Hatch Pattern	交叉影线图案
+Crosshair Pattern	准星样式
+Currency	货币
+Curve Effect	曲线效果
+Cyclic	循环
+D	D
+D (Difficult)	D（困难）
+D (Shortest)	D（最短）
+D (Very Hard)	D（非常困难）
+D (more hard)	D（更难）
+D (very hard)	D（非常困难）
+DIP1 (Test)	DIP1（测试）
+DIP2 (Freeze)	DIP2（冻结）
+DL 1275	DL 1275
+DL 4SS	DL 4SS
+DMC Bit-Reversal	DMC位反转
+DSW-B bits 2-0	DSW-B 第0~2位
+DSW1	DSW1
+DSW2	DSW2
+DSW3 Unknown 1	DSW3 未知项1
+DSW3 Unknown 3	DSW3 未知项3
+DSW4	DSW4
+DSWS	DSW开关组
+Damage	伤害
+Damage Cleared at Continue	续关清空伤害
+Damage From Beam Cannon	光束炮伤害
+Damage From Machine Gun	机枪伤害
+Damage From Missile	导弹伤害
+Damage Level	伤害等级
+Damage Multiplier	伤害倍率
+Dark	暗
+Darker	更暗
+Data East Corp	数据东公司
+Data East Corporation	数据东公司
+Data East Corporation (Liberation)	数据东公司（Liberation）
+Data East USA	数据东美国
+Data East USA (Dual Assault)	数据东美国（Dual Assault）
+Data East USA Inc	数据东美国分公司
+Data Initialized	数据已初始化
+Data Remaining	剩余数据
+Datsui Count After Continue	续关后得点计数
+Debug	调试
+Debug Alpha Mode (debug console/logfile)	调试Alpha模式（控制台/日志）
+Debug Display	调试显示
+Debug Mode	调试模式
+Debug Mode (Cheat)	调试模式（作弊）
+Debug Mode (Hack)	调试模式（破解）
+Debug Mode 2 lap	调试模式2圈
+Debug test menu	调试测试菜单
+Deck ver. 6 (Git Ver 1.3)	牌组版本6（Git版本1.3）
+Deep Scan Lives	Deep Scan生命数
+Default	默认
+Default + 0:15	默认+0分15秒
+Default + 1:00	默认+1分00秒
+Default - 0:10	默认-0分10秒
+Default - 0:15	默认-0分15秒
+Default - 1:00	默认-1分00秒
+Default - 2:00	默认-2分00秒
+Default Balls	默认球数
+Default Cards	默认牌数
+Default Time	默认时长
+Default card type	默认牌型
+Default episode	默认章节
+Defensive Man Pause	防守角色暂停
+Deltronics Model	Deltronics型号
+Deluxe	豪华版
+Deluxe (Analog Pedals/Self-Center Wheel)	豪华（模拟踏板/自回中方向盘）
+Deluxe Motorized Cabinet	豪华动感机台
+Demo	演示
+Demo Arm	演示臂
+Demo Freeze Mode	演示冻结模式
+Demo Lamp	演示灯
+Demo Message Language	演示文字语言
+Demo Mode	演示模式
+Demo Mode (Unlim Lives, Start 2=Adv. (Cheat)	演示模式（无限生命，2键进阶，作弊）
+Demo Music	演示音乐
+Demo Sound	演示音效
+Demo Sound / Video Freeze	演示音效/画面冻结
+Demo Sound Interval	演示音效间隔
+Demo Sound Off	演示音效关闭
+Demo Sound On	演示音效开启
+Demo Sound Setup	演示音效设置
+Demo Sound/Game Mode	演示音效/游戏模式
+Demo Sounds	演示音效
+Demo Sounds & Music	演示音效与音乐
+Demo Sounds Off	演示音效关闭
+Demo Sounds On	演示音效开启
+Demo Sounds?	开启演示音效？
+Demo Speech	演示语音
+Demo Voices	演示语音
+Demo mode	演示模式
+Demo scene	演示场景
+Demo sound	演示音效
+Demo sounds	演示音效
+Demo_Sounds	演示音效
+Demonstration Sound	演示音效
+Denjin Makai II	电神魔傀2
+Denmark	丹麦
+Denmark (German Tuning license)	丹麦（德语调校授权）
+Development 0	开发版0
+Development 1	开发版1
+Development 2	开发版2
+Development 3	开发版3
+Development Kit	开发套件
+Device Type	设备类型
+Diag Step	诊断步进
+Diagnostic Tests	诊断测试
+Diagnostics	诊断
+Dial	拨盘
+Dice Appear at	骰子出现时机
+Dice Chance	骰子机会
+Difficult	困难
+Difficult 1	困难1
+Difficult 2	困难2
+Difficult 3	困难3
+Difficult 4	困难4
+Difficult Bonus	困难档奖励
+Difficult-1	困难-1
+Difficult-2	困难-2
+Difficulty	难度
+Difficulty (1P)	难度（1P）
+Difficulty (2P)	难度（2P）
+Difficulty (Course)	难度（赛道）
+Difficulty (Enemys strength)	难度（敌人强度）
+Difficulty (Extend)	难度（奖励生命）
+Difficulty (Flippers)	难度（弹珠挡板）
+Difficulty (Outlanes)	难度（弹珠边沟）
+Difficulty (Players strength)	难度（玩家强度）
+Difficulty (Stage 1-3)	难度（关卡1-3）
+Difficulty (Stage 4-5)	难度（关卡4-5）
+Difficulty (Time)	难度（时限）
+Difficulty (unused ?)	难度（未使用？）
+Difficulty - Mogura Nian	难度-Mogura Nian
+Difficulty - Select of Mogura	难度-Mogura选择
+Difficulty 1	难度1
+Difficulty 1 (time/speed)	难度1（时间/速度）
+Difficulty 2	难度2
+Difficulty 2 (other cars)	难度2（其他车辆）
+Difficulty A	难度A
+Difficulty B	难度B
+Difficulty Switch	难度开关
+Difficulty for Catching Ball	接球难度
+Difficulty increases at level	该等级后难度上升
+Difficulty of EXTRA	EXTRA难度
+Difficulty of Lola	Lola难度
+Difficulty vs. 2P	对战2P难度
+Difficulty vs. CPU	对战CPU难度
+Difficulty?	难度设置？
+Digital	数字
+Digital (LED)	数字（LED）
+Dino	Dino
+Dip 1	DIP1
+Dip 2	DIP2
+Dip 3	DIP3
+Dip 4	DIP4
+Dip 5	DIP5
+Dip 6	DIP6
+Dip 7	DIP7
+Dip 8	DIP8
+Dip Control	DIP控制
+Dip Info	DIP信息
+Dip Switch	DIP开关
+Dip Switch Display	DIP开关显示
+Dipswitch	DIP开关
+Dipswitch Coinage	DIP投币费率
+Directional shots curve up or down	定向射击弹道上下弯曲
+Disable	关闭
+Disable All Coins	禁用全部投币
+Disable Ba-Chieh	关闭Ba-Chieh
+Disable Background Fading (HACK)	关闭背景渐隐（破解）
+Disable Classic Mode	关闭经典模式
+Disable H Pose	禁用H姿势
+Disable Instruction Screen	关闭说明画面
+Disable Pedal	禁用踏板
+Disabled	关闭
+Disabled/Free Play (if Coin A)	禁用/免费模式（投币A触发）
+Disabled/Free Play (if Coin B)	禁用/免费模式（投币B触发）
+Disallow Game Over (Cheat)	禁止GameOver（作弊）
+Discount	折扣
+Discount To Continue	续关折扣
+Discount continue	续关折扣
+Discounted Continue Play	折扣续玩
+Disk	磁盘
+Display	显示
+Display Coinage	显示投币费率
+Display Combos	显示连击
+Display Copyright	显示版权
+Display Instructions	显示说明
+Display Next Ball	显示下一颗球
+Display Options	显示选项
+Display Score	显示分数
+Display Strength and Position	显示强度与位置
+Display Warning	显示警告
+Display Year	显示年份
+Distributer Unico	发行商Unico
+Do not Change DSW2 4	请勿修改DSW2第4位
+Do not change DSW1 1-3	请勿修改DSW1 1~3位
+Do not change DSW2 1&2	请勿修改DSW2 1、2位
+Dogfight	缠斗
+Dollar Bill Validator	美元验钞机
+Dollar Receptor	美元接收口
+Domestic	本土版
+Don Den Button	Don Den按键
+Don Den Count	Don Den计数
+Don Den Key	Don Den触发键
+Don't Change	请勿修改
+Don't Erase	不清除
+Don't Touch	请勿改动
+Don't change	请勿修改
+Don't use	不启用
+Door Close	机门关闭
+Door Open	机门打开
+Doors for bonus	门触发奖励
+Double	双倍
+Double Bet	双倍下注
+Double Company	双倍赔付
+Double monitor, 4 players	双屏，四人
+Down Limit SW	下限开关
+Dragon Unit	龙单元
+Draw Debug Lines	绘制调试线
+Draw New Tile (Part 3 Only)	摸新牌（仅第3部分）
+Draw Objects	绘制物件
+Draw SF.	绘制特效
+Dream Land	梦幻岛
+Dress Dress Dress	服装切换
+Dress Half Half	半遮服装
+Dress Half Naked	半露服装
+Drive	驱动
+Drop Target	下落靶
+Dual	双人
+Dynablaster	Dynablaster
+E	E
+ECA	ECA
+ERG	ERG
+Early SoundCPU emulation mode. (HACK)	早期SoundCPU模拟模式（破解）
+Easier	较简单
+Easiest	最简单
+Easy	简单
+Easy (130)	简单（130）
+Easy 1	简单1
+Easy 2	简单2
+Easy 3	简单3
+Easy 4	简单4
+Easy 9	简单9
+Easy Super Missile Attack	简易超级导弹攻击
+Easy?	简单难度？
+Econ Upright	经济型直立机台
+Effect	特效
+Electrohome	Electrohome
+Emulated Crosshair	模拟准星
+Enable	开启
+Enable Adult Affairs Category	开启成人分类
+Enable Female Voices	启用女性语音
+Enable H/W Tests Menu	开启硬件测试菜单
+Enable Onscreen Diagnostics	开启屏幕诊断
+Enable debug dip	开启调试DIP
+Enable high-quality music w/samples	开启高质量采样音乐
+Enabled	开启
+End Line Position	终点线位置
+End of Level Pepper	关卡结束Pepper
+End of Race Time Bonus	比赛结束时间奖励
+End of game	游戏结束
+Endless	无尽模式
+Endless (Cheat)	无尽模式（作弊）
+Endless Difficulty	无尽难度
+Endless Game	无尽游戏
+Endless Game (Cheat)	无尽游戏（作弊）
+Ends	结束
+Enemies	敌人
+Enemies Energy	敌人能量
+Enemies Number & Speed	敌人数量与速度
+Enemies Speed	敌人速度
+Enemy Bullet Speed	敌弹速度
+Enemy Bullets	敌方子弹
+Enemy Bullets Vulnerable	敌弹可被击毁
+Enemy Crafts	敌机
+Enemy Delay	敌人延迟
+Enemy Encounter Rate	敌兵出现概率
+Enemy Fire Rate	敌人开火频率
+Enemy Missiles	敌方导弹
+Enemy Movement	敌人移动方式
+Enemy Shots	敌方射击
+Enemy Strength	敌人强度
+Enemy Vehicles	敌方载具
+Enemy Weapon Speed	敌人武器速度
+Enemy's Speed	敌人速度
+Enemy's Vitality	敌人体力
+Enemy's Weapon Speed	敌人武器速度
+Enemys Attack Frequency	敌人攻击频率
+Enemys Attack Power	敌人攻击力
+Energy	能量
+Energy Bonus	能量奖励
+Energy Consumption	能量消耗
+Energy Decrease	能量衰减
+Energy Decrease Rate	能量衰减速率
+Energy Loss	能量损失
+Energy Meter	能量计量表
+Energy Power Decrease on Continue	续关后能量上限降低
+Energy Timer	能量计时
+Energy Units	能量单位
+England	英国
+English	英语
+English (10p / 20p)	英语（10便士/20便士）
+English (buggy!)	英语（有BUG）
+English Only	仅英语
+English Subtitles	英文字幕
+Entering	进入
+Environmental	环境
+Erase Backup Ram	清除备份RAM
+Erase on Reset	复位时清除
+Erogatore Gettoni	投币器（意大利语）
+Erogatore Ticket	彩票出票器（意大利语）
+Error	错误
+Euro	欧元
+Europ Type	欧洲版类型
+Europe	欧洲
+Europe (German Tuning license)	欧洲（德语调校授权）
+Europe (Nova Apparate GMBH & Co)	欧洲（Nova Apparate公司授权）
+Europe (Nova Apparate license)	欧洲（Nova Apparate授权）
+Europe (Taito Corp license)	欧洲（太东授权）
+Europe (Taito Corporation Japan)	欧洲（日本太东）
+Europe D, Newer	欧洲D版，新版
+Europe D, Older	欧洲D版，旧版
+Europe, USA (Atari Games)	欧/美版（雅达利）
+Europe?	欧洲版？
+European	欧洲版
+Event Select	事件选择
+Event Selection	事件选择
+Every	每
+Every 100,000	每100000分
+Every 1000 coins	每1000枚币
+Every 10000	每10000分
+Every 100000	每100000分
+Every 1000000	每1000000分
+Every 100k	每10万分
+Every 10k	每1万分
+Every 14000	每14000分
+Every 150,000	每150000分
+Every 15000	每15000分
+Every 15000 points	每15000分
+Every 150000	每150000分
+Every 150k	每15万分
+Every 18000	每18000分
+Every 1set	每1局
+Every 1st Down	每一次首攻
+Every 2	每2次
+Every 2 Demo Cycles	每2轮演示循环
+Every 2 Mil	每2百万分
+Every 2 Minutes	每2分钟
+Every 200,000	每200000分
+Every 20000 points	每20000分
+Every 200000	每200000分
+Every 200k	每20万分
+Every 20k	每2万分
+Every 240000	每240000分
+Every 2set	每2局
+Every 3 Demo Cycles	每3轮演示循环
+Every 300 coins	每300枚币
+Every 300,000	每300000分
+Every 30000	每30000分
+Every 300000	每300000分
+Every 300k	每30万分
+Every 300k - 500k	每30万～50万分
+Every 30k	每3万分
+Every 3rd Loop	每3轮循环
+Every 3set	每3局
+Every 4	每4次
+Every 4 1st Downs	每4次首攻
+Every 4 Minutes	每4分钟
+Every 4 Stages	每4关
+Every 400,000	每400000分
+Every 400,000 points	每400000分
+Every 40k	每4万分
+Every 500 coins	每500枚币
+Every 500,000	每500000分
+Every 500,000, Once at Highest Score	每50万分，最高分触发一次
+Every 50000	每50000分
+Every 50000/No	每50000分/关闭
+Every 500k - 500k	每50万分
+Every 50k	每5万分
+Every 6 1st Downs	每6次首攻
+Every 600,000 points	每600000分
+Every 6000	每6000分
+Every 60000	每60000分
+Every 600k	每60万分
+Every 60k	每6万分
+Every 700 coins	每700枚币
+Every 70000	每70000分
+Every 70000/Yes	每70000分/开启
+Every 7th Loop	每7轮循环
+Every 8 1st Downs	每8次首攻
+Every 800,000 points	每800000分
+Every 80k	每8万分
+Every 90000	每90000分
+Every 90k	每9万分
+Every Extend	得分追加生命
+Every Stage	每一关
+Every bonus	每次奖励
+Every second sound	隔一个音效
+Every third sound	隔两个音效
+Everytime	每次
+Except	除外
+Exciting	刺激模式
+Exercise	练习
+Expanded	扩展
+Experience Only	仅练习
+Expert	专家
+Explanation	说明
+Explane Type	说明类型（拼写错）
+Export	导出
+Extend	追加生命
+Extend 100000 Only	仅10万分追加生命
+Extend 100000, 200000	10万、20万分追加生命
+Extend 200000 Only	仅20万分追加生命
+Extend No Extend	关闭追加生命
+Extend Play	追加生命游玩
+Extend bonus	追加生命奖励
+Extend fighters	追加生命角色
+Extend player	玩家追加生命
+Extended Bonus Life	追加奖励生命
+Extended Play	续玩
+Extended Play At	达到该分数续玩
+Extended Test Mode	扩展测试模式
+Extended Time Every	每达到该值追加时间
+Extra	额外
+Extra Ball	奖励弹（弹珠台）
+Extra Ball 100000	10万分奖励弹
+Extra Ball 200000	20万分奖励弹
+Extra Ball 300000	30万分奖励弹
+Extra Ball 400000	40万分奖励弹
+Extra Ball 500000	50万分奖励弹
+Extra Ball 600000	60万分奖励弹
+Extra Ball 700000	70万分奖励弹
+Extra Balls	奖励弹
+Extra Bonus Life	额外奖励生命
+Extra Credit Needed	所需额外次数
+Extra Easy	超简单
+Extra Hard	超困难
+Extra Hardest	极难
+Extra Lives	奖励生命
+Extra Play	额外游玩
+Extra Player	额外玩家
+Extra Setting For Coin B	币B额外设置
+Extra Ship Cost	奖励飞船消耗
+Extra Time	额外时间
+Extra Time (Players)	玩家额外时间
+Extra life Range	追加生命分值区间
+Extra life at	该分值追加生命
+Extra player	额外玩家
+Extra?	额外奖励？
+Extremely fast	极速
+F	F
+F.B.I Logo	FBI标志
+F1 Up Point	F1加分
+FBI Logo	FBI标志
+FG/BG X offset	前景/背景X偏移
+FZ-2006 Game I	FZ-2006 游戏一
+FZ-2006 Game II	FZ-2006 游戏二
+Factory	出厂设置
+Factory Setting	出厂设置
+Fail (0)	失败(0)
+Fail (1)	失败(1)
+Fail (2)	失败(2)
+Falling Speed	下落速度
+Far	远距
+Fase 3 Difficulty	第3阶段难度
+Fast	快
+Fast Loader	快速加载器
+Fast Speed	高速
+Faster	更快
+Faster Bombs At	炸弹提速分值
+Fastest	最快
+Fatal Damage	致命伤害
+Female (Full)	女性（完整）
+Female (Partial)	女性（部分）
+Female and Male (Full)	男女（完整）
+Fever Game	Fever模式
+Few	少量
+Few (Easy)	少量（简单）
+Field Colour	场地颜色
+Fielder Control	守备操作
+Fight/Experience	对战/练习
+Fighters	角色
+Fighting Only	仅对战
+Fill Area	填充区域
+Final   1	最终1
+Final   2	最终2
+Final   3	最终3
+Final Boss Continue	最终Boss可续关
+Final Round Continuation	最终回合续玩
+Final Set	最终局
+Finals Only	仅决赛
+Findland	芬兰（拼写错）
+Finish Bonus	通关奖励
+Finished	已完成
+Finishing Moves	终结技
+Finland	芬兰
+Firepower	火力
+First 1C_2C, then 1C_1C	先1币2次，后1币1次
+First 2C_1C, then 1C_1C	先2币1次，后1币1次
+First Bonus	首份奖励
+First Pattern	第一波阵型
+First time only	仅首次生效
+Fixed (55 sec)	固定(55秒)
+Flag Only	仅旗帜
+Flags Award Bonus Life	收集旗帜奖励生命
+Flags for Extra Life	旗帜兑换额外生命
+Flash Bomb	闪光炸弹
+Flash Mode Difficulty	闪光模式难度
+Flight Distance	飞行距离
+Flip	翻转
+Flip Controls	反转操作
+Flip Flop	触发器
+Flip Screen	翻转屏幕
+Flip screen	翻转屏幕
+Flip_Screen	翻转屏幕
+Flipped (Original)	翻转（原版）
+For	用于
+For Horizontal Monitor	适用于横屏显示器
+For Vertical Monitor	适用于竖屏显示器
+Force 1 Life	强制1条生命
+Force Coinage	强制投币费率
+Force Coinage (Half)	强制投币费率（半价）
+Force Coinage = A 1C/3C - B 1C/8C	强制费率：A口1币3次，B口1币8次
+Foreign	海外版
+Foreign (NEED ROM)	海外版（需要ROM）
+Formation Time (Defense)	防御阵型持续时间
+Formation Time (Ofense)	进攻阵型持续时间（拼写错）
+Frame Advance	单帧步进
+Frames	帧数
+France	法国
+France 1	法国1
+France 2	法国2
+France 3	法国3
+France 4	法国4
+France?	法国版？
+Franchise (Increase Power)	连续得分（提升威力）
+Free	免费
+Free Credit	免费次数
+Free Game	免费游戏
+Free Match Time	免费对局时长
+Free Plan if Coin A too	投币A也触发免费模式
+Free Plan if Coin B too	投币B也触发免费模式
+Free Play	免费游玩
+Free Play & Invulnerability	免费游玩+无敌
+Free Play (EU & FR)	免费游玩（欧/法）
+Free Play (Invalid)	免费游玩（无效）
+Free Play (Not Working)	免费游玩（不生效）
+Free Play (duplicate 1)	免费游玩（重复项1）
+Free Play (duplicate 2)	免费游玩（重复项2）
+Free Play (if Coin A too)	投币A也触发免费游玩
+Free Play (if Coin A too) or 1/1	投币A免费 或 1币1次
+Free Play (if Coin B too)	投币B也触发免费游玩
+Free Play (if Coin B too) or 1/1	投币B免费 或 1币1次
+Free Play (if coin A too) or 1C/1C	投币A免费 或 1币1次
+Free Play (if coin B too) or 1C/1C	投币B免费 或 1币1次
+Free Play / Debug mode	免费游玩/调试模式
+Free Play and Level Select	免费游玩+选关
+Free Timer After	免费计时起点
+Free play	免费游玩
+Free_Play	免费游玩
+Freeplay	免费游玩
+Freeze	冻结
+Freeze (Cheat)	冻结（作弊）
+Freeze Frame	冻结帧
+Freeze Image	冻结画面
+Freeze Mode	冻结模式
+Freeze Player	冻结玩家
+Freeze Screen	冻结屏幕
+Freeze Screen (Cheat)	冻结屏幕（作弊）
+Freeze Step	单步冻结
+Freezes the game	冻结游戏
+French	法语
+French-1	法语-1
+French-11	法语-11
+French-12	法语-12
+French-2	法语-2
+French-3	法语-3
+French-4	法语-4
+French-ECA	法语-ECA
+French-Free Play	法语-免费游玩
+Frequent	频繁
+Frozen	已冻结
+Fruits Off, Spanish	水果关关闭，西班牙语
+Fruits On, English	水果关开启，英语
+Fuel	燃油
+Fuel Consumption	燃油消耗
+Fuel Decrease	燃油减少
+Fuel Reduced on Collision	碰撞损耗燃油
+Fuel Units Per Coin	每币燃油单位
+Fuel loss	燃油损失
+Fuel units	燃油单位
+Full	满
+Full 2 Players Game	完整双人游戏
+Full Test	完整测试
+Full Throttle Convert, Cockpit	全油门适配，座舱机台
+Full Throttle Convert, Deluxe	全油门适配，豪华机台
+G	G
+GM - Bonus Life	GM-奖励生命
+GM - Cabinet	GM-机台类型
+GM - Coinage	GM-投币费率
+GM - Lives	GM-生命数
+GOTVG	GOTVG
+GX - Bonus Life	GX-奖励生命
+GX - Cabinet	GX-机台类型
+GX - Coinage	GX-投币费率
+GX - Lives	GX-生命数
+GX - Service Mode	GX-服务模式
+Gal H Pose	少女H姿势
+Gal Images	少女图片
+Gal Mode	少女模式
+Gal Pose	少女姿势
+Gal Select	少女选择
+Galaxian	小蜜蜂
+Gambling Game	博彩游戏
+Gambling Game Credits Value	博彩游戏次数面值
+Game	游戏
+Game Background Music	游戏背景音乐
+Game Change Mode	游戏切换模式
+Game Clock Start	游戏计时启动
+Game Continuation	游戏续玩
+Game Continues	游戏续关
+Game Control	游戏操作
+Game Cost	游戏消耗
+Game Difficulty	游戏难度
+Game Difficulty 1	游戏难度1
+Game Difficulty 2	游戏难度2
+Game Difficulty A	游戏难度A
+Game Difficulty B	游戏难度B
+Game Difficulty C	游戏难度C
+Game Difficulty D	游戏难度D
+Game Duration	游戏时长
+Game Ends	游戏结束
+Game Instruction	游戏说明
+Game Level	游戏等级
+Game Mode	游戏模式
+Game Orientation	画面方向
+Game Over	游戏结束
+Game Over Bonus	GameOver奖励
+Game Over Message	GameOver提示文字
+Game Over Type	GameOver类型
+Game Pause	游戏暂停
+Game Points	游戏分数
+Game Rank	游戏等级（难度档位）
+Game Rate	游戏速率
+Game Region	游戏地区
+Game Repeating	循环游玩
+Game Repeats	循环游玩
+Game Resolution	游戏分辨率
+Game Select	游戏选择
+Game Selection	游戏选择
+Game Sound	游戏音效
+Game Speed	游戏速度
+Game Style	游戏风格
+Game Test Mode	游戏测试模式
+Game Time	游戏时长
+Game Time P1	P1游戏时长
+Game Time P2	P2游戏时长
+Game Timer	游戏计时器
+Game Title	游戏标题
+Game Type	游戏类型
+Game Version	游戏版本
+Game Voice	游戏语音
+Game difficulty	游戏难度
+Game level	游戏等级
+Game mode	游戏模式
+Game speed	游戏速度
+Game time	游戏时长
+Game time (actual game)	游戏时长（对局时间）
+Game time (tsumeshougi)	游戏时长（诘将棋）
+Game, English	游戏，英语
+Game, Japanese	游戏，日语
+Game/Bonus Times	游戏/奖励次数
+Gamedemo	游戏演示
+Gameplay	游戏玩法
+Games To Play (Vs)	对战局数
+Games for VS Victory	获胜所需局数
+Gaming Option	游戏选项
+Gaming Option #	游戏选项编号
+Gaming Option Number	游戏选项数量
+GammaBrightness hack	伽马亮度破解
+Gasoline Count	燃油计数
+Gate Bonus	过门奖励
+Gear Shift	换挡
+Generic	通用
+George	乔治
+German	德语
+German 1	德语1
+German 2	德语2
+German 3	德语3
+German-1	德语-1
+German-2	德语-2
+German-3	德语-3
+German-4	德语-4
+German-5	德语-5
+German-ECA	德语-ECA
+German-Free Play	德语-免费游玩
+Germany	德国
+Germany (German Tuning license)	德国（德语调校授权）
+Gfx Viewer	图形查看器
+Ghost Muncher	幽灵吞噬
+Ghost Names	幽灵名称
+Girl	少女
+Girl Pictures	少女图片
+Girls	少女
+Girls (Demo)	少女（演示）
+Girls (H-Scenes)	少女（H场景）
+Girls Mode	少女模式
+Given	让分
+Given Holes/Match or Skins	让洞/比洞赛
+Given Holes/Stroke Play	让洞/比杆赛
+Gly Boys Wake Up	Gly男孩唤醒
+Go to test mode now	立即进入测试模式
+God Mode	无敌模式
+Gold Sheep at	金羊触发分值
+Golf Holes	高尔夫球洞
+Grain of Turf	草纹方向
+Grant Repeated Bonus	重复发放奖励
+Graphics	画面
+Gravity	重力
+Great Britain	英国
+Great Many	大量
+Greece	希腊
+Green	绿色
+Green Blue	绿蓝
+Green Blue earlier	绿蓝提前
+Grey	灰色
+Grip/Angle Select	握杆/角度选择
+Grute's Attack Power	Grute攻击力
+Guardians	守护者
+Guest Players	访客玩家
+Guile special rapid multiple shots	古烈快速多重特殊攻击
+Gun Reloading	光枪换弹
+Gun Test	光枪测试
+Gun Trigger	光枪扳机
+Gun Type	光枪类型
+Gun alarm	光枪警报
+Guns	光枪
+H	H
+H (Hardest)	H（最难）
+Half Coins To Continue	续关半价
+Half Continue	半价续关
+Half Continue: Start 2C / Continue 1C	半价续关：开局2币，续关1币
+Halt on error	出错停机
+Hanafuda	花札
+Hand Gun	手持光枪
+Handle (broken!)	手柄（损坏！）
+Handle Pulse	手柄脉冲
+Hands	手牌
+Hands Per Game	每局手牌数
+Hard	困难
+Hard (70)	困难(70)
+Hard 1	困难1
+Hard 2	困难2
+Hard 3	困难3
+Hard 4	困难4
+Hard 5	困难5
+Hard 7	困难7
+Hard Jake	困难杰克
+Hard Super Missile Attack	困难超级导弹攻击
+Hard only	仅困难
+Hard+1	困难+1
+Hard+2	困难+2
+Hard+3	困难+3
+Hard+4	困难+4
+Hard+5	困难+5
+Hard?	困难？
+Harder	较难
+Hardest	最难
+Hardest (60)	最难(60)
+Hardest?	最难？
+Hardware Test Mode	硬件测试模式
+Hardware Tests	硬件检测
+Harness Type	线束类型
+Hat Fall Velocity	帽子下落速度
+Head Appear Once Ratio	头部单次出现概率
+Head On 2 Lives	正面碰撞2条生命
+Head On Lives	正面碰撞生命数
+Head Size	头部尺寸
+Headache Filter (audio hack)	降噪滤波（音频修改）
+Health	生命值
+Health For Winning	获胜所需生命值
+Health Pack	生命补给包
+Heaviest	最重
+Heavy	重
+Held	按住
+Help Mode	帮助模式
+Helps	辅助
+Hero	主角
+Hero Counts 1	主角计数1
+Hero Counts 2	主角计数2
+Hero Counts 3	主角计数3
+Hero Counts 4	主角计数4
+Hero counts	主角计数
+Hexagon	六边形
+Hi	高分标识
+Hi Score	最高分
+Hi-Score Reset	最高分重置
+High	高
+High Score	最高分
+High Score Characters	最高分录入字符
+High Score Name	最高分玩家名
+High Score Names	最高分玩家名
+High Score Table	最高分榜单
+High Scores	最高分
+High Speed	高速
+High Speed Mode	高速模式
+High score only	仅最高分
+High, but censored	高分，内容屏蔽
+High-Low Error	高低值误差
+Higher Odds	更高赔率
+Highest	最高
+Highlight Right Answer	高亮正确答案
+Hires Mode	高分辨率模式
+Hispanic	西班牙语版
+Hit 5 Bricks Then Game Over	击碎5块砖块后游戏结束
+Hit Detection	碰撞判定
+Hit Difficulty	命中难度
+Hit score	命中得分
+Holland	荷兰
+Hometown Heroes	本土英雄
+Hong Kong	香港
+Hong Kong & China (Honest Trading Co.)	香港及内地（Honest贸易公司）
+Hong Kong & Taiwan	港台
+Hong Kong (Charterfield)	香港（Charterfield）
+Hong Kong (Honest Trading Co.)	香港（Honest贸易公司）
+Hong Kong (Honest Trading license)	香港（Honest贸易授权）
+Hong Kong (Taito Corp license)	香港（太东授权）
+Hong Kong (metrotainment license)	香港（metrotainment授权）
+Hong Kong and China (Honest Trading Co. license)	香港及内地（Honest贸易公司授权）
+Hong-Kong/Taiwan	港台
+HongKong	香港
+Hopper	退币斗
+Hopper Overflow - 1P	1P退币斗溢出
+Hopper Polarity	退币斗极性
+Hopper Sensor	退币斗传感器
+Hopper Status?	退币斗状态？
+Hopper Switch	退币斗开关
+Horiz. Flip Screen	横向翻转屏幕
+Horizontal	横向
+Horizontal Screen Flip	横向屏幕翻转
+Horses	赛马
+Hover Cycle	悬浮循环
+Hurricane Kick	旋风腿
+Hurry Up!	限时提醒！
+Hyper Laser Beams	超强激光束
+I/O Board Test	I/O板测试
+I/O Check?	I/O检测？
+IC52=256kb, IC53=256kb	IC52=256KB，IC53=256KB
+IC52=512kb, IC53=none	IC52=512KB，IC53=无
+ID No	编号否
+ID Number	编号
+IGS	IGS
+Ignore Hardware Failure	忽略硬件故障
+Impact	冲击
+Impossible	极难
+In Game Default	游戏内默认
+In Game Only	仅游戏内生效
+In Use	正在使用
+In-Game Bet	局内下注
+In-Game Messages	游戏内提示
+In-Game Music	游戏内音乐
+Include	包含
+Increase lives while playing	游戏中追加生命
+Increment	递增
+Increment Only	仅递增
+Independent	独立
+Individual	单独
+Infinite	无限
+Infinite (Cheat)	无限（作弊）
+Infinite Bullets	无限子弹
+Infinite Energy	无限能量
+Infinite Energy (Cheat)	无限能量（作弊）
+Infinite Holes (Cheat)	无限洞数（作弊）
+Infinite Lives	无限生命
+Infinite Lives (Cheat)	无限生命（作弊）
+Infinite Shots (Cheat)	无限射击（作弊）
+Infinite Time	无限时间
+Infinite Time (Cheat)	无限时间（作弊）
+Infinite Timer (Cheat)	无限计时（作弊）
+Infinite cars	无限载具
+Info	信息
+Initial Balls	初始球数
+Initial Bonus Points	初始奖励分
+Initial Credit	初始次数
+Initial Energy	初始能量
+Initial Entry	初始录入
+Initial High Score	初始最高分
+Initial Humans	初始玩家数
+Initial Point	初始分数
+Initial Score	初始分数
+Initial Score (solo)	初始分数（单人）
+Initial Score (vs)	初始分数（对战）
+Initial Season	初始赛季
+Initial Time	初始时间
+Initial Vitality	初始体力
+Innings	局数
+Input Device	输入设备
+Input Test	输入检测
+Input Test Mode	输入测试模式
+Inputs/Outputs	输入/输出
+Insert 100-400 Yen	投入100-400日元
+Insert Coin	投币
+Insert Money	投币
+Installed	已安装
+Intermediate	中级
+Intermissions	过场动画
+Internal Test	内部测试
+Internal speed	内部速度
+International	国际版
+International Ver A.	国际版A
+International Ver B.	国际版B
+Intro Music	开场音乐
+Invalid	无效
+Inverse	反转
+Invert	反转
+Invert "Turn" inputs	反转转向输入
+Invert Buttons	反转按键
+Invert Screen	反转屏幕
+Invert X Axis	反转X轴
+Invert \"Turn\" inputs	反转转向输入
+Invert screen	反转屏幕
+Inverted	已反转
+Invincibility	无敌
+Invincibility (Cheat)	无敌（作弊）
+Invincibilty	无敌（拼写错）
+Invincible	无敌
+Invincible Mode	无敌模式
+Invinco Lives	Invinco生命数
+Invulerability	无敌（拼写错）
+Invulnerability	无敌
+Invulnerability (Cheat)	无敌（作弊）
+Invulnerability (Cheat, 1/2)	无敌（作弊，半生效）
+Invulnerability (Cheat, 2/2)	无敌（作弊，全生效）
+Invulnerability (Debug)	无敌（调试）
+Invulnerability Fruits	无敌道具
+Invulnerability?	无敌开关？
+Italian	意大利语
+Italy	意大利
+Italy (Star Electronica SRL)	意大利（Star Electronica SRL）
+Italy 1	意大利1
+Items to find	寻找道具
+JP1	日本1
+Jama (Speed)	Jama（速度）
+Japan	日本
+Japan (2 buttons)	日本（2键）
+Japan (Alta License)	日本（Alta授权）
+Japan (Alta license)	日本（Alta授权）
+Japan (Distributed by Tecmo)	日本（特库摩发行）
+Japan (Licensed to [blank])	日本（授权对象为空）
+Japan (Shows Version Number)	日本（显示版本号）
+Japan (Taito Corp license)	日本（太东授权）
+Japan (Taito Corp license)	日本（太东授权）
+Japan (Taito Corporation)	日本（太东）
+Japan (Taito license)	日本（太东授权）
+Japan (Unused) [b]	日本（未启用）[b]
+Japan (Unused) [c]	日本（未启用）[c]
+Japan (Unused) [d]	日本（未启用）[d]
+Japan (Unused) [e]	日本（未启用）[e]
+Japan (Unused) [f]	日本（未启用）[f]
+Japan (distributed by Tecmo)	日本（特库摩发行）
+Japan (hack?)	日本（改版？）
+Japan 1	日本1
+Japan 2	日本2
+Japan A, Newer	日版A，新版
+Japan A, Older	日版A，旧版
+Japan Only	仅日版
+Japan [illegal setting]	日本（非法设置）
+Japan/Taito Corp	日本/太东
+Japan/US	日美版
+Japanese	日语
+Jedi-Letter Mode	Jedi字符模式
+Johnson	Johnson
+Join During Game	对局中途加入
+Join In	加入
+Join In (1 Credit)	加入（消耗1次）
+Join In mode	中途加入模式
+Joint	联机
+Jordan	约旦
+Jose's Attack Power	Jose攻击力
+Joy Type	摇杆类型
+Joystick	摇杆
+Joystick / Automatic Trans	摇杆/自动变速
+Joystick Configuration	摇杆配置
+Joysticks	摇杆
+Joysticks & Buttons	摇杆与按键
+Jump Bonus	跳跃奖励
+Jumper 0	跳线0
+Jumper 1	跳线1
+Jyoji's Attack Power	Jyoji攻击力
+K.O. Switch	击倒开关
+KM	公里
+Kansai	关西
+Kantou	关东
+Keep Status On Continue	续关保留状态
+Keep Weapons When Destroyed	击毁后保留武器
+Keep score when continuing	续关保留分数
+Ken special rapid multiple shots	肯快速多重特殊攻击
+Key Switch Credit	钥匙开关次数
+Key-out	钥匙断开
+Keyboard	键盘
+Keys for Pleasure Dome	Pleasure Dome密钥
+Kick Watchdog in IRQ	IRQ喂看门狗
+Kicker	弹球器
+Kill friend & walk everywhere (Cheat)	击杀友方+全图通行（作弊）
+Kim's Attack Power	Kim攻击力
+Km/H	公里/小时
+Konami	科乐美
+Korea	韩国
+Korea (JC Trading Corp. license)	韩国（JC贸易授权）
+Korea (Unite Trading license)	韩国（Unite贸易授权）
+Korea (Unite Trading)	韩国（Unite贸易）
+Korea (Unite license)	韩国（Unite授权）
+Korean	韩语
+Korean Duplicate 1	韩语重复项1
+Korean Duplicate 2	韩语重复项2
+Korean Duplicate 3	韩语重复项3
+Korean Duplicate 4	韩语重复项4
+Korean Language	韩语
+Kuitan	怪谈
+L	L
+LSI Motherboard	LSI主板
+LVX Option	LVX选项
+Language	语言
+Language (char names)	语言（角色名）
+Language (text)	语言（文本）
+Language / Disable Invlunerability Fruits	语言/关闭无敌道具
+Language 1	语言1
+Language 2	语言2
+Language Type	语言类型
+Large	大
+Laser	激光
+Last Chance	最后机会
+Last Chance Count	最后机会计数
+Last Inning	最后一局
+Least	最少
+Leave Off	关闭
+Left Coin	左投币口
+Left Coin Mechanism	左投币机构
+Left Coinage	左口投币费率
+Left Count	左口计数
+Left Limit SW	左限位开关
+Left Side Only	仅左侧
+Legacy	旧版
+Less	更少
+Less (Par 0,Birdie 1,Eagle 2)	更少（标准杆0，小鸟1，老鹰2）
+Less Often	低频率
+Less sprite lag	减少精灵卡顿
+Lev 13	等级13
+Lev 21	等级21
+Lev 37	等级37
+Lev 53	等级53
+Level	难度等级
+Level 0	等级0
+Level 1	第1关
+Level 2	第2关
+Level 3	第3关
+Level 4	第4关
+Level 5	第5关
+Level 6	第6关
+Level 7	第7关
+Level 8	第8关
+Level Only	仅等级
+Level Progression	等级递进
+Level Select	关卡选择
+Level Select (Cheat)	关卡选择（作弊）
+Level Selection	关卡选择
+Level Selection Mode	选关模式
+Level Skip Mode (Cheat)	跳关模式（作弊）
+Level Skip with Button 2	按键2跳关
+Level Test / Debug Mode (use 5 above switches)	关卡测试/调试模式（使用上方5个开关）
+Level Up Speed	升级速度
+Level Up Timer	升级计时
+Level completed	关卡已通关
+Level of Monster	怪物等级
+Lever Type	操纵杆类型
+Lewis	Lewis
+License	授权
+Licensed To	授权给
+Life	生命
+Life 20k,50k every 30k / Mine 10k,25k every 15k	生命：30k分20k/50k；地雷：15k分10k/25k
+Life 20k,55k every 35k / Mine 10k,30k every 20k	生命：35k分20k/55k；地雷：20k分10k/30k
+Life 25k,60k every 35k / Mine 15k,35k every 20k	生命：35k分25k/60k；地雷：20k分15k/35k
+Life 30k,40k every 40k / Mine 15k,40k every 25k	生命：40k分30k/40k；地雷：25k分15k/40k
+Life Bar	生命条
+Life Decrease Speed	生命衰减速度
+Life Invulnerability (Cheat)	生命无敌（作弊）
+Life Meter	生命计量条
+Life Per Stage	每关生命数
+Life Restoration	生命恢复
+Life Unit	生命单位
+Light	亮
+Light Colors	亮色
+Light Gun	光枪
+Light Gun Calibration	光枪校准
+Lighter	更亮
+Lightgun Mode for Trackball (Hack)	轨迹球模拟光枪（修改）
+Lighting Time	点亮时长
+Lightning Effect (PCB Accurate)	闪电特效（PCB原版）
+Limited	受限
+Linear	线性
+Lines Per Level	每关行数
+Link ID	联机ID
+Linked Cabinets	联机机台
+Little	少量
+Little Easy	稍简单
+Little Hard	稍困难
+Lives	生命数
+Lives (Mad Ball)	生命（疯狂球）
+Lives (Magic Eye)	生命（魔法眼）
+Lives (Reserve)	备用生命
+Lives (Vs Mode)	生命（对战模式）
+Lives 1P Mode	单人模式生命
+Lives 2P Mode	双人模式生命
+Lives for Joe/Lady/Jack	Joe/Lady/Jack生命数
+Lives per Credit	每币生命数
+Lock Vertical Scroll	锁定纵向卷轴
+Locked	已锁定
+Logarithmic	对数
+Long	长
+Long (12 sec)	长（12秒）
+Long (14)	长（14）
+Long (59 seconds)	长（59秒）
+Longer	更长
+Longest	最长
+Loop At 2 Times	2次后循环
+Loop At 4 Times	4次后循环
+Loop Tests	循环测试
+Lose All	全部清零
+Lose Ball Game Over	丢球游戏结束
+Lose score when continuing	续关扣除分数
+Losing Team's Game is Over	败方对局结束
+Lotus/March	Lotus/March
+Loud	大声
+Low	低
+Low Blows	低位攻击
+Low Speed	低速
+Lowest	最低
+Lucky Chance	幸运机会
+Lucky Time Bonus	限时幸运奖励
+Lucky Timer	幸运计时
+M.P.H.	英里/小时
+M/H	英里/小时
+M1 value	M1参数值
+MA / MB	MA/MB
+MAMEUIFx Colors (Mid)	MAMEUIFx配色（中等）
+MASTER	主机
+MCMLXXXIV	1984
+MD (Small)	MD（小型）
+MODE (tceptor2)	模式（tceptor2）
+MPH	英里/时
+MT (Big)	MT（大型）
+MTX2 (4 Players / 2 Cabinets)	MTX2（4玩家/2台机）
+MVS	MVS
+MVS Asia/Europe ver. 3 (4 slot)	MVS亚欧版3（4卡座）
+MVS Asia/Europe ver. 5 (1 slot)	MVS亚欧版5（1卡座）
+MVS Asia/Europe ver. 6 (1 slot)	MVS亚欧版6（1卡座）
+MVS Japan (J3)	MVS日版J3
+MVS Japan (J3, alt)	MVS日版J3（变体）
+MVS Japan ver. 3 (4 slot)	MVS日版3（4卡座）
+MVS Japan ver. 5 (? slot)	MVS日版5（卡座未知）
+MVS Japan ver. 6 (? slot)	MVS日版6（卡座未知）
+MVS USA (U3)	MVS美版U3
+MVS USA (U4)	MVS美版U4
+MVS USA ver. 5 (2 slot)	MVS美版5（2卡座）
+MVS USA ver. 5 (4 slot)	MVS美版5（4卡座）
+MVS USA ver. 5 (6 slot)	MVS美版5（6卡座）
+MVS system	MVS系统
+Machihai Display	待牌显示
+Machine 1	机台1
+Machine 2	机台2
+Machine 3	机台3
+Machine 4	机台4
+Machine ID	机台ID
+Machine Name	机台名称
+Machine Type	机台类型
+Magazine / Grenade	弹匣/手雷
+Magazines/Rockets	弹匣/火箭弹
+Magic	魔法
+Magic Energy Loss	魔法能量损耗
+Magic Gauge Speed	魔法槽增速
+Magician appears	魔术师登场
+Magix	Magix
+Mahjong	麻将
+Mahjong Diamond 7	麻将钻石7
+Mahjong Tenkaigen	麻将天下一元
+Mahjong Tenkaigen Part 2	麻将天下一元 续篇
+Mahjong X-tal 7	麻将水晶7
+Mahjong control panel	麻将控制面板
+Main	主
+Manual	手动
+Manufacturer	厂商
+Many	大量
+Many (Hard)	大量（困难）
+Many Player	多人
+Mask ROM Test	掩膜ROM测试
+Master	主机
+Master Unit	主控单元
+Master/Slave Mode	主从模式
+Match	对局
+Match It II	配对游戏II
+Match Mode	对局模式
+Match Mode Prices	对局模式费率
+Match Point	赛点
+Match Time	对局时长
+Match Type	对局类型
+Match count	对局计数
+Matches/Credit (2P)	每币对局数（2P）
+Max	最大
+Max Bet	最大下注
+Max Continues	最大续关次数
+Max Credit(s)	最大次数
+Max Credits	最大币数
+Max Players	最大玩家数
+Max Points	最大分数
+Max Rounds	最大回合
+Max Scene Time	最大场景时长
+Max Stage	最大关卡
+Max Start	最大开局
+Max Vs Round	最大对战回合
+Max vs Round	最大对战回合
+Maximum	最大
+Maximum Add. A. Coins	A口最大追加币数
+Maximum Bet	最大下注
+Maximum Credit	最大次数
+Maximum Credits	最大币数
+Maximum credits	最大币数
+Maze Monster Appears In	迷宫怪物出现位置
+McLaren/March	迈凯伦/March
+McLaren/Williams	迈凯伦/威廉姆斯
+Med	中等
+Medal Setup	奖牌设置
+Medals Payout	奖牌赔付
+Medals Table	奖牌台面
+Medals and Credits	奖牌与次数
+Medium	中等
+Medium (duplicate)	中等（重复）
+Medium Difficult	中难
+Medium Easy	中易
+Medium Hard	中难
+Medium hard	中难
+Medium1	中等1
+Medium2	中等2
+Medium?	中等？
+Memory Backup	内存备份
+Memory Check	内存校验
+Memory Test	内存测试
+Memory card	存储卡
+Microphone	麦克风
+Microswitch	微动开关
+Millipede Head	蜈蚣头部
+Min	最小
+Min Rate To Play	最低游玩倍率
+Mini	迷你
+Mini Game	迷你小游戏
+Mini Up	迷你立式
+Mini Upright	迷你直立机台
+Mini game	迷你小游戏
+Minimum	最小
+Minimum Balls per Row	每行最少球数
+Minimum Bet	最小下注
+Minimum Coin	最小投币
+Minimum Credits	最小币数
+Minimum Credits to Start	开局最少币数
+Minimum Plays	最少游玩局数
+Minimum credits	最小币数
+Minutes	分钟
+Mirror Screen	镜像屏幕
+Misses Per Play	每局失误次数
+Missile Command	导弹指令
+Missile appears at	导弹出现位置
+Mission 5	任务5
+Mode	模式
+Mode 1	模式1
+Mode 2	模式2
+Mode A	模式A
+Mode A (Japan)	模式A（日版）
+Mode B	模式B
+Mode B (World)	模式B（国际版）
+Mode Select	模式选择
+Moderate	中等
+Modesty	适度
+Monaural	单声道
+Monitor	显示器
+Monitor Type	显示器类型
+Monitors (change requires Restart!)	显示器（修改需重启！）
+Mono	单声道
+Mono Player	单声道播放
+Monster Speed	怪物速度
+Monsters	怪物
+More	更多
+More (Par 1,Birdie 2,Eagle 3)	更多（标准杆1，小鸟2，老鹰3）
+More Difficult	更难
+More Often	更频繁
+More Quickly	更快
+More Slowly	更慢
+More Stage Clear Energy	通关奖励能量更多
+Most	最多
+Motion	动态
+Move Cabinet	可动机台
+Movement	移动
+Moves	招式
+Moves & Shoots	移动+射击
+Moving	动态
+Moving Deluxe	豪华动感版
+Moving Seat	动感座椅
+Moving Standard	标准动感版
+Much	大量
+Multi	多人
+Multi 5	5人模式
+Multi-Screen Mode	多屏模式
+Multi-machine hookup	多机联机
+Multiplayer	多人游戏
+Multiple	多重
+Multiple Coin Feature A	多重投币方案A
+Multiple Coin Feature B	多重投币方案B
+Multiple Coin Feature C	多重投币方案C
+Multiple Coin Feature D	多重投币方案D
+Multiple Coin Feature E	多重投币方案E
+Multiple coins	多币模式
+Music	音乐
+Music (Attract Mode)	音乐（演示画面）
+Music (In-game)	音乐（游戏内）
+Music Off	音乐关闭
+Music Pitch	音乐音调
+Music Tempo (must restart!)	音乐速度（必须重启！）
+Music Volume	音乐音量
+Music Weapons	武器音效
+Must Be On	必须开启
+Mutant	变异体
+N	N
+NEO-MVH MV1C (Asia)	NEO-MVH MV1C（亚洲版）
+NEO-MVH MV1C (Japan)	NEO-MVH MV1C（日版）
+Namco	南梦宫
+Nando Speed	Nando速度
+National Anthem & Flag	国歌与旗帜
+Naughty Pics	成人图片
+Near	接近
+Negative	反向
+Negative Gravity	反向重力
+Neo Geo CDZ	Neo Geo CDZ
+NeoOpen BIOS v0.1 beta	NeoOpen BIOS v0.1测试版
+Netherlands	荷兰
+Network	网络
+Nevada	内华达
+Never	从不
+Never Finish	永不结束
+Never Finish (Cheat)	永不结束（作弊）
+New	新版
+New Dyna Blaster Global Quest	新爆破人全球任务
+New Impeuropex Corp. S.R.L.	Impeuropex S.R.L.新公司
+New Multi Game 5	新多合一游戏5
+New Zealand	新西兰
+New Zealand 1	新西兰1
+New card type	新卡牌类型
+Newer	较新版
+Newer (no intro)	较新版（无开场）
+Newer (no intro, calendar)	较新版（无开场，带日历）
+Nihon System	日本系统
+Nihongo	日语
+Nintendo	任天堂
+Nintendo Co.,Ltd	任天堂株式会社
+Nintendo of America	任天堂美国
+Nintendo of America Inc.	任天堂美国公司
+Nippon	日本
+Nitros	氮气加速
+No	否
+No (0)	否（0）
+No (1)	否（1）
+No (2)	否（2）
+No Award	无奖励
+No BG Collision (Cheat)	无视背景碰撞（作弊）
+No Back Gear	无倒挡
+No Bonus	无奖励
+No Coin A	A口禁止投币
+No Coin B	B口禁止投币
+No Collisions (cheat)	无碰撞（作弊）
+No Credit	无次数
+No Credits	无币数
+No Death & Stop Mode	不死+停局模式
+No Death, Stop Mode	不死，停局模式
+No Extend	无奖励续命
+No Hit	无命中判定
+No Hit (Cheat)	无命中判定（作弊）
+No Hit (Debug)	无命中判定（调试）
+No Key for Door (Cheat)	开门无需钥匙（作弊）
+No Limit	无上限
+No Opponents (Cheat)	无对手（作弊）
+No Sounds	静音
+No Sun (& No Gravity)	无太阳（+无重力）
+No Use	不启用
+No change	不修改
+No death & stop mode	不死+停局模式
+No extend	无奖励续命
+No extra	无额外
+No extra player	无额外玩家
+No save	不存档
+No-death & stop mode	不死+停局模式
+No. 1	1号
+No. 1,2	1、2号
+No. 1,2,3	1、2、3号
+No. 1,3	1、3号
+No. 2	2号
+No. 2,3	2、3号
+No. 3	3号
+Non-real hardware	非原生硬件
+None	无
+None            / None	无 / 无
+None (Japan)	无（日版）
+None (Part 2)	无（第2部分）
+None / None	无 / 无
+None, Slow	无，慢速
+Normal	普通
+Normal (10-14, depends on skill)	普通（10-14，视水平而定）
+Normal (100)	普通（100）
+Normal / Fast	普通/快速
+Normal 1	普通1
+Normal 2	普通2
+Normal 3	普通3
+Normal 4	普通4
+Normal 5	普通5
+Normal 6	普通6
+Normal 7	普通7
+Normal 8	普通8
+Normal Coin Credit	普通投币次数
+Normal Display	普通显示
+Normal Easy	普通偏简单
+Normal Game	普通游戏
+Normal Hard	普通偏困难
+Normal Jake	普通Jake
+Normal Mount	普通坐骑
+Normal Screen	普通画面
+Normal Tetris	普通俄罗斯方块
+Normal and Puzzle Modes	普通+解谜模式
+Normal continue	普通续关
+Normal game	普通游戏
+Normal mode	普通模式
+Normal screen	普通画面
+Normal with continue	普通（支持续关）
+Normal without continue	普通（不可续关）
+Normal: Start 1C / Continue 1C	普通：开局1币 / 续关1币
+Normal?	普通？
+Norway	挪威
+Not Allowed	禁止
+Not Cleared	未通关
+Not Given	不提供
+Not Moving	静止
+Not Present	不存在
+Not Use	不使用
+Not Used	未启用
+Not extend	无奖励续命
+Not fixed	不固定
+Not on Final Mission	最终任务不生效
+Nothing	无
+Nova Games	诺瓦游戏
+Nude Pictures	成人图片
+Nudity	成人内容
+Number Match	数字配对
+Number Of Holes	洞数
+Number Of Keys	钥匙数量
+Number of Alien Missiles	外星导弹数量
+Number of Bombs	炸弹数量
+Number of Buttons	按键数量
+Number of Countries Selected	选中国家数量
+Number of Enemies	敌人数量
+Number of Enemies 1/2 Player	1/2P敌人数量
+Number of Faults	失误次数
+Number of Good Answer for Bonus Question	奖励题正确答案数
+Number of Joysticks	摇杆数量
+Number of Machines	机台数量
+Number of Matches	对局数
+Number of Missles	导弹数量
+Number of Nice Goal	精彩进球数
+Number of Opponents	对手数量
+Number of Players	玩家人数
+Number of Players (Game)	玩家人数（游戏内）
+Number of Players (Test Mode)	玩家人数（测试模式）
+Number of Powers	能量数量
+Number of Questions	题目数量
+Number of Ships	飞船数量
+Number of Skates	滑板数量
+Number of Strokes	击球杆数
+Number of The Deco Kids	Deco小孩数量
+Number of UFOs	UFO数量
+Number of Up Sign	向上标识数量
+Number of Virus	病毒数量
+Number of Wrong Answer	错误答案数
+Number of controller	控制器数量
+Number of controllers	控制器数量
+Number of fighters	可选角色数
+Number of heroes	主角数量
+O (M)	O（M）
+ONLY 20000 Points	仅20000分
+Obstacles	障碍物
+Obstruction Car	障碍车辆
+Oceania	大洋洲
+Odds Rate	赔率
+Off	关闭
+Off/Every 10 Min.	关闭 / 每10分钟
+Oil Zone Delay	油污区域延迟
+Oil Zones	油污区域
+Older	较旧版
+Oli-Boo-Chu	Oli-Boo-Chu
+Omikuji Difficulty	抽签难度
+On	开启
+On (2)	开启（2）
+On (4)	开启（4）
+On (Not Supported)	开启（不支持）
+On (Reload game after change!)	开启（修改后重载游戏！）
+On - 01	开启 - 01
+On - 10	开启 - 10
+On - 11	开启 - 11
+On Setting 1	开启设置1
+On Setting 2	开启设置2
+On Setting 3	开启设置3
+On only when controls are touched	仅操作时开启
+On with Alignment Character	带对齐标记开启
+On/Every 7 Min.	开启 / 每7分钟
+Once	一次
+Once Only	仅一次
+One	1
+One Counter	单计数器
+One Kind Only	仅一种
+One Minute	1分钟
+One Minute and 20 Sec.	1分20秒
+One Minute and 40 Sec.	1分40秒
+One Play Minimum	最少游玩一局
+One Player	单人
+One Trackball	单轨迹球
+One step back/Continuous	单步回退 / 连续
+One, 1/1	1，1/1
+One, Totalizing	1，累计
+Only 20000 Points	仅20000分
+Only 3 Times	仅3次
+Only 5 Times	仅5次
+Only 500k	仅50万
+Only at 100000	仅达到10万分时
+Only before level 5	仅5关前生效
+Open Hands After Noten	听牌后开门
+Open Picture	打开图片
+Opening Cut	开场动画
+Operation Data Recorder	运行数据记录
+Optimised	优化版
+Optimised 2020	2020优化版
+Orientation	画面方向
+Original	原版
+Original (320x224)	原版（320×224）
+Other (Service Menu)	其他（服务菜单）
+Other Units	其他单元
+Out Lane Pin	外道撞针
+Overscan	过扫描
+Overseas	海外版
+P1 & P2 Fire Buttons	P1 & P2开火键
+P1 Invulnerability (Cheat)	P1无敌（作弊）
+P1+P2 Start to Clear Round (Cheat)	P1+P2开始键清回合（作弊）
+P2 Invulnerability (Cheat)	P2无敌（作弊）
+PCM Voice	PCM语音
+PCM Volume Boost	PCM音量增益
+PL 1&4 (4-player)	玩家1&4（4人模式）
+Paddle	拨盘
+Paga 1 Premio ogni Vincita	每获胜一次奖励1份
+Paid	已兑付
+Paint Mode	绘图模式
+Paint again	重绘
+Palette	调色板
+Panel Type	面板类型
+Par +2	标准杆+2
+Par +3	标准杆+3
+Paradise (Adult) Course	天堂（成人）赛道
+Parameter 1	参数1
+Parameter 2	参数2
+Part 1	第1部分
+Part 2	第2部分
+Partial	部分
+Partial Invulnerability (Cheat)	部分无敌（作弊）
+Partial Vibration	局部震动
+Pattern 1	方案1
+Pattern 2	方案2
+Pattern 3	方案3
+Pattern 4	方案4
+Pause	暂停
+Pause Mode	暂停模式
+Pause at corners	拐角暂停
+Pay Out %	赔付百分比
+Pay Rate	赔付比率
+Payout	赔付
+Payout %	赔付百分比
+Payout 75%	赔付75%
+Payout 85%	赔付85%
+Payout Mode	赔付模式
+Payout Rate	赔付率
+Payout Rate Change	赔付率变更
+Payout Rate Setup	赔付率设置
+Payout Setup	赔付设置
+Payout Variation	赔付浮动
+Pedal	踏板
+Pedal Function	踏板功能
+Penalty (Over Par)	罚杆（超标准杆）
+Pence	便士
+Pence Coinage	便士投币配置
+Pence: A 1C/1C B 1C/4C	便士：A口1币1次，B口4币1次
+Pence: A 1C/1C B 1C/5C	便士：A口1币1次，B口5币1次
+Pence: A 1C/1C B 1C/6C	便士：A口1币1次，B口6币1次
+Pence: A 2C/1C B 1C/3C	便士：A口2币1次，B口3币1次
+Per Bean/Bullets	每豆/每子弹
+Percentage to Reveal	揭晓比例
+Period Length	周期长度
+Period Time	周期时长
+Period time set	周期时间设置
+Phosphor Color	荧光色
+Photon Torpedoes	光子鱼雷
+Picture Test	画面测试
+Picture View	图片查看
+Picture Viewer	图片查看器
+Pieces	碎片
+Pin Rebound	撞针回弹
+Pinfu With Tsumo	平胡自摸
+Pinfu with Tsumo	平胡自摸
+Plane	飞机
+Plate Probability	奖盘概率
+Play	游玩
+Play Holes	游玩洞数
+Play Inning	游玩局数
+Play Inning Time	单局时长
+Play Level	游玩等级
+Play Mode	游玩模式
+Play Music	播放音乐
+Play Speed	游玩速度
+Play Time	游玩时长
+Play Time (Type A)	游玩时长（A型）
+Play Time P1	P1游玩时长
+Play Time P2	P2游玩时长
+Play Time P3	P3游玩时长
+Play Time P4	P4游玩时长
+Play Together	一起游玩
+Player	玩家
+Player & Enemy Energy	玩家与敌方能量
+Player 1 Skill	P1技能
+Player 2 Skill	P2技能
+Player Adding	中途加入玩家
+Player Bullet Speed	玩家子弹速度
+Player Car	玩家车辆
+Player Controls	玩家操控
+Player Controls Demo (Cheat)	玩家操控演示（作弊）
+Player Count	玩家数量
+Player Energy	玩家能量
+Player Mode	玩家模式
+Player Power	玩家威力
+Player Select	角色选择
+Player Skin Tone	玩家肤色
+Player Speed	玩家移动速度
+Player Start/Continue	玩家开局/续关
+Player Starting Strength	玩家初始强度
+Player Strength	玩家强度
+Player Truck	玩家卡车
+Player Vitality	玩家体力
+Player Vs Com	玩家对战电脑
+Player counts	玩家计数
+Player or Magician	玩家或魔术师
+Player select	角色选择
+Player stock	玩家命数
+Player vs Player Damage	玩家互伤
+Player's Bullet Speed	玩家子弹速度
+Player's Bullet Speed (Cheat)	玩家子弹速度（作弊）
+Player's Power	玩家威力
+Player's TSUMO	玩家自摸
+Player's Vitality	玩家体力
+Player's lives	玩家生命
+Players	玩家人数
+Players Bullet Speed	玩家子弹速度
+Players Start & Join	开局与中途加入
+Players vitality consumption	玩家体力消耗
+Playing Time	游玩时长
+Playmode	游玩模式
+Playtime Only	仅计时
+Poby	Poby
+Pobys	Pobys
+Point Table	分数表
+Point Thresholds	分数阈值
+Point of Termination	结算分值
+Points Gap	分差
+Points Per Ticket	每彩票对应分数
+Points To Win	获胜分数
+Points To Win (Frames 6-10)	获胜分数（6-10帧）
+Points for Ship	飞船得分
+Points per game	单局得分
+Points to Win	获胜分数
+Pool Turns	台球回合
+Portugal	葡萄牙
+Portugese	葡萄牙语
+Portuguese Win Quotes	葡萄牙语胜利台词
+Positive	正向
+Positive Gravity	正向重力
+Possible	可用
+Potentiometer	电位器
+Power	威力
+Power Attack Squat	蓄力下蹲攻击
+Power Down	威力衰减
+Power Invulnerability (Cheat)	蓄力无敌（作弊）
+Power Mode	蓄力模式
+Power Rise (?)	威力上升（？）
+Power-Up Bonus	道具奖励
+Power-Up Test	道具测试
+Powerup Test	道具测试
+Practice	练习模式
+Prelim  1	预选赛1
+Prelim  2	预选赛2
+Premio	奖励
+Preset + 10sec	预设+10秒
+Preset + 20sec	预设+20秒
+Preset + 30sec	预设+30秒
+Preset Time	预设时长
+Price to Continue	续关消耗
+Pricing	定价
+Prize Mode	奖品模式
+Prize Version	奖品版
+Professional	专业模式
+Progression Bars only	仅进度条
+Proper Colors (Dark)	标准色彩（暗色）
+Protection & Comm Test	保护与通讯测试
+Protection?	保护开关？
+Public Beta	公开测试版
+Pull Option	拉取选项
+Pump Action	泵动
+Punching Kid	拳击小孩
+Purple	紫色
+Push Backs	回弹
+Push Start to Skip Stage (Cheat)	按开始键跳关（作弊）
+Push Switch Check	按键检测
+Push start to freeze (cheat)	按开始键冻结（作弊）
+Puzzle Difficulty	解谜难度
+Puzzle Game Level	解谜关卡
+Puzzle Lives	解谜模式生命
+Q Sound	Q音效
+Q Sound (Must reload)	Q音效（必须重载）
+Qrt Final	四分之一决赛
+Qualify	晋级
+Quantity of Initials	缩写字符数量
+Quarter Coinage	25分硬币投币配置
+Quarters	25分硬币
+Quest Course	任务赛道
+Questions (VS Mode)	题目（对战模式）
+Questions Per Game	每局题目数
+Quickly	快速
+Quiet	安静
+RAM Check?	内存检测？
+RAM Test	内存测试
+RAM Test Only	仅内存测试
+ROM Type	ROM类型
+ROM's Used	已使用ROM
+Rabbits to Capture	需要捕获兔子数
+Rack Advance (Cheat)	球架前进（作弊）
+Rack Test	球架测试
+Rack Test (Cheat)	球架测试（作弊）
+Rack Test (cheat)	球架测试（作弊）
+Radarscope Conversion	Radarscope改版
+Random	随机
+Range of Ball	球的射程
+Rank 0	难度0
+Rank 0-Normal	难度0-普通
+Rank 1	难度1
+Rank 1-Easiest	难度1-最简单
+Rank 2	难度2
+Rank 3	难度3
+Rank 4	难度4
+Rank 5	难度5
+Rank 6	难度6
+Rank 6-Medium	难度6-中等
+Rank 7	难度7
+Rank 8-Default	难度8-默认
+Rank 9	难度9
+Rank A	难度A
+Rank B	难度B
+Rank B-Hardest	难度B-最难
+Rank C	难度C
+Rank C-Easy Auto	难度C-简单自动
+Rank D	难度D
+Rank D-Auto	难度D-自动
+Rank E	难度E
+Rank E-Auto	难度E-自动
+Rank F	难度F
+Rank F-Hard Auto	难度F-困难自动
+Rank G	难度G
+Rank H	难度H
+Ranking	难度等级
+Ranking Music	排名音乐
+Rannyu Off Button	流局关闭按键
+Rapid Fire	连发
+Rating	评级
+Re-cloth	换台布
+Real hardware	原生硬件
+Realtime Clock	实时时钟
+Receiver	接收器
+Records Table	记录榜单
+Red	红色
+Reel Speed	卷轴转速
+Refresh Rate	刷新率
+Reg. Super Missile Attack	常规超级导弹攻击
+Regain Power	恢复威力
+Regain Power Price	恢复威力消耗
+Region	地区
+Region (Cannot Change)	地区（不可修改）
+Region (Fake)	地区（伪装）
+Region (Must reload)	地区（需重载游戏）
+Release	释放
+Released	已发布
+Rematch At A Discount	优惠重赛
+Rematches	重赛次数
+Renchan Gal Display	连庄女郎画面
+Renchan Rate	连庄概率
+Repeated Bonus	重复奖励
+Replay	重放
+Replay 1000000	100万分重放
+Replay 1000000/2000000	100万/200万分重放
+Replay 1200000	120万分重放
+Replay 1200000/2500000	120万/250万分重放
+Replay 1500000	150万分重放
+Replay 1500000/3000000	150万/300万分重放
+Replay 1800000	180万分重放
+Replay 2000000/4000000	200万/400万分重放
+Replenish Astronouts	补充宇航员
+Reserved	保留
+Reset	复位
+Reset Damage	伤害复位
+Reset Damage (Cheat)	重置伤害（作弊）
+Reset Game Data	重置游戏数据
+Reset Hall of Fame	重置名人榜
+Reset Summary Stats	重置统计汇总
+Reset Timer/Objects on Life Loss	损失生命时重置计时/物件
+Reset on Check Error	检测出错自动复位
+Reset on P.O.S.T. Error	开机自检出错复位
+Reset on powerup	上电复位
+Reset to start/Continuous	复位至起点/连续模式
+Reset to start/Reset to start	复位至起点/复位至起点
+Rest Up Points	休息加分
+Restore Life Meter	恢复生命槽
+Results Printer	结果打印
+Retries	重试次数
+Retry Level	重试关卡
+Retry Level On Continue	续关后重试本关
+Retry on Error	出错重试
+Rev X	版本X
+Reverse	反转
+Reversed	已反转
+Revolve	旋转
+Reward Screen	奖励画面
+Ride On	乘骑开启
+Right Coin	右投币口
+Right Coin Mechanism	右投币机构
+Right Coinage	右口投币配置
+Right Limit SW	右限位开关
+Right Mech	右侧机构
+Rock	岩石
+Rocket Movement	火箭移动
+Rom Test	ROM测试
+Rom Test / STOP	ROM测试/停止
+Romstar	Romstar
+Rotary	旋钮
+Rotate 90	旋转90度
+Rotate Buttons	按键旋转
+Rotated	已旋转
+Rotation	旋转
+Round 6	第6回合
+Round 7	第7回合
+Round Advance	回合递进
+Round House Rumble	回合震动
+Round Points	回合得分
+Round Select	回合选择
+Round Skip	跳过回合
+Round Time	回合时长
+Round Time Count	回合计时
+Rounds	回合数
+Rounds (Vs Mode)	回合数（对战模式）
+Rounds/Match	每局回合数
+Roving	漫游
+Royal Mahjong	皇家麻将
+Rules	规则
+Ryu special rapid multiple shots	隆特殊快速连射
+S	S
+S2:1	S2:1
+S2:2	S2:2
+S2:3	S2:3
+S2:4	S2:4
+SERVICE Mode	维修模式
+SF2HF ROM SPEED	街霸2HF ROM速度
+SLAVE	从机
+SNK	SNK
+SP Express Frequency	SP特快频率
+SW5	开关5
+SW7	开关7
+SW8	开关8
+SYSTEM	系统
+Sales	营收
+Same	相同
+Same Value as Coin A	与A币等值
+Same as Coin A	同A币
+Same as Offense	同进攻方
+Same as Start	同开始键
+Same as Start or 1C/1C (if Coinage 4C/3C)	同开始键 或1币1次（投币4币3次时）
+Same as start	同开始键
+Satellite Moves with	卫星跟随移动
+Save	保存
+Save Best Time	保存最佳用时
+Save Scores	保存分数
+Scenario Selection	剧本选择
+Scene	场景
+Score = 350	分数=350
+Score Digits	分数位数
+Score Display	计分显示
+Score Option	计分选项
+Score ranking	分数排行
+Scores and Progression Bars	分数+进度条
+Scores only	仅显示分数
+Scoring Speed	计分速度
+Scorpion voice bugfix	蝎子语音bug修复
+Screen	屏幕
+Screen Direction	屏幕方向
+Screen Display	画面显示
+Screen Flip	画面翻转
+Screen Orientation	画面朝向
+Screen Reverse	画面镜像
+Screen Stop	画面停止
+Screen Test	屏幕测试
+Screen Type	屏幕类型
+Screen Width	画面宽度
+Screen flip	画面翻转
+Screen mode	画面模式
+Screen reverse	画面镜像
+Screen type	屏幕类型
+Scribble	涂鸦
+Scroll Is Based On	滚动基准
+Scroll Speed	滚动速度
+Seat Type	座椅类型
+Second Bonus	二次奖励
+Second Bonus (First +)	二次奖励（在首次奖励之上）
+Second Coin Counter	第二投币计数器
+Second Only	仅第二项
+Second Practice	二次练习
+Second Round	第二回合
+Second Stick	第二摇杆
+Seconds	秒数
+Secret Character	隐藏角色
+Sector Selection (Cheat)	区域选择（作弊）
+Sega/Nihon System	世嘉/日本系统
+Sel Sense	选择感应
+Select First Stage	选择起始关卡
+Select Next Stage	选择下一关
+Select Player Mode	选择玩家模式
+Select Round	选择回合
+Select SW	选择开关
+Select girl	选择女郎
+Selectable Games	可选游戏
+Self Adjust Diff	自动调整难度
+Self Test	自检
+Semi	半
+Semi-Automatic	半自动
+Semi-Finals & Finals	半决赛&决赛
+SemiFinal	半决赛
+Separate	分开
+Separate Coins	投币分开计数
+Service	服务
+Service / Invulnerability	服务模式/无敌
+Service Count	服务次数
+Service Keyboard Attached?	是否接入服务键盘？
+Service Mode	维修模式
+Service Mode (No Toggle)	维修模式（不可切换）
+Service Mode (buggy)	维修模式（有bug）
+Service Mode / Free Play	维修模式/免费游玩
+Service Mode/Free Play	维修模式/免费游玩
+Service mode	维修模式
+Service1	服务1
+Set Coin B	设置B投币口
+Set Date	设置日期
+Set Your Own	自定义
+Set by Dipswitches	由DIP开关设定
+Seta (Romstar License)	SETA（Romstar授权）
+Seta (Taito license)	SETA（太东授权）
+Seta (Visco License)	SETA（Visco授权）
+Seta U.S.A	SETA美国
+Seta USA / Romstar	SETA美国/Romstar
+Seta USA / Taito America	SETA美国/太东美国
+Sets Per Match	每局盘数
+Setting 1	设置1
+Setting 2	设置2
+Setting 3	设置3
+Setting 4	设置4
+Setting 5	设置5
+Setting 6	设置6
+Setting 7	设置7
+Setting mode	设置模式
+Several Kinds	多种
+Sex Question	成人问答
+Sexy Interlude	成人过场
+Shadow of Baseball	棒球魅影
+Shake	震动
+Shared	共用
+Shared Coins	投币共用
+Shared Credits	次数共用
+Shield Strength	护盾强度
+Shields	护盾
+Shinobi Ninja Game	忍者游戏
+Ship	飞船
+Ship Increase	飞船增量
+Ship Type	飞船类型
+Shisensho II	四川麻将II
+Shooting Game Level	射击游戏难度
+Shooting Lives	射击游戏生命
+Short	短
+Short (10 sec)	短（10秒）
+Short (49 seconds)	短（49秒）
+Shortest	最短
+Shot	射击
+Shot Button to Start	射击键开局
+Shot Range	射击射程
+Shot Speed	射击速度
+Shot Time	射击时长
+Shot Timer	射击计时
+Shot Type	射击类型
+Shots per second	每秒射击次数
+Show All Rights Reserved	显示版权保留文字
+Show Arrows	显示箭头
+Show Author Credits	显示作者信息
+Show Bonus Instructions	显示奖励说明
+Show Coinage	显示投币配置
+Show Coinage Settings	显示投币设置项
+Show Continue Message	显示续关提示
+Show Coordinates	显示坐标
+Show Correct Answer	显示正确答案
+Show Counters	显示计数器
+Show Dealer Hand	显示庄家手牌
+Show Debug Info	显示调试信息
+Show Dip Info	显示DIP信息
+Show Ending Picture	显示结局图
+Show Girl	显示女郎
+Show Girls	显示女郎
+Show In-Game Clock	显示游戏内时钟
+Show Intermissions	显示过场动画
+Show Renchan Gal	显示连庄女郎
+Show Targets	显示目标标记
+Show Telephone Numbers	显示联系号码
+Show Territory Notice	显示地域声明
+Show Warning	显示警告
+Show When 20 Bricks Remaining	剩余20块砖时提示
+Show When 40 Bricks Remaining	剩余40块砖时提示
+Show Winners Don't Use Drugs	显示禁毒标语
+Show Year	显示年份
+Show correct answer	显示正确答案
+Show only 1P Coinage	仅显示1P投币设置
+Side	侧边
+Signature Analysis	特征校验
+Simple	简易
+Simultaneous	同时
+Singapore	新加坡
+Singapore / Malaysia	新加坡/马来西亚
+Single	单人
+Single Company	单一厂商
+Single Line	单线
+Single Player Game Time	单人游戏时长
+Single board 4 Players Mode	单基板4人模式
+Single monitor, 2 players	单显示器，双人
+Single monitor, 4 players	单显示器，四人
+Siren Volume	警笛音量
+Skin Color	肤色
+Skip Powerup Test	跳过道具测试
+Skip ROM DATA Check	跳过ROM数据校验
+Skip Real DAT Rom Check?	跳过真实DAT ROM校验？
+Skip Screen (Level Skip)	跳画面（跳关）
+Skip Skip Skip	连续跳过
+Skip current level (Cheat)	跳过当前关卡（作弊）
+Slack Difficulty	宽松难度
+Slave	从机
+Slide Show	幻灯片
+Slide show on boot	开机幻灯片
+Slot System	卡座系统
+Slow	慢
+Slow / Mellow	慢/柔和
+Slow Motion	慢动作
+Slow Motion (Cheat)	慢动作（作弊）
+Slow Motion Mode	慢动作模式
+Slow Speed	慢速
+Slower	更慢
+Slowest	最慢
+Slowest Motion	最慢动作
+Slowly	缓慢
+Small	小
+Soft and Hard	简单+困难
+Soft only	仅简单
+Soft then Hard	先简单后困难
+Sound	音效
+Sound (Must reload)	音效（需重载）
+Sound Adjustment	音效调节
+Sound Enable	音效开启
+Sound Mode	音效模式
+Sound Output	音效输出
+Sound PCB Jumper	音效板跳线
+Sound System	音效系统
+Sound Test	音效测试
+Sound Type	音效类型
+Sound Volume	音效音量
+Sound effect	音效
+Sound with Instructions	带说明音效
+Sounds Off	关闭音效
+South East Asia	东南亚
+South East Asia (Charterfield license)	东南亚（Charterfield授权）
+South East Asia (Charterfield)	东南亚（Charterfield）
+South East Asia (Taito Corp license)	东南亚（太东公司授权）
+Southeast Asia	东南亚
+Space Attack Bonus Life	太空攻击奖励生命
+Space Attack Final UFO Bonus	太空攻击最终UFO奖励
+Space Attack Lives	太空攻击生命
+Space Ship	太空船
+Spain	西班牙
+Spain & Portugal (APM Electronics SA)	西班牙&葡萄牙（APM电子）
+Spain 1	西班牙1
+Spanish	西班牙语
+Spanish Territories	西班牙语地区
+Spares To Win (Frames 1-5)	补中获胜（1-5格）
+Speaker Mode	扬声器模式
+Special	特殊
+Special Coin	特殊币
+Special Course	特殊赛道
+Special Function Mode	特殊功能模式
+Special Mode	特殊模式
+Special Powers	特殊能力
+Special Prize Available	可兑换特殊奖品
+Special Test Mode Item?	特殊测试模式项目？
+Speech	语音
+Speed	速度
+Speed Buggy/Data East	Speed Buggy / Data East
+Speed Display	速度显示
+Speed For 100M Dash	百米冲刺速度
+Speed Hacks	速度hack
+Speed Hacks (needs restart)	速度hack（需重启）
+Speed Indicator	速度指示器
+Speed Level	速度档位
+Speed Type	速度类型
+Speed Unit	速度单位
+Speed Up	加速
+Speed of Opponents	对手速度
+Speed of Sight	视速
+Speed test mode	速度测试模式
+Spider	蜘蛛
+Spinner	旋钮
+Spinner Orientation	旋钮方向
+Spinner or Second Stick	旋钮/第二摇杆
+Spit Color	喷射颜色
+Split	分割
+Split Coin Chutes	分路投币滑道
+Spring	弹簧
+Sprite Limit	精灵上限
+Sprite Test	精灵测试
+Sprite Viewer	精灵查看器
+Spurt Time	冲刺时长
+Squat Attack Power	下蹲攻击威力
+Stage & Weapon Select	关卡&武器选择
+Stage 1	关卡1
+Stage 3	关卡3
+Stage 4	关卡4
+Stage 5 Graphic Glitch Fix	5关图形bug修复
+Stage Clear Bonus	通关奖励
+Stage Clear Energy	通关能量
+Stage Clear Energy Regain	通关能量恢复
+Stage Magic Continue	关卡魔法续关
+Stage Reset	关卡复位
+Stage Select	关卡选择
+Stage Skip	跳关
+Stage edit	关卡编辑
+Stake	赌注
+Stand alone	独立单机
+Standard	标准
+Standard Cockpit	标准座舱
+Standing	站立
+Start	开始
+Start 1 Coin/Continue 1 Coin	开局1币/续关1币
+Start 1 Continue 1	开局1/续关1
+Start 1 Continue 2	开局1/续关2
+Start 1C	开局1币
+Start 1C/Continue 1C	开局1币/续关1币
+Start 2 Coin/Continue 1 Coin	开局2币/续关1币
+Start 2 Continue 2	开局2/续关2
+Start 2 Continue 3	开局2/续关3
+Start 2C	开局2币
+Start 2C/Continue 1C	开局2币/续关1币
+Start 3 Continue 3	开局3/续关3
+Start 3 Continue 4	开局3/续关4
+Start 4 Continue 3	开局4/续关3
+Start 4 Continue 4	开局4/续关4
+Start 4 Continue 5	开局4/续关5
+Start Area	起始区域
+Start Button	开始键
+Start Buttons (4-player)	开始键（4人）
+Start Credit	开局次数
+Start Credits (P1&P2)/Extra	开局次数(P1&P2)/额外
+Start Intro	播放开场
+Start Level Select	开局选关
+Start Money	初始金币
+Start Round	起始回合
+Start Set At	起始盘数
+Start Stage	起始关卡
+Start With Quiz	开局带问答
+Start button needed	需要开始键
+Start on Level 1	从1关开始
+Start on Level 13	从13关开始
+Start on Level 6	从6关开始
+Start rank	开局难度
+Start remain time	开局剩余时间
+Start with 20000 Pts	开局20000分
+Starting Area	起始区域
+Starting Balls	初始球数
+Starting Button	起始按键
+Starting Coin	初始投币
+Starting Coins	初始投币
+Starting Energy	初始能量
+Starting Laps	初始圈数
+Starting Level	起始关卡
+Starting Points	初始分数
+Starting Score	初始分数
+Starting Score Select	初始分数选择
+Starting Shields	初始护盾
+Starting Stage	起始关卡
+Starting Time	初始时长
+Starting Vitality	初始体力
+Starting coin	初始投币
+Starting level	起始关卡
+Stationary	静止
+Statistics	统计
+Steering Fix	转向修正
+Steering Radius	转向半径
+Steering Response	转向响应
+Steering Test	转向测试
+Steering Wheel	方向盘
+Steering Wheel Range	方向盘行程
+Steering Wheel Type	方向盘类型
+Steering Wheel Vibration	方向盘震动
+Stereo	立体声
+Stereo Seperation	立体声分离度
+Stereo Sound	立体声音效
+Stereoizer	立体声增强
+Stick mode	摇杆模式
+Stock	命数
+Stop	停止
+Stop Mode	停止模式
+Stop Mode (Cheat)	停止模式（作弊）
+Stop Motion	定格
+Stop Time	停止时长
+Stop Video	停止视频
+Stop at Junctions	路口暂停
+Stop mode	停止模式
+Stop on Error	出错停止
+Stopped	已停止
+Street	街道
+Strength of Computer	电脑强度
+Strength of Enemies	敌人强度
+Strength of Player	玩家强度
+Strip Girl	脱衣女郎
+Stroke Power/Ball Direction	击球力度/球方向
+Strong	强
+Strongest	最强
+Subtitle	字幕
+Sudden Death	突然死亡
+Summary	汇总
+Sun	太阳
+Sun (& Gravity)	太阳（+重力）
+Super	超级
+Super - Pro	超级专业
+Super Bobble Bobble	超级泡泡龙
+Super Bonus	超级奖励
+Super Chack'n	超级Chack'n
+Super Deluxe	超级豪华版
+Super Dream Land	超级梦幻乐园
+Super Express (Part 3)	超级特快（第3部分）
+Super Fast	超快
+Super Revolver	超级左轮
+Super Revolver Jackpot	超级左轮大奖
+Super Speed	超高速
+Super Techniques	超级招式
+Super Zola Pac Gal	Super Zola Pac Gal
+Super hard	超难
+Swap 1P/2P Controls	交换1P/2P操控
+Swap Buttons	交换按键
+Swap Controls + Flip Screen	交换操控+翻转画面
+Sweden	瑞典
+Sweden 1	瑞典1
+Swiss 1	瑞士1
+Swiss 2	瑞士2
+Switch Test	开关测试
+Switch to Start	切换至开始
+Switzerland	瑞士
+Symbols	符号
+T	T
+TROG (4 Players / 2 Coin Slots)	TROG（4人/2投币口）
+TTL Motherboard (Version 1)	TTL主板（版本1）
+TTL Motherboard (Version 2)	TTL主板（版本2）
+Table 1	台面1
+Table 2	台面2
+Table 3	台面3
+Table 4	台面4
+Table Title	台面标题
+Table Type	台面类型
+Table type	台面类型
+Tachometer	转速表
+Taito	太东
+Taito America	太东美国
+Taito America (Romstar license)	太东美国（Romstar授权）
+Taito America Corp.	太东美国公司
+Taito Corp. 1985	太东公司 1985
+Taito Corp. Japan	太东日本公司
+Taito Corp. MCMLXXXIV	太东公司 1984
+Taito Corporation	太东公司
+Taito Logo	太东标志
+Taiwan	中国台湾
+Taiwan (Anamoto International inc.)	中国台湾（Anamoto国际公司）
+Taiwan (Liang Hwa license)	中国台湾（良华授权）
+Taiwan (Spacey Co, ltd.)	中国台湾（Spacey有限公司）
+Taiwan (Spacy Co., Ltd.)	中国台湾（Spacy有限公司）
+Taiwan (Spacy license)	中国台湾（Spacy授权）
+Taiwan (Taito Corp license)	中国台湾（太东公司授权）
+Taiwans	中国台湾
+Team Names	队伍名称
+Team Select	队伍选择
+Tecmo Knight	特库摩骑士
+Teleport	传送
+Teleport Holes	传送点
+Tender	Tender
+Tenkaigen Day	天下一元日
+Tenkaigen Day Freq.	天下一元日触发频率
+Terminator 2	终结者2
+Terms of Replay	重放触发条件
+Territory	地区
+Territory/Copyright	地区/版权
+Test	测试
+Test (Grid and Inputs)	测试（网格与输入）
+Test (RAM and Sound)	测试（内存与音效）
+Test (RAM and Sound)/Pause	测试（内存与音效）/暂停
+Test Mode	测试模式
+Test Mode (255 lives)	测试模式（255命）
+Test Mode Display	测试模式显示
+Test Sound	音效测试
+Test Switch	测试开关
+Test mode	测试模式
+Test switch	测试开关
+Test?	测试？
+Testmode	测试模式
+Testmode Switch	测试模式开关
+Tetris	俄罗斯方块
+Tetris II (Blox)	俄罗斯方块II（Blox）
+Tetris Turbo	俄罗斯方块连发
+Text	文字
+Thailand	泰国
+Thamalatt's Attack Power	Thamalatt攻击威力
+The Baseball Itself	棒球本体
+The Number of Player	玩家数量
+This Unit Is	本机标识
+Thread Blitter	线程图像传送
+Thread Sync	线程同步
+Three Players	3人
+Throttle Game Speed	油门控制游戏速度
+Throttle Lever	油门杆
+Thunder & Lightning 2	雷电2
+Thundercade	Thundercade
+Ticket	彩票
+Ticket Dispenser	彩票出票器
+Ticket Mode 1	彩票模式1
+Ticket Mode 2	彩票模式2
+Ticket Payout	彩票赔付
+Tickets	彩票
+Tile Animation	图块动画
+Tile Arrangement	图块排布
+Tiles	图块
+Tilt	倾斜（防晃）
+Time	时间
+Time (1P Vs 2P)	时间（1P对2P）
+Time (1P Vs CPU)	时间（1P对CPU）
+Time (Players)	玩家限时
+Time (Quarter)	投币限时
+Time (Race Mode)	竞速模式限时
+Time Adj.	时间微调
+Time Adjust	时间调整
+Time Control	时间控制
+Time Count Down	倒计时
+Time Limit	时限
+Time Limit Per Stage	单关时限
+Time Limits	时限设置
+Time Mode	限时模式
+Time Per Round	每回合时长
+Time Period	时间段
+Time Rank	时间评级
+Time Reduced by Ball Dead	球失效扣时
+Time Service	限时服务
+Time Setting	时间设置
+Time Settings Mode	时间设置模式
+Time Speed	时间流速
+Time To Aim	瞄准时长
+Time To Hit	击打时限
+Time To Qualify	达标时限
+Time attack 3 minutes	3分钟限时挑战
+Time attack 5 minutes	5分钟限时挑战
+Time to bet / answer	下注/作答限时
+Time?	时间？
+Timed Game	限时游戏
+Timer	计时器
+Timer Adjust	计时调整
+Timer Decrement	计时递减
+Timer In	计时启用
+Timer Setting	计时设置
+Timer Speed	计时速度
+Timer Speed (Bonus Levels)	计时速度（奖励关）
+Timer Speed (Box Logic)	计时速度（Box逻辑）
+Timer Speed (Magic Eye)	计时速度（魔眼）
+Timer Speed (Main Levels)	计时速度（主关卡）
+Timer count	计时计数
+Timer decrease	计时递减
+Timer infinity	计时无限
+Timer rank	计时评级
+Timer speed	计时速度
+Timer value	计时数值
+Timer x1	计时×1
+Timer x2	计时×2
+Timer x3	计时×3
+Timer(Don't Change)	计时（不可修改）
+Timing Meter	时序表
+Title	标题
+Title Demo	标题演示
+Title Level Display	标题等级显示
+Title Logo Type	标题Logo样式
+Title Page Sounds	标题页音效
+Title Screen	标题画面
+Title screen	标题画面
+Toaplan	东亚企划
+Todays High Scores	今日最高分
+Too Fast	过快
+Top Difficult	最高难度
+Top Score Award	最高分奖励
+Torque	扭矩
+Tournament	锦标赛
+Tournament (Harder)	锦标赛（更高难度）
+Tournament Time	锦标赛限时
+Track Set	赛道配置
+Trackball	轨迹球
+Trackball Orientation	轨迹球方向
+Trackball Size	轨迹球尺寸
+Trackball Type	轨迹球类型
+Training Mode	训练模式
+Training Spot	训练点位
+Training Stage	训练关卡
+Training/Difficulty	训练/难度
+Transmission	变速机构
+Transmitter	发送器
+Traverse USA	Traverse USA
+Trial Time	试玩时长
+Triangular	三角型
+Trigger Turbo	扳机连发
+Trip Select	行程选择
+Tsumo Pinfu	自摸平胡
+Tumo pin	自摸平胡
+Turbo	连发
+Turbo Mode	连发模式
+Turbo hack	连发补丁
+Turbos Stocked	连发储备
+Turn Direction	转向方向
+Turn stick 45 degrees	摇杆45度转向
+Twin	双
+Twin Formation	双编队
+Two	二
+Two Counters	双计数器
+Two Players	2人
+Two Trackballs	双轨迹球
+Two credits to start	开局消耗2币
+Two, 1/1	二，1币1次
+Type	类型
+Type 0	类型0
+Type 1	类型1
+Type 2	类型2
+Type 3	类型3
+Type 4	类型4
+Type A	A型
+Type A - Cocktail	A型-桌式机台
+Type B	B型
+Type B - Cocktail 2	B型-桌式机台2
+Type C - Upright	C型-直立机台
+Type of Tape	磁带类型
+U.K. 1	英国1
+U.K. 2	英国2
+U.K. 3	英国3
+U.K. ECA	英国ECA
+U.K. Elect.	英国电气版
+U.S.A	美国
+U.S.A (American Sammy corp.)	美国（美国Sammy公司）
+U.S.A (Taito Corp license)	美国（太东公司授权）
+U.S.A.	美国
+U.S.A. & Canada	美国&加拿大
+U.S.A. (Atari Games Corp.)	美国（雅达利游戏公司）
+U.S.A. (Fabtek license)	美国（Fabtek授权）
+U.S.A. (Fabtek license) [illegal setting]	美国（Fabtek授权）【非法设置】
+U.S.A. (Romstar inc.)	美国（Romstar公司）
+UK (JP Leisure Limited)	英国（JP Leisure有限公司）
+UK C, Newer	英国C版，新版
+UK C, Older	英国C版，旧版
+US	美国
+US/Romstar	美国/Romstar
+US/Taito America	美国/太东美国
+US/Toaplan	美国/东亚企划
+USA	美国
+USA & Canada	美国&加拿大
+USA (6 buttons)	美国（6按键）
+USA (Andamiro USA license)	美国（Andamiro美国授权）
+USA (Fabtek license)	美国（Fabtek授权）
+USA (Romstar license)	美国（Romstar授权）
+USA (Romstar)	美国（Romstar）
+USA (Romstar, Inc.)	美国（Romstar公司）
+USA (Taito America Corporation)	美国（太东美国公司）
+USA (Taito Corporation Japan)	美国（太东日本公司）
+USA / Canada	美国/加拿大
+USA 1	美国1
+USA 2	美国2
+USA 3	美国3
+USA B, Newer	美国B版，新版
+USA B, Older	美国B版，旧版
+USA, Europe (Atari Games)	美国、欧洲（雅达利游戏）
+USA-1	美国-1
+USA-10	美国-10
+USA-2	美国-2
+USA-3	美国-3
+USA-4	美国-4
+USA-9	美国-9
+USA-ECA	美国-ECA
+USA-Free Play	美国-免费游玩
+USA/Canada	美国/加拿大
+USA/Canada (Jaleco license)	美国/加拿大（Jaleco授权）
+USA/Taito America	美国/太东美国
+USA/Taito America (Romstar)	美国/太东美国（Romstar）
+Unflipped	未翻转
+Unibios mode	Unibios模式
+Union Jack	米字旗
+Unit ID	单元ID
+Unit ID (2)	单元ID（2）
+Universe BIOS (Hack, Ver. 1.0)	UniBIOS（增强固件，1.0版）
+Universe BIOS (Hack, Ver. 1.1)	UniBIOS（增强固件，1.1版）
+Universe BIOS (Hack, Ver. 1.2)	UniBIOS（增强固件，1.2版）
+Universe BIOS (Hack, Ver. 1.2, older)	UniBIOS（增强固件，1.2旧版）
+Universe BIOS (Hack, Ver. 1.3)	UniBIOS（增强固件，1.3版）
+Universe BIOS (Hack, Ver. 2.0)	UniBIOS（增强固件，2.0版）
+Universe BIOS (Hack, Ver. 2.1)	UniBIOS（增强固件，2.1版）
+Universe BIOS (Hack, Ver. 2.2)	UniBIOS（增强固件，2.2版）
+Universe BIOS (Hack, Ver. 2.3)	UniBIOS（增强固件，2.3版）
+Universe BIOS (Hack, Ver. 2.3, older?)	UniBIOS（增强固件，2.3旧版？）
+Universe BIOS (Hack, Ver. 3.0)	UniBIOS（增强固件，3.0版）
+Universe BIOS (Hack, Ver. 3.1)	UniBIOS（增强固件，3.1版）
+Universe BIOS (Hack, Ver. 3.2)	UniBIOS（增强固件，3.2版）
+Universe BIOS (Hack, Ver. 3.3)	UniBIOS（增强固件，3.3版）
+Universe BIOS (Hack, Ver. 4.0)	UniBIOS（增强固件，4.0版）
+Unk 1	未知1
+Unknown	未知
+Unknown 1	未知1
+Unknown 1 (1-bit)	未知1（1位）
+Unknown 2	未知2
+Unknown 2 (2-bit)	未知2（2位）
+Unknown 3 (2-bit)	未知3（2位）
+Unknwon	未知
+Unlimited	无限
+Unlimited Lives (If Free Play)	无限生命（免费游玩时生效）
+Unused	未使用
+Unused SW1:6	未使用开关SW1:6
+Unused SW1:7	未使用开关SW1:7
+Up Cockpit	上座舱
+Up Limit SW	上限位开关
+Up To Level 2	最高到2级
+Up To Level 3	最高到3级
+Up to Mission 4	最高到任务4
+Up-Right Type	右上型
+Update	更新
+Upright	直立机台
+Upright (2P)	直立机台（双人）
+Upright (Analog Pedals/Self-Center Wheel)	直立机台（模拟踏板/自回中方向盘）
+Upright (Digital Pedals/Continuous Wheel)	直立机台（数字踏板/无极限方向盘）
+Upright (One Player)	直立机台（单人）
+Upright (Two Players)	直立机台（双人）
+Upright (With VS)	直立机台（带对战）
+Upright (Without VS)	直立机台（无对战）
+Upright (alt)	直立机台（备选）
+Upright (double) Mode	直立机台（双人模式）
+Upright (double) Off	直立机台双人模式 关
+Upright (double) On	直立机台双人模式 开
+Upright (single)	直立机台（单人）
+Upright / No Steering Lock	直立机台/无转向锁止
+Upright / Steering Lock	直立机台/转向锁止
+Upright 1	直立机台1
+Upright 1 Controller	直立机台1控制器
+Upright 1 Player	直立机台单人
+Upright 1P	直立机台1P
+Upright 2	直立机台2
+Upright 2 Controllers	直立机台2控制器
+Upright 2 Players	直立机台双人
+Upright 2P	直立机台2P
+Upright 4 Players	直立机台4人
+Upright Controls	直立机台操控
+Upright One Player	直立机台单人
+Upright Two Players	直立机台双人
+Upright, Dual Controls	直立机台，双操控
+Upright/Sit Down	直立/坐式机台
+Use	使用
+Use Backup Ram	使用备份内存
+Use Both Buttons	双按键同时启用
+Use Brake	启用刹车
+Use Button	启用按键
+Use Cheat 1&2 Setting	启用作弊1&2设置
+Use Mahjong Tiles	使用麻将牌
+Use Memory	使用内存
+Use NVRAM	使用NVRAM
+Use Password	启用密码
+Use Service Mode Settings	沿用维修模式设置
+Use other	使用其他
+Use start button	启用开始键
+Use turbo shifter	启用连发换挡
+Used	已启用
+User Mode	用户模式
+V reverse	垂直翻转
+VIDBIT Test	VIDBIT测试
+VIDSEL Test	VIDSEL测试
+VRAM Character Check	VRAM字符校验
+VS Difficulty	对战难度
+VS Match	对战对局
+VS Matches/Credit	每币对战局数
+VS Max Round	对战最大回合
+VS Mode	对战模式
+VS Mode Match/1 Play	对战模式 1次游玩对局
+VS Time	对战限时
+VS-Mode Battle	对战模式对战
+VS. Mode Credits/Match	对战模式 每局消耗币数
+Validator	验钞器
+Value 0	数值0
+Value 1	数值1
+Value 2	数值2
+Value 3	数值3
+Value 4	数值4
+Value 5	数值5
+Value 6	数值6
+Value 7	数值7
+Vasara Stock	婆裟罗命数
+Version	版本
+Version change (Must reload)	版本切换（需重载游戏）
+Versus CPU Game Ends	对战CPU对局结束
+Versus Game	对战游戏
+Versus Mode	对战模式
+Vert. Flip Screen	画面垂直翻转
+Vertical	竖向
+Vertical Screen Flip	竖向画面翻转
+Very Difficult	极难
+Very Easy	极易
+Very Fast	极快
+Very Hard	极难
+Very Hard 1	极难1
+Very Hard 2	极难2
+Very Hard 3	极难3
+Very Hard 4	极难4
+Very Hard 5	极难5
+Very Hard 6	极难6
+Very High	极高
+Very Low	极低
+Very Short	极短
+Very Slow	极慢
+Very Strong	极强
+Very Very Easy	极易（最低）
+Very Weak	极弱
+Very difficult	极难
+Very easy	极易
+Very fast	极快
+Very hard	极难
+Very slow	极慢
+Very_Easy	极易
+Very_Hard	极难
+Vibration Mode	震动模式
+Vibrations	震动
+Video Clips	视频片段
+Video Display	视频显示
+Video Freeze	画面冻结
+Video Sync	视频同步
+Video Test	视频测试
+View Staff Credits	查看制作人员表
+Violence	暴力内容
+Virtual Mixer (ymz280b)	虚拟混音器（ymz280b）
+Virus	病毒
+Visco	VISCO
+Visco (Japan Only)	VISCO（仅日本）
+Visco (distributed by Romstar)	VISCO（由Romstar发行）
+Visible	可见
+Vitality	体力
+Vitality Recovery	体力恢复
+Voice	语音
+Voices	语音
+Vs Game	对战游戏
+Vs Mode Rounds	对战模式回合数
+Vs Rounds	对战回合
+Vs Single	单人对战
+Vs Tag	组队对战
+Vs. Play Mode	对战游玩模式
+Vs. Rounds	对战回合
+Vs. Stage	对战关卡
+W (B)	W(B)
+Warm-Up	热身
+Warm-Up Instructions	热身说明
+Warm-Up Language	热身界面语言
+Watchdog Test Only	仅看门狗测试
+Water Color	水色
+Weak	弱
+Weapon Select	武器选择
+Well	井
+Wells-Gardner	Wells-Gardner
+Wheel	方向盘
+Wheel (270)	方向盘（270°）
+Wheel (270A)	方向盘（270A）
+Wheel (270D)	方向盘（270D）
+Wheel (360)	方向盘（360°）
+Wheel Sensitivity	方向盘灵敏度
+Wheelie	翘头
+When Night Star Completed (First 2 Times)	完成夜之星（前2次）
+When Night Star Completed (First Time Only)	完成夜之星（仅首次）
+When fixed	修复时
+When you get a crystal	拾取水晶时
+Whirly-gigs	旋转道具
+White	白色
+Wide	宽屏
+Wild Blocks	万能方块
+Wild Fang	Wild Fang
+Williams/Lotus	威廉姆斯/Lotus
+Win Match Against CPU (Cheat)	CPU对局必胜（作弊）
+Win Rate	胜率
+Win Up	和牌上浮
+Wind Force	风力
+Winner Continues	胜者续关
+Winner of 2 Player faces Vega	双人胜者迎战维加
+Winning Rounds	获胜回合
+Winning Rounds (P VS P)	获胜回合（玩家对玩家）
+Winning Rounds (Player VS CPU)	获胜回合（玩家对CPU）
+Winning Rounds (Player VS Player)	获胜回合（玩家对玩家）
+Winning Rounds (PvP)	获胜回合（PVP）
+Winning Rounds (vs mode)	获胜回合（对战模式）
+Winning rounds (player vs player)	获胜回合（玩家对玩家）
+Winnings	奖金
+Winter	冬季
+Wipe Highscores	清除最高分
+Wisdom of Enemy	敌人AI智能
+Wof	Wof
+Women Select	女郎选择
+Working (3)	可用（3）
+World	世界版
+World (Does Not Show Version Number)	世界版（不显示版本号）
+World Cup	世界杯
+World License	世界授权
+World Records	世界记录
+World/Taito America	世界版/太东美国
+World/Taito Corp	世界版/太东公司
+World/Taito Corp Japan	世界版/太东日本公司
+World/Taito Japan	世界版/太东日本
+Wrenches	扳手
+Writable	可写入
+Write-protected	写保护
+X 1	X1
+X 2	X2
+X 4	X4
+X 5	X5
+X 6	X6
+XXXXXX	XXXXXX
+Y Axis	Y轴
+YMNT (4 Players / 4 Coin Slots)	YMNT（4人/4投币口）
+YZKOF	YZKOF
+Yakuman Bonus	役满奖励
+Yakuman Bonus Cycle	役满奖励周期
+Yakuman Bonuses Per Cycle	单周期役满奖励次数
+Yakuman Per Cycle	单周期役满次数
+Year Display	年份显示
+Yellow	黄色
+Yes	是
+Yes (1024)	是（1024）
+Yes (1080)	是（1080）
+Yes (1440)	是（1440）
+Yes (2160)	是（2160）
+Yes (sometimes it's 100)	是（有时为100）
+Zaps	电击
+Zero score each stage	每关清零分数
+Zippy Race	Zippy赛车
+a	A
+b	B
+c	C
+d	D
+dip offset	DIP偏移
+e	E
+earlier	旧版
+el_rika's CPU Rate tenth-percent adjust	Elrika CPU速率千分位微调
+every 1000K	每100万分
+every 100k	每10万分
+every 150k	每15万分
+every 200k	每20万分
+every 250k	每25万分
+every 50000	每5万分
+every 70000	每7万分
+every 700k	每70万分
+every 800k	每80万分
+every 80k	每8万分
+every 900k	每90万分
+game	游戏
+invalid?	无效？
+km/h	公里/小时
+lEVEL	等级
+language	语言
+mph	英里/小时
+none	无
+off	关闭
+on	开启
+pi	圆周率
+player	玩家
+port 18	端口18
+test mode	测试模式
+tied to high score	关联最高分
+trap15's sheild-warning mod	Trap15护盾警告修改
+v208	V208
+v211	V211
+vs CPU Game Ends	对战CPU对局结束
+wo1wan	我一万
+x1	×1
+x1.0	×1.0
+x1.2	×1.2
+x1.3	×1.3
+x1.4	×1.4
+x1.5	×1.5
+x1.6	×1.6
+x1.8	×1.8
+x2	×2
+x2.0	×2.0
+x3	×3
+x3.0	×3.0
+x4	×4
+x5	×5
+x6	×6
+yes	是
