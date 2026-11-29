@@ -1,0 +1,264 @@
+anti-aliasing/advanced-aa	高階抗鋸齒
+anti-aliasing/fxaa	FXAA 快速抗鋸齒
+anti-aliasing/reverse-aa	反向抗鋸齒（柔化）
+crt/CRT-beam	CRT 電子束
+crt/crt-Cyclon	Cyclon CRT
+crt/crt-aperture    Aperture 蔭柵CRT
+crt/crt-blurPi	BlurPi CRT
+crt/crt-blurPi-soft	BlurPi CRT（柔和）
+crt/crt-caligari	Caligari CRT
+crt/crt-consumer	家用電視 CRT
+crt/crt-easymode	簡易模式 CRT
+crt/crt-easymode-halation	簡易模式 CRT（光暈）
+crt/crt-geom	Geom CRT（曲面）
+crt/crt-guest-dr-venom	Guest-Dr.Venom CRT
+crt/crt-guest-dr-venom-fast Guest-Dr.Venom CRT（快速）
+crt/crt-guest-sm	Guest-SM CRT
+crt/crt-hyllian	Hyllian CRT
+crt/crt-hyllian-3d	Hyllian CRT（3D 立體）
+crt/crt-hyllian-fast	Hyllian CRT（快速）
+crt/crt-hyllian-multipass	Hyllian CRT（多遍）
+crt/crt-interlaced-halation	隔行掃描光暈 CRT
+crt/crt-lottes	Lottes CRT（經典掃描線）
+crt/crt-lottes-multipass	Lottes CRT（多遍）
+crt/crt-nes-mini	NES Mini CRT
+crt/crt-nobody	Nobody CRT
+crt/crt-pi	Pi CRT
+crt/crt-pi-vertical	Pi CRT（豎屏）
+crt/crtsim	CRTsim 模擬
+crt/fakelottes	簡版 Lottes CRT
+crt/fakelottes-geom	簡版 Lottes CRT（曲面）
+crt/fakelottes-geom-mini	簡版 Lottes CRT（曲面迷你）
+crt/gtuv50	GTU v50 電視輸出
+crt/smuberstep-glow	Smuberstep CRT（發光）
+crt/tvout-tweaks-linearized-multipass	電視輸出微調（線性化多遍）
+crt/yee64	Yee64 CRT
+crt/yeetron	Yeetron CRT
+crt/zfast-crt	ZFast CRT（極速）
+crt/zfast_crt_geo	ZFast CRT（曲面·極速）
+crt/zfast_crt_geo_svideo	ZFast CRT（曲面 S 端子·極速）
+crt/zfast_crt_nogeo	ZFast CRT（平面·極速）
+crt/zfast_crt_nogeo_svideo	ZFast CRT（平面 S 端子·極速）
+cubic/bicubic	雙三次插值
+cubic/catmull-rom	Catmull‑Rom 插值
+cubic/catmull-rom-fast	Catmull‑Rom 插值（快速）
+cubic/cubic	三次插值
+cubic/cubic-gamma-correct	三次插值（伽馬校正）
+cubic/spline16-fast	Spline16 插值（快速）
+ddt/ddt	DDT 去抖
+deblur/sedi	SEDI 邊緣定向去模糊
+deblur/simoneT-3d-2d-mixed	SimoneT 混合去模糊（3D+2D）
+denoisers/fast-bilateral	快速雙邊降噪
+denoisers/median_3x3	3×3 中值降噪
+denoisers/median_5x5	5×5 中值降噪
+denoisers/slow-bilateral	慢速雙邊降噪
+dithering/bayer-matrix-dithering	拜耳矩陣抖動
+dithering/bayer_4x4	4×4 拜耳抖動
+dithering/gdapt	GDAPT 抖動
+dithering/gendither	通用抖動
+dithering/mdapt	MDAPT 抖動
+dithering/sgenpt-mix	SGENPT 混合抖動
+dithering/simple_dither	簡易抖動
+eagle/super-eagle	Super Eagle 邊緣縮放
+fsr/fsr	FSR 超解析度
+fsr/fsr-easu	FSR‑EASU 超解析度
+gpu/3dfx_4x1	3dfx 4×1 雙線性（Voodoo）
+handheld/authentic_gbc	Authentic GBC 原色屏
+handheld/bevel	掌機螢幕斜面
+handheld/dot	點陣屏
+handheld/gba-color	GBA 色彩校正
+handheld/gbc-color	GBC 色彩校正
+handheld/gbc-gambatte-color	GBC Gambatte 色彩
+handheld/lcd1x	LCD 1× 點陣
+handheld/lcd1x_nds	NDS LCD 1×
+handheld/lcd1x_psp	PSP LCD 1×
+handheld/lcd3x	LCD 3× 點陣
+handheld/nds	NDS 螢幕質感
+handheld/nds-color	NDS 色彩校正
+handheld/palm-color	Palm 色彩校正
+handheld/psp-color	PSP 色彩校正
+handheld/retro-v2	Retro v2 掌機屏
+handheld/sameboy-lcd	SameBoy LCD
+handheld/vba-color	VBA 色彩校正
+handheld/zfast-lcd	ZFast LCD（極速）
+interpolation/aann	AANN 自適應抗鋸齒
+interpolation/bandlimit-pixel	畫素頻寬限制
+interpolation/bilinear-adjustable	可調雙線性
+interpolation/controlled_sharpness	可控銳度插值
+interpolation/half_res	半解析度
+interpolation/horizontal-linear	水平線性插值
+interpolation/pixel_art_AA	畫素畫抗鋸齒
+interpolation/pixellate	畫素化
+interpolation/prescale_2x_axis	2× 軸向預縮放
+interpolation/quilez	Quilez 插值
+interpolation/sharp-bilinear	銳利雙線性
+interpolation/sharp-bilinear-2x-prescale	銳利雙線性（2× 預縮放）
+interpolation/sharp-bilinear-scanlines	銳利雙線性（掃描線）
+interpolation/sharp-bilinear-simple	簡版銳利雙線性
+interpolation/smootheststep	SmoothestStep 平滑階躍
+interpolation/smuberstep	Smuberstep 平滑階躍
+interpolation/uniform-nearest	均勻最近鄰
+interpolation/vertical-linear	垂直線性插值
+interpolation/wide_pixels_AA	寬畫素抗鋸齒
+misc/anti-flicker	防閃爍
+misc/bob-and-ghost-deinterlacing	Bob去隔行（殘影）
+misc/bob-deinterlacing	Bob去隔行
+misc/chromaticity	色度校正
+misc/cmyk-halftone-dot	CMYK 半調網點
+misc/color-mangler	色彩扭曲
+misc/color_spaces	色彩空間轉換
+misc/colorimetry	色度學校正
+misc/deband	去色帶
+misc/deposterize	去色階斷層
+misc/flip-horizontal	水平翻轉
+misc/glass	玻璃質感
+misc/grade	Grade調色（LUT）
+misc/grade-no-LUT	Grade調色（無LUT）
+misc/image-adjustment	影象調整
+misc/interlacing	隔行掃描
+misc/natural-vision	自然視覺
+misc/ntsc-colors	NTSC 色彩
+misc/simple_color_controls	簡易色彩控制
+misc/white_point	白點校正
+nedi/fast-bilateral-nedi	快速雙邊 NEDI 插值
+nedi/nedi	NEDI 邊緣定向插值
+ntsc/ntsc	NTSC 電視訊號
+ntsc/ntsc-256px	NTSC（256 畫素寬）
+ntsc/ntsc-256px-gauss-scanline	NTSC 256px 高斯掃描線
+ntsc/ntsc-256px-svideo	NTSC 256px S 端子
+ntsc/ntsc-256px-svideo-gauss-scanline	NTSC 256px S 端子高斯掃描線
+ntsc/ntsc-320px	NTSC（320 畫素寬）
+ntsc/ntsc-320px-gauss-scanline	NTSC 320px 高斯掃描線
+ntsc/ntsc-320px-svideo	NTSC 320px S 端子
+ntsc/ntsc-320px-svideo-gauss-scanline	NTSC 320px S 端子高斯掃描線
+ntsc/ntsc-adaptive	自適應 NTSC
+ntsc/ntsc-blastem	BlastEm NTSC
+ntsc/ntsc-svideo	NTSC S 端子
+pal/pal-r57shell	PAL 電視訊號（r57shell）
+pal/pal-r57shell-moire-only	PAL（r57shell）僅摩爾紋
+pixel-art-scaling/edge1pixel	單畫素描邊
+pixel-art-scaling/edgeNpixels	多畫素描邊
+pixel-art-scaling/pixel_aa_fast	畫素抗鋸齒（快速）
+presets/crt-guest-dr-venom-kurozumi	Dr.Venom CRT（Kurozumi）
+presets/crt-guest-dr-venom-ntsc-composite	Dr.Venom CRT·NTSC 複合訊號
+presets/crt-guest-dr-venom-ntsc-composite-stock	Dr.Venom CRT·NTSC 複合（原味）
+presets/crt-guest-dr-venom-stock	Dr.Venom CRT（原味）
+presets/crt-hyllian-curvature-ntsc	Hyllian CRT·曲面 NTSC
+presets/crt-hyllian-smartblur-sgenpt	Hyllian CRT·智慧模糊+抖動
+presets/crtsim-grungy	CRTsim·髒舊
+presets/retro-v2+gba-color	Retro v2 + GBA 色彩
+presets/retro-v2+gbc-color	Retro v2 + GBC 色彩
+presets/retro-v2+image-adjustment	Retro v2 + 影象調整
+presets/retro-v2+nds-color	Retro v2 + NDS 色彩
+presets/retro-v2+psp-color	Retro v2 + PSP 色彩
+presets/retro-v2+vba-color	Retro v2 + VBA 色彩
+presets/scalefx+rAA+aa	ScaleFX + 抗鋸齒
+presets/scalefx+rAA+aa-fast	ScaleFX + 抗鋸齒（快速）
+presets/scalefx-aa	ScaleFX + 抗鋸齒（基礎）
+presets/scalefx-aa-fast	ScaleFX + 抗鋸齒（基礎·快速）
+presets/tvout+interlacing/gtuv50-240p+interlacing	GTU v50 240p + 隔行
+presets/tvout+interlacing/tvout+cbod+interlacing	電視輸出 + CBOD 抖動 + 隔行
+presets/tvout+interlacing/tvout+gdapt+interlacing	電視輸出 + GDAPT 抖動 + 隔行
+presets/tvout+interlacing/tvout+interlacing	電視輸出 + 隔行
+presets/tvout+interlacing/tvout+mdapt+interlacing	電視輸出 + MDAPT 抖動 + 隔行
+presets/tvout+interlacing/tvout+ntsc-256px-composite+interlacing	電視輸出 + NTSC 256px 複合 + 隔行
+presets/tvout+interlacing/tvout+ntsc-256px-svideo+interlacing	電視輸出 + NTSC 256px S 端子 + 隔行
+presets/tvout+interlacing/tvout+ntsc-2phase-composite+interlacing	電視輸出 + NTSC 2 相位複合 + 隔行
+presets/tvout+interlacing/tvout+ntsc-2phase-svideo+interlacing	電視輸出 + NTSC 2 相位 S 端子 + 隔行
+presets/tvout+interlacing/tvout+ntsc-320px-composite+interlacing	電視輸出 + NTSC 320px 複合 + 隔行
+presets/tvout+interlacing/tvout+ntsc-320px-svideo+interlacing	電視輸出 + NTSC 320px S 端子 + 隔行
+presets/tvout+interlacing/tvout+ntsc-3phase-composite+interlacing	電視輸出 + NTSC 3 相位複合 + 隔行
+presets/tvout+interlacing/tvout+ntsc-3phase-svideo+interlacing	電視輸出 + NTSC 3 相位 S 端子 + 隔行
+presets/tvout/gtuv50-240p	GTU v50 240p 電視輸出
+presets/tvout/tvout	電視輸出（CVBS 複合）
+presets/tvout/tvout+cbod	電視輸出 + CBOD 抖動
+presets/tvout/tvout+gdapt	電視輸出 + GDAPT 抖動
+presets/tvout/tvout+mdapt	電視輸出 + MDAPT 抖動
+presets/tvout/tvout+ntsc-256px-composite	電視輸出 + NTSC 256px 複合
+presets/tvout/tvout+ntsc-256px-svideo	電視輸出 + NTSC 256px S 端子
+presets/tvout/tvout+ntsc-2phase-composite	電視輸出 + NTSC 2 相位複合
+presets/tvout/tvout+ntsc-2phase-svideo	電視輸出 + NTSC 2 相位 S 端子
+presets/tvout/tvout+ntsc-320px-composite	電視輸出 + NTSC 320px 複合
+presets/tvout/tvout+ntsc-320px-svideo	電視輸出 + NTSC 320px S 端子
+presets/tvout/tvout+ntsc-3phase-composite	電視輸出 + NTSC 3 相位複合
+presets/tvout/tvout+ntsc-3phase-svideo	電視輸出 + NTSC 3 相位 S 端子
+presets/tvout/tvout-pixelsharp	電視輸出·畫素銳化
+presets/xsoft+scalefx-hybrid+level2aa	xSoft + ScaleFX 混合 + L2抗鋸齒
+presets/xsoft+scalefx-level2aa	xSoft + ScaleFX + L2抗鋸齒
+presets/xsoft+scalefx-level2aa+sharpsmoother	xSoft + ScaleFX + L2抗鋸齒（銳化柔化）
+sabr/sabr	SABR 自適應模糊縮放
+sabr/sabr-hybrid-deposterize	SABR 混合·去色階斷層
+scalefx/scalefx	ScaleFX 縮放
+scalefx/scalefx+rAA	ScaleFX + 抗鋸齒
+scalehq/2xScaleHQ	ScaleHQ 2×
+scalehq/4xScaleHQ	ScaleHQ 4×
+scalenx/epx	EPX 縮放
+scalenx/mmpx	MMPX 縮放
+scalenx/scale2x	Scale2× 縮放
+scalenx/scale2xSFX	Scale2× SFX 縮放
+scalenx/scale2xplus	Scale2× Plus 縮放
+scalenx/scale3x	Scale3× 縮放
+scanlines/gdv-mini-scanlines	GDV-Mini 掃描線
+scanlines/res-independent-scanlines	解析度無關掃描線
+scanlines/scanline	標準掃描線
+scanlines/scanlines-sine-abs	正弦掃描線（絕對值）
+sharpen/adaptive-sharpen-multipass	自適應銳化（多遍）
+sharpen/super-xbr-super-res	Super‑xBR 超分
+xbr/2xBR-lv1-multipass	2xBR 一級（多遍）
+xbr/super-2xbr-3d-2p	Super‑2xBR 3D 兩遍
+xbr/super-2xbr-3d-3p-smoother	Super‑2xBR 3D 三遍·柔化
+xbr/super-4xbr-3d-4p	Super‑4xBR 3D 四遍
+xbr/super-4xbr-3d-6p-smoother	Super‑4xBR 3D 六遍·柔化
+xbr/super-8xbr-3d-6p	Super‑8xBR 3D 六遍
+xbr/super-xbr-2p	Super‑xBR 兩遍
+xbr/super-xbr-3p-smoother	Super‑xBR 三遍·柔化
+xbr/super-xbr-6p	Super‑xBR 六遍
+xbr/super-xbr-6p-adaptive	Super‑xBR 六遍·自適應
+xbr/super-xbr-6p-small-details	Super‑xBR 六遍·小細節
+xbr/super-xbr-deposterize	Super‑xBR·去色階斷層
+xbr/xbr-hybrid	xBR 混合
+xbr/xbr-lv2-3d	xBR 二級（3D）
+xbr/xbr-lv3-multipass	xBR 三級（多遍）
+xbr/xbr-mlv4-multipass	xBR 四級 MLV（多遍）
+xbrz/4xbrz-linear	xBRZ 4× 線性
+xbrz/xbrz-freescale	xBRZ 自由縮放
+xbrz/xbrz-freescale-multipass	xBRZ 自由縮放（多遍）
+xsal/2xsal	2xSaI 縮放
+xsal/2xsal-level2-crt	2xSaI 二級 + CRT
+xsal/4xsal-level2	4xSaI 二級
+xsal/4xsal-level2-crt	4xSaI 二級 + CRT
+xsal/4xsal-level2-hq	4xSaI 二級·高畫質
+xsoft/4xsoft	4xSoft 柔化縮放
+xsoft/4xsoftSdB	4xSoft SdB 柔化縮放
+
+anti-aliasing	抗鋸齒
+borders	邊框
+cel	卡通描邊
+crt	CRT映象管
+cubic	三次插值
+ddt	DDT濾鏡
+deblur	去模糊
+denoisers	降噪
+dithering	抖動演算法
+eagle	Eagle邊緣縮放
+fsr	FSR超分
+gpu	GPU加速
+handheld	掌機屏
+interpolation	插值縮放
+misc	雜項效果
+nedi	NEDI插值
+ntsc	NTSC電視訊號
+omniscale	OmniScale縮放
+pal	PAL電視訊號
+pixel-art-scaling	畫素畫縮放
+presets	組合預設
+sabr	SABR縮放
+scalefx	ScaleFX縮放
+scalehq	ScaleHQ縮放
+scalenx	ScaleNX縮放
+scanlines	掃描線
+sharpen	銳化
+xbr	xBR放大演算法
+xbrz	xBRZ放大演算法
+xsal	xSaI縮放
+xsoft	xSoft柔化縮放
